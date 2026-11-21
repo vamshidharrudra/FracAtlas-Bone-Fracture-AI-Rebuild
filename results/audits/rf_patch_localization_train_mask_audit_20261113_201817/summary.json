@@ -1,0 +1,57 @@
+{
+  "status": "COMPLETED",
+  "audit": "rf_patch_localization_train_mask_audit_v1",
+  "split_accessed": "train_only",
+  "training_images": 2730,
+  "positive_images": 478,
+  "negative_images": 2252,
+  "training_masks_verified": 2730,
+  "mask_checksums_verified": true,
+  "binary_mask_values_verified": true,
+  "label_mask_consistency_verified": true,
+  "positive_foreground_pixel_area": {
+    "count": 478,
+    "minimum": 115.0,
+    "p25": 395.0,
+    "median": 691.5,
+    "mean": 6209.581589958159,
+    "p75": 1572.5,
+    "maximum": 188464.0
+  },
+  "positive_foreground_fraction": {
+    "count": 478,
+    "minimum": 0.0006297923900462963,
+    "p25": 0.0021613067047749524,
+    "median": 0.0034545476018943916,
+    "mean": 0.004967160914131214,
+    "p75": 0.0056857627439820665,
+    "maximum": 0.029402038478345598
+  },
+  "positive_connected_components_per_image": {
+    "count": 478,
+    "minimum": 1.0,
+    "p25": 1.0,
+    "median": 1.0,
+    "mean": 1.2803347280334727,
+    "p75": 1.0,
+    "maximum": 5.0
+  },
+  "connected_component_area_pixels": {
+    "count": 612,
+    "minimum": 1.0,
+    "p25": 301.25,
+    "median": 520.0,
+    "mean": 4849.967320261438,
+    "p75": 1196.25,
+    "maximum": 188464.0
+  },
+  "positive_images_with_multiple_components": 108,
+  "positive_images_with_one_component": 370,
+  "negative_images_with_foreground": 0,
+  "validation_images_loaded": false,
+  "test_data_accessed": false,
+  "model_retrained": false,
+  "model_modified": false,
+  "source_masks_modified": false,
+  "created_utc": "2026-11-13T14:48:40.219381+00:00"
+}

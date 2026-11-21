@@ -1,0 +1,34 @@
+{
+  "stage": "6.202",
+  "integrated_components": 58,
+  "priority_counts": {
+    "HIGH": 35,
+    "LOW": 18,
+    "MODERATE": 3,
+    "CRITICAL": 2
+  },
+  "risk_category_combinations": {
+    "TEST_BOUNDARY_REVIEW": 19,
+    "NO_FLAGGED_RISK": 18,
+    "TEST_BOUNDARY_REVIEW|VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING": 5,
+    "VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING": 4,
+    "FRACTURE_COUNT_CONFLICT": 3,
+    "METADATA_CONFLICT|TEST_BOUNDARY_REVIEW": 3,
+    "METADATA_CONFLICT": 2,
+    "METADATA_CONFLICT|TEST_BOUNDARY_REVIEW|VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING": 1,
+    "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|METADATA_CONFLICT": 1,
+    "FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW": 1,
+    "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW": 1
+  },
+  "components_with_any_flagged_risk": 40,
+  "critical_label_conflict_components": 2,
+  "test_involved_components": 30,
+  "visual_review_components": 10,
+  "identity_confirmation_pending_components": 10,
+  "source_modified": false,
+  "splits_modified": false,
+  "labels_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false,
+  "dataset_action_authorized": false
+}

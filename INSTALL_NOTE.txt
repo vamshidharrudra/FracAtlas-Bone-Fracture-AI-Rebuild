@@ -1,0 +1,116 @@
+﻿FRACATLAS BONE FRACTURE AI
+Installation and Setup Guide
+
+1. PROJECT CONTENTS
+
+This repository includes:
+- Streamlit research application (app.py)
+- Python source code and experiment scripts
+- Portable dataset manifests and audit records
+- Five curated model artifacts (three PyTorch checkpoints and two Random Forest bundles)
+- Evaluation results and visualizations
+- Research paper and presentation materials
+
+The original FracAtlas radiograph dataset is NOT included.
+
+2. PYTHON ENVIRONMENT
+
+The recorded development environment:
+- Python 3.14.6
+- PyTorch 2.13.0+cpu
+- TorchVision 0.28.0+cpu
+- Windows 11
+
+Create and activate a virtual environment:
+
+    python -m venv .venv
+    .\.venv\Scripts\Activate.ps1
+
+Upgrade pip:
+
+    python -m pip install --upgrade pip
+
+3. INSTALL DEPENDENCIES
+
+Install CPU-based PyTorch:
+
+    python -m pip install torch==2.13.0 torchvision==0.28.0 --index-url https://download.pytorch.org/whl/cpu
+
+Install the remaining packages:
+
+    python -m pip install -r requirements.txt
+
+4. DATASET CONFIGURATION
+
+Obtain the FracAtlas dataset separately.
+
+The dataset root must contain:
+
+    dataset.csv
+    images/Fractured/
+    images/Non_fractured/
+    Annotations/
+
+Configure the location in PowerShell:
+
+    $env:FRACATLAS_DATASET_ROOT = "D:\datasets\FracAtlas"
+
+Replace the example with your actual dataset directory.
+
+Alternatively:
+1. Copy data\dataset_link.example.txt.
+2. Rename the copy to data\dataset_link.txt.
+3. Edit the DATASET ROOT entry.
+
+The local dataset_link.txt must never be uploaded to GitHub.
+
+Portable manifests are stored in:
+
+    data\portable\manifests\
+
+Their conversion and SHA-256 provenance details are stored in:
+
+    data\portable\portable_manifest_provenance.json
+
+5. RUN THE APPLICATION
+
+From the repository root:
+
+    python -m streamlit run .\app.py
+
+The application integrates four independent model components:
+- MobileNetV3-Small GradNorm classifier
+- DeepLabV3 segmentation model
+- Random Forest HOG/LBP/GLCM classifier
+- Random Forest V3 patch localizer
+
+The frozen MobileNetV3-Small baseline checkpoint is also included for its separate evaluation and Grad-CAM workflow.
+
+6. OPTIONAL GROQ FEATURES
+
+Groq-powered features require a separately configured API key.
+
+Keep credentials in:
+
+    .streamlit\secrets.toml
+
+Never upload API keys or other private credentials.
+
+7. RESEARCH AND SAFETY NOTICE
+
+This project is an academic research prototype, not a medical device.
+
+Its outputs must not be used for patient diagnosis, ruling out fractures or treatment decisions.
+
+Classification, Grad-CAM, segmentation and localization outputs are independent forms of experimental model evidence.
+
+8. IMPORTANT
+
+- Do not upload the original radiographs.
+- Do not replace the frozen experiment splits.
+- Do not modify recorded evaluation results.
+- Do not treat experimental heatmaps as verified fracture boundaries.
+- Follow the FracAtlas dataset licence and usage terms.
+
+For further information, refer to README.md.
+

@@ -1,0 +1,150 @@
+{
+  "status": "COMPLETED",
+  "source_modified": false,
+  "dataset_csv": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\dataset.csv",
+  "dataset_source_row_count": 4083,
+  "dataset_source_columns": [
+    "image_id",
+    "hand",
+    "leg",
+    "hip",
+    "shoulder",
+    "mixed",
+    "hardware",
+    "multiscan",
+    "fractured",
+    "fracture_count",
+    "frontal",
+    "lateral",
+    "oblique"
+  ],
+  "source_image_id_column": "image_id",
+  "source_label_column": "fractured",
+  "source_unique_normalized_image_ids": 4083,
+  "source_duplicate_image_ids": {},
+  "source_label_distribution": {
+    "0": 3364,
+    "1": 719
+  },
+  "split_directory": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split",
+  "splits": {
+    "train": {
+      "source_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\train.csv",
+      "row_count": 574,
+      "columns": [
+        "image_id"
+      ],
+      "image_id_column": "image_id",
+      "blank_image_id_rows": 0,
+      "unique_image_ids": 574,
+      "duplicate_image_ids": {},
+      "ids_not_found_in_source_csv": [],
+      "ids_with_duplicate_source_records": [],
+      "source_label_distribution": {
+        "available": true,
+        "source_label_column": "fractured",
+        "counts": {
+          "1": 574
+        },
+        "ambiguous_source_ids": [],
+        "unmatched_ids": []
+      }
+    },
+    "valid": {
+      "source_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\valid.csv",
+      "row_count": 82,
+      "columns": [
+        "image_id"
+      ],
+      "image_id_column": "image_id",
+      "blank_image_id_rows": 0,
+      "unique_image_ids": 82,
+      "duplicate_image_ids": {},
+      "ids_not_found_in_source_csv": [],
+      "ids_with_duplicate_source_records": [],
+      "source_label_distribution": {
+        "available": true,
+        "source_label_column": "fractured",
+        "counts": {
+          "1": 82
+        },
+        "ambiguous_source_ids": [],
+        "unmatched_ids": []
+      }
+    },
+    "test": {
+      "source_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\test.csv",
+      "row_count": 63,
+      "columns": [
+        "image_id"
+      ],
+      "image_id_column": "image_id",
+      "blank_image_id_rows": 0,
+      "unique_image_ids": 63,
+      "duplicate_image_ids": {},
+      "ids_not_found_in_source_csv": [],
+      "ids_with_duplicate_source_records": [],
+      "source_label_distribution": {
+        "available": true,
+        "source_label_column": "fractured",
+        "counts": {
+          "1": 63
+        },
+        "ambiguous_source_ids": [],
+        "unmatched_ids": []
+      }
+    }
+  },
+  "cross_split_overlaps": {
+    "train_and_valid": {
+      "overlap_count": 0,
+      "overlap_image_ids": []
+    },
+    "train_and_test": {
+      "overlap_count": 0,
+      "overlap_image_ids": []
+    },
+    "valid_and_test": {
+      "overlap_count": 0,
+      "overlap_image_ids": []
+    }
+  },
+  "combined_split_row_count": 719,
+  "combined_split_unique_image_ids": 719,
+  "source_ids_not_in_these_splits_count": 3364,
+  "source_ids_not_in_these_splits_sample": [
+    "img0000000",
+    "img0000001",
+    "img0000002",
+    "img0000003",
+    "img0000004",
+    "img0000005",
+    "img0000006",
+    "img0000007",
+    "img0000008",
+    "img0000009",
+    "img0000010",
+    "img0000011",
+    "img0000012",
+    "img0000013",
+    "img0000014",
+    "img0000015",
+    "img0000016",
+    "img0000017",
+    "img0000018",
+    "img0000020",
+    "img0000021",
+    "img0000022",
+    "img0000023",
+    "img0000024",
+    "img0000026",
+    "img0000027",
+    "img0000028",
+    "img0000029",
+    "img0000030",
+    "img0000031"
+  ],
+  "split_ids_not_found_in_source_count": 0,
+  "split_ids_not_found_in_source_sample": [],
+  "interpretation_note": "This report validates membership only. It does not establish that these files are the same split family as historical audit evidence, and it does not authorize training or evaluation."
+}

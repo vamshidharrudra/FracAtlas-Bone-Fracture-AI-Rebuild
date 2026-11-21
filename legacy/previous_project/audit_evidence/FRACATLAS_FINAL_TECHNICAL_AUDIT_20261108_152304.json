@@ -1,0 +1,293 @@
+{
+  "report_title": "FracAtlas Final Technical Dataset Audit",
+  "report_date": "2026-11-08T15:23:04",
+  "overall_status": "TECHNICAL_CANDIDATE_VALIDATED_HUMAN_REVIEW_PENDING",
+  "scope": "Consolidation of the completed FracAtlas source, split, duplicate, annotation, checkpoint, candidate and human-review audits.",
+  "executive_summary": {
+    "source_records": 4083,
+    "candidate_v2_records": 3856,
+    "candidate_v2_split_counts": {
+      "train": 2718,
+      "validation": 569,
+      "test": 569
+    },
+    "candidate_v2_technical_validation": "PASSED",
+    "known_exact_pixel_duplicate_groups_remaining": 0,
+    "candidate_v2_cross_split_overlaps": 0,
+    "human_clinical_adjudication": "PENDING",
+    "approved_for_training": false,
+    "approved_for_evaluation": false
+  },
+  "source_and_split_audit": {
+    "source_unique_records": 4083,
+    "original_split_counts": {
+      "train": 2847,
+      "validation": 609,
+      "test": 612
+    },
+    "original_split_union": 4068,
+    "clean_split_counts": {
+      "train": 2810,
+      "validation": 598,
+      "test": 602
+    },
+    "clean_split_union": 4010,
+    "original_only_vs_clean": 58,
+    "clean_only_vs_original": 0,
+    "unassigned_from_original_union": 15,
+    "split_overlaps": 0,
+    "assignment_changes": 0,
+    "unknown_ids": 0,
+    "duplicate_rows": 0,
+    "label_mismatches": 0
+  },
+  "duplicate_and_candidate_audit": {
+    "integrated_components": 58,
+    "membership_records": 124,
+    "registered_unique_ids": 124,
+    "candidate_v1_records": 3902,
+    "candidate_v1_split_counts": {
+      "train": 2761,
+      "validation": 569,
+      "test": 572
+    },
+    "candidate_v1_exclusions_from_clean_union": 108,
+    "registered_ids_outside_clean_union": 16,
+    "candidate_v2_records": 3856,
+    "candidate_v2_split_counts": {
+      "train": 2718,
+      "validation": 569,
+      "test": 569
+    },
+    "v1_to_v2_additional_exclusions": 46,
+    "v2_deduplication": {
+      "technically_parity_checked_pairs_deduplicated": 28,
+      "held_groups_excluded": 8,
+      "members_in_held_groups": 16,
+      "ambiguous_physical_image_ids_excluded": [
+        "IMG0003375",
+        "IMG0003376"
+      ]
+    },
+    "candidate_v2_validation": {
+      "status": "CANDIDATE_V2_FINAL_TECHNICAL_VALIDATION_PASSED",
+      "records_independently_reverified": 3856,
+      "metadata_matches_source": true,
+      "raw_hash_mismatches": 0,
+      "pixel_hash_mismatches": 0,
+      "known_exact_pixel_duplicate_groups_remaining": 0,
+      "cross_split_id_overlaps": 0,
+      "all_retained_images_have_unique_physical_match": true
+    },
+    "important_interpretation": "Quarantined candidate/risk group members are not all confirmed duplicates. Technical deduplication does not establish clinical truth."
+  },
+  "annotation_audit": {
+    "coco_source": "COCO_fracture_masks.json",
+    "yolo_and_voc_formats_inspected": true,
+    "original_conversion_notebooks": [
+      "coco2yolo.ipynb",
+      "yolo2voc.ipynb"
+    ],
+    "original_notebook_hashes_match_figshare_v5": true,
+    "exif_aware_comparison": {
+      "voc_xml_records": 4083,
+      "voc_vs_coco": {
+        "geometry_matches_within_2px": 719,
+        "no_coco_image_entry": 3364
+      },
+      "voc_vs_yolo": {
+        "both_empty": 3305,
+        "geometry_matches_within_2px": 717,
+        "read_errors": 59,
+        "ambiguous_physical_image_ids": 2,
+        "remaining_geometry_differences": 0
+      },
+      "coco_vs_yolo": {
+        "geometry_matches_within_2px": 717,
+        "not_comparable": 2
+      }
+    },
+    "official_figshare_v5_comparison": {
+      "release_date": "2023-07-27",
+      "archive_size_bytes": 338412751,
+      "archive_md5_verified": true,
+      "official_xml_files": 4083,
+      "local_xml_files": 4083,
+      "semantic_results": {
+        "exact_semantic_match": 3364,
+        "box_coordinates_within_2px": 692,
+        "metadata_only_difference": 25,
+        "object_count_or_class_difference": 2
+      },
+      "metadata_only_fields": [
+        "segmented",
+        "source",
+        "folder",
+        "path"
+      ],
+      "missing_local_xml_ids": 0
+    },
+    "two_unresolved_object_differences": {
+      "IMG0003375": {
+        "official_voc_objects": 0,
+        "local_voc_objects": 1,
+        "coco_annotation_count": 1,
+        "local_physical_image_candidates": 2
+      },
+      "IMG0003376": {
+        "official_voc_objects": 0,
+        "local_voc_objects": 1,
+        "coco_annotation_count": 1,
+        "local_physical_image_candidates": 2
+      },
+      "disposition": "Remain held/excluded because authoritative physical-file and class-folder association is unresolved."
+    },
+    "img0002628": {
+      "initial_apparent_difference": "Explained by EXIF orientation",
+      "raw_dimensions": [
+        373,
+        454
+      ],
+      "exif_orientation": 8,
+      "display_dimensions": [
+        454,
+        373
+      ],
+      "voc_coco_yolo_geometry": "MATCH_WITHIN_2PX"
+    },
+    "provenance_conclusion": "The published COCO-to-YOLO-to-Pascal-VOC workflow is documented. Both local conversion notebooks match the Figshare V5 notebook contents. However, the local yolo2voc notebook has no saved execution count or outputs, and its code behavior does not match the existing XML geometry/dimensions. The exact local XML generation event remains unverified."
+  },
+  "image_integrity": {
+    "strict_read_failures": 59,
+    "lenient_only_decodes": 59,
+    "strictly_readable_ambiguous_candidate_files": 4,
+    "ambiguous_ids": [
+      "IMG0003375",
+      "IMG0003376"
+    ],
+    "disposition": "Do not treat lenient decodes as valid source images. Preserve the strict-read failure records as unresolved/excluded."
+  },
+  "checkpoint_and_evaluation_risk": {
+    "checkpoint_lineage": [
+      "6.8",
+      "6.12",
+      "6.33",
+      "6.75",
+      "6.109",
+      "6.129"
+    ],
+    "separate_branch": "6.74",
+    "exact_train_side_counterparts_on_test_endpoints": 14,
+    "reconstructed_sampler_presentations_across_lineage": 371,
+    "stage_6_8_train_manifest_counterparts": 2,
+    "stage_6_8_sampler_exposure": "UNKNOWN",
+    "metric_inflation_quantified": false,
+    "checkpoints_modified": false,
+    "retraining_performed": false,
+    "interpretation": "Historical exposure risks are documented. Do not infer a specific amount of metric inflation from these counts."
+  },
+  "human_and_ai_review": {
+    "stage_10_1_packet_preparation": "COMPLETED",
+    "stage_10_2_packet_qa": "PASSED",
+    "reviewer_packets": 2,
+    "images_per_reviewer": 21,
+    "review_images_verified": 42,
+    "unique_source_images": 21,
+    "reviewer_orders_different": true,
+    "original_reviewer_forms_blank": true,
+    "reviewer_1_return_received": false,
+    "reviewer_2_return_received": false,
+    "human_reviews_completed": false,
+    "clinical_adjudication_completed": false,
+    "ai_only_preliminary_review": {
+      "images_assessed": 21,
+      "fracture_related_postoperative_changes_observed": 2,
+      "indeterminate": 19,
+      "clinical_status": "NOT_A_CLINICAL_ADJUDICATION",
+      "human_attestation": "NOT_MADE",
+      "reviewer_return_substitute": false
+    },
+    "next_requirement": "Two appropriately qualified independent human reviewers must return their own completed forms. AI output must remain separate."
+  },
+  "patient_level_independence": {
+    "patient_study_exam_accession_identifiers_found_in_inspected_metadata": false,
+    "patient_level_independence_established": false,
+    "patient_level_leakage_quantified": false
+  },
+  "final_readiness_decision": {
+    "technical_candidate_validation": "PASSED",
+    "human_adjudication": "PENDING",
+    "voc_generation_provenance": "UNRESOLVED",
+    "image_integrity_holds": "59 STRICT-READ FAILURES AND 2 AMBIGUOUS IDS",
+    "training_approval": false,
+    "evaluation_approval": false,
+    "recommended_action": "Preserve Candidate V2 as a technically validated candidate. Do not train or evaluate until the remaining review, provenance and governance requirements have been resolved and formally approved."
+  },
+  "evidence_register": [
+    {
+      "path": "audit_outputs/stage_9_11_final_candidate_handover",
+      "exists": true,
+      "type": "directory"
+    },
+    {
+      "path": "audit_outputs/stage_10_1_blinded_human_adjudication_packet",
+      "exists": true,
+      "type": "directory"
+    },
+    {
+      "path": "audit_outputs/stage_10_2_blinded_packet_qa_and_return_intake",
+      "exists": true,
+      "type": "directory"
+    },
+    {
+      "path": "audit_outputs/voc_provenance_investigation_20261108_141131/voc_provenance_final_findings_20261108_143416.json",
+      "exists": true,
+      "type": "file"
+    },
+    {
+      "path": "audit_outputs/voc_provenance_investigation_20261108_141131/voc_integrity_consolidated_addendum_20261108_144235.json",
+      "exists": true,
+      "type": "file"
+    },
+    {
+      "path": "audit_outputs/voc_provenance_investigation_20261108_141131/published_voc_provenance_evidence_20261108_144710.json",
+      "exists": true,
+      "type": "file"
+    },
+    {
+      "path": "audit_outputs/exif_aware_annotation_validation_20261108_142831/summary.json",
+      "exists": true,
+      "type": "file"
+    },
+    {
+      "path": "audit_outputs/exif_aware_annotation_validation_20261108_142831/image_integrity_forensics_20261108_143816.json",
+      "exists": true,
+      "type": "file"
+    },
+    {
+      "path": "audit_outputs/figshare_v5_reference_20261108_150229/summary.json",
+      "exists": true,
+      "type": "file"
+    },
+    {
+      "path": "audit_outputs/figshare_v5_reference_20261108_150229/v5_local_voc_semantic_summary_20261108_150921.json",
+      "exists": true,
+      "type": "file"
+    },
+    {
+      "path": "audit_outputs/figshare_v5_reference_20261108_150229/two_record_cross_format_review_20261108_151303.json",
+      "exists": true,
+      "type": "file"
+    }
+  ],
+  "integrity_declaration": {
+    "source_dataset_modified_by_report": false,
+    "source_annotations_modified_by_report": false,
+    "original_splits_modified_by_report": false,
+    "candidate_v1_modified_by_report": false,
+    "candidate_v2_modified_by_report": false,
+    "checkpoints_modified_by_report": false,
+    "training_performed_by_report": false,
+    "evaluation_performed_by_report": false
+  }
+}

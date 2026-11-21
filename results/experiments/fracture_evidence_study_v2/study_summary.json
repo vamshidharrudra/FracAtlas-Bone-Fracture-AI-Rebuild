@@ -1,0 +1,35 @@
+{
+    "study": "FracAtlas Fracture-Evidence Study V2",
+    "status": "COMPLETED",
+    "matched_pairs": 3,
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "models_per_seed": [
+        "control",
+        "multitask"
+    ],
+    "total_runs": 6,
+    "input_resolution": 384,
+    "localization_resolution": 96,
+    "batch_size": 8,
+    "maximum_epochs": 12,
+    "early_stopping_patience": 4,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "classification_threshold": 0.5,
+    "segmentation_threshold": 0.5,
+    "segmentation_loss": "0.5 BCE + 0.5 soft Dice",
+    "segmentation_task_weight": 0.5,
+    "positive_mask_safe_augmentation": true,
+    "augmentation_max_attempts": 8,
+    "model_selection_policy": "Validation AUROC, followed by AP, followed by lowest validation classification loss",
+    "test_data_used": false,
+    "test_evaluation_performed": false,
+    "frozen_baseline_modified": false,
+    "original_dataset_modified": false,
+    "results_index": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_v2\\study_results_index.csv"
+}

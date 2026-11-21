@@ -1,0 +1,70 @@
+{
+  "analysis": "gradnorm_rf_validation_disagreement_audit",
+  "scope": "validation_only",
+  "total_validation_cases": 586,
+  "total_disagreements": 144,
+  "agreement_count": 442,
+  "gradnorm_correct_rf_wrong": 124,
+  "rf_correct_gradnorm_wrong": 20,
+  "agreement_both_correct": 394,
+  "agreement_both_incorrect": 48,
+  "disagreement_directions": {
+    "GradNorm negative; RF positive": 127,
+    "GradNorm positive; RF negative": 17
+  },
+  "cross_tabulation": [
+    {
+      "true_label": 0,
+      "gradnorm_prediction": 0,
+      "rf_prediction": 0,
+      "count": 322
+    },
+    {
+      "true_label": 0,
+      "gradnorm_prediction": 0,
+      "rf_prediction": 1,
+      "count": 115
+    },
+    {
+      "true_label": 0,
+      "gradnorm_prediction": 1,
+      "rf_prediction": 0,
+      "count": 8
+    },
+    {
+      "true_label": 0,
+      "gradnorm_prediction": 1,
+      "rf_prediction": 1,
+      "count": 38
+    },
+    {
+      "true_label": 1,
+      "gradnorm_prediction": 0,
+      "rf_prediction": 0,
+      "count": 10
+    },
+    {
+      "true_label": 1,
+      "gradnorm_prediction": 0,
+      "rf_prediction": 1,
+      "count": 12
+    },
+    {
+      "true_label": 1,
+      "gradnorm_prediction": 1,
+      "rf_prediction": 0,
+      "count": 9
+    },
+    {
+      "true_label": 1,
+      "gradnorm_prediction": 1,
+      "rf_prediction": 1,
+      "count": 72
+    }
+  ],
+  "test_manifest_opened": false,
+  "test_images_loaded": false,
+  "models_retrained": false,
+  "models_modified": false,
+  "source_images_opened": false
+}

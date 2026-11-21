@@ -1,0 +1,20 @@
+image_id,split,label,raw_width,raw_height,exif_orientation,exif_oriented_width,exif_oriented_height,voc_xml_width,voc_xml_height,xml_matches_raw_dimensions,xml_matches_exif_oriented_dimensions,voc_box_count,yolo_box_count,voc_boxes,yolo_boxes,image_path
+img0000428,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0000428.jpg
+img0000429,train,0,373,454,8,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0000429.jpg
+img0000435,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0000435.jpg
+img0000436,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0000436.jpg
+img0000439,train,0,454,373,8,373,454,373,454,False,True,0,0,[],[],images/Non_fractured/IMG0000439.jpg
+img0000726,train,0,373,454,8,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0000726.jpg
+img0000789,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0000789.jpg
+img0001169,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0001169.jpg
+img0001490,train,0,373,454,8,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0001490.jpg
+img0001753,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0001753.jpg
+img0001825,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0001825.jpg
+img0001853,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0001853.jpg
+img0001861,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0001861.jpg
+img0001988,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0001988.jpg
+img0002026,train,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0002026.jpg
+img0002628,train,1,373,454,8,454,373,454,373,False,True,1,1,"[[177.0, 75.0, 214.0, 99.0]]","[[0, 0.431084, 0.233141, 0.081078, 0.064967]]",images/Fractured/IMG0002628.jpg
+img0000679,valid,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0000679.jpg
+img0000680,valid,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0000680.jpg
+img0001864,valid,0,373,454,6,454,373,454,373,False,True,0,0,[],[],images/Non_fractured/IMG0001864.jpg

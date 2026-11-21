@@ -1,0 +1,16 @@
+{
+  "stage": "6.188",
+  "excluded_targets": 15,
+  "targets_mapped_to_duplicate_resolution": 15,
+  "targets_without_duplicate_resolution": [],
+  "targets_with_multiple_resolution_matches": [],
+  "unique_duplicate_groups_involved": 12,
+  "groups_with_representative_in_original_splits": 12,
+  "groups_with_representative_in_clean_splits": 11,
+  "groups_with_no_member_in_original_splits": 0,
+  "groups_with_no_member_in_clean_splits": 1,
+  "source_dataset_modified": false,
+  "split_files_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

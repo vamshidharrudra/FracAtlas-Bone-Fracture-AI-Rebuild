@@ -1,0 +1,121 @@
+{
+  "status": "COMPLETED",
+  "evaluation_name": "final_test_v1",
+  "created_utc": "2026-11-09T14:54:54.636997+00:00",
+  "environment": {
+    "python_version": "3.14.6",
+    "pytorch_version": "2.13.0+cpu",
+    "device": "cpu",
+    "cpu_threads": 8
+  },
+  "selected_model": {
+    "run_name": "mobilenet_frozen_full_v1",
+    "model_name": "mobilenet_v3_small",
+    "freeze_backbone": true,
+    "best_epoch": 10,
+    "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_frozen_full_v1\\best_checkpoint.pt",
+    "checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5"
+  },
+  "threshold": {
+    "value": 0.4665113687515259,
+    "source": "Frozen validation calibration record; not selected or changed using test data.",
+    "test_threshold_tuning_performed": false
+  },
+  "test_data": {
+    "csv_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\split_v1_test.csv",
+    "csv_sha256": "f10e6ae688aa067cac7af05b5fcbce30caab301337f4929bd43c29324d503c82",
+    "sample_count": 584,
+    "positive_count": 102,
+    "negative_count": 482,
+    "augmentation": "None",
+    "preprocessing": "RGB conversion, aspect-ratio-preserving resize, square padding to 224x224, ImageNet normalization."
+  },
+  "metrics": {
+    "sample_count": 584,
+    "positive_count": 102,
+    "negative_count": 482,
+    "threshold": 0.4665113687515259,
+    "roc_auc": 0.8663859734765276,
+    "average_precision": 0.6661822273599425,
+    "accuracy": 0.8202054794520548,
+    "balanced_accuracy": 0.7635464974371491,
+    "precision": 0.48936170212765956,
+    "sensitivity": 0.6764705882352942,
+    "specificity": 0.8506224066390041,
+    "f1": 0.5679012345679012,
+    "true_negative": 410,
+    "false_positive": 72,
+    "false_negative": 33,
+    "true_positive": 69
+  },
+  "confidence_intervals": {
+    "method": "Stratified percentile bootstrap",
+    "iterations": 2000,
+    "random_seed": 42,
+    "class_sampling": "Positive and negative test observations sampled independently with replacement, retaining their original class counts.",
+    "confidence_level": 0.95,
+    "intervals": {
+      "roc_auc": {
+        "lower_95_percent": 0.8259788666503947,
+        "upper_95_percent": 0.9048506020665529
+      },
+      "average_precision": {
+        "lower_95_percent": 0.5893142101577734,
+        "upper_95_percent": 0.7415823839700028
+      },
+      "accuracy": {
+        "lower_95_percent": 0.7876712328767124,
+        "upper_95_percent": 0.8493150684931506
+      },
+      "balanced_accuracy": {
+        "lower_95_percent": 0.713369030184688,
+        "upper_95_percent": 0.8110680579285656
+      },
+      "precision": {
+        "lower_95_percent": 0.4258031822144725,
+        "upper_95_percent": 0.5539568345323741
+      },
+      "sensitivity": {
+        "lower_95_percent": 0.5882352941176471,
+        "upper_95_percent": 0.7647058823529411
+      },
+      "specificity": {
+        "lower_95_percent": 0.8174273858921162,
+        "upper_95_percent": 0.8817427385892116
+      },
+      "f1": {
+        "lower_95_percent": 0.5,
+        "upper_95_percent": 0.6324235753239605
+      }
+    }
+  },
+  "confusion_matrix_layout": {
+    "rows": "True labels [0, 1]",
+    "columns": "Predicted labels [0, 1]",
+    "values": [
+      [
+        410,
+        72
+      ],
+      [
+        33,
+        69
+      ]
+    ]
+  },
+  "test_evaluation_policy": {
+    "test_evaluation_performed_once": true,
+    "test_threshold_tuning_performed": false,
+    "model_selection_after_test": false,
+    "threshold_changes_after_test": false,
+    "test_results_used_for_model_selection": false
+  },
+  "outputs": [
+    "test_access_started.json",
+    "test_predictions.csv",
+    "test_roc_curve.csv",
+    "test_precision_recall_curve.csv",
+    "test_confusion_matrix.csv",
+    "test_evaluation_summary.json"
+  ]
+}

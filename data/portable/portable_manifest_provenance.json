@@ -1,0 +1,185 @@
+{
+    "schema_version":  1,
+    "generated_utc":  "2026-11-21T01:36:13.6142360Z",
+    "dataset_root_environment_variable":  "FRACATLAS_DATASET_ROOT",
+    "path_format":  "Relative to configured external FracAtlas dataset root",
+    "transformation":  "Source path columns converted to portable relative paths. Other CSV field values preserved.",
+    "original_csv_files_modified":  false,
+    "reserved_test_images_loaded":  false,
+    "test_evaluation_performed":  false,
+    "records":  [
+                    {
+                        "original_file":  "data/manifests/cohort_v1_candidate.csv",
+                        "portable_file":  "data/portable/manifests/cohort_v1_candidate.csv",
+                        "rows":  3900,
+                        "path_columns":  [
+                                             "source_image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "source_image_path":  3900
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "source_image_path":  0
+                                                  },
+                        "original_sha256":  "f7bd406af9b0727c02021c84dcf47f06651edf32bfe47b2411923e972ea23dad",
+                        "portable_sha256":  "4c2db7467f24a7fdf87583e546a3e192ac6e57155412cf4607ac2bdcbcc0e8ae",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/manifests/cohort_v1_membership.csv",
+                        "portable_file":  "data/portable/manifests/cohort_v1_membership.csv",
+                        "rows":  4083,
+                        "path_columns":  [
+                                             "source_image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "source_image_path":  3900
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "source_image_path":  183
+                                                  },
+                        "original_sha256":  "5b4ee166de8c5d31a55c618ee5c296901628d09a814de1774b11ae70b5e060c6",
+                        "portable_sha256":  "c9f6ca34d952e1c3f331a328b6204d57d2952afe89bbc3d11955f12ac69a70cd",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/manifests/experiment_split_v1.csv",
+                        "portable_file":  "data/portable/manifests/experiment_split_v1.csv",
+                        "rows":  3900,
+                        "path_columns":  [
+                                             "source_image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "source_image_path":  3900
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "source_image_path":  0
+                                                  },
+                        "original_sha256":  "f7bd406af9b0727c02021c84dcf47f06651edf32bfe47b2411923e972ea23dad",
+                        "portable_sha256":  "4c2db7467f24a7fdf87583e546a3e192ac6e57155412cf4607ac2bdcbcc0e8ae",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/manifests/split_v1_train.csv",
+                        "portable_file":  "data/portable/manifests/split_v1_train.csv",
+                        "rows":  2730,
+                        "path_columns":  [
+                                             "source_image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "source_image_path":  2730
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "source_image_path":  0
+                                                  },
+                        "original_sha256":  "588aab54538a6ff54dc676c85417e7f37b7e92bcb413b97b8d007e2867e23603",
+                        "portable_sha256":  "ceca8f8529527be87c0f6d2e14d4837db4c42ca6f67a1113daee2d94e21d8e51",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/manifests/split_v1_valid.csv",
+                        "portable_file":  "data/portable/manifests/split_v1_valid.csv",
+                        "rows":  586,
+                        "path_columns":  [
+                                             "source_image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "source_image_path":  586
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "source_image_path":  0
+                                                  },
+                        "original_sha256":  "158011e9c1903a45ab9fb6decf8134201a15bec30646235be4b75fad090f39d1",
+                        "portable_sha256":  "ce837e8fed30f8efc09f2e337352f953fa82ab2e5bcf50cbb7c7674f4b22e251",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/manifests/split_v1_test.csv",
+                        "portable_file":  "data/portable/manifests/split_v1_test.csv",
+                        "rows":  584,
+                        "path_columns":  [
+                                             "source_image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "source_image_path":  584
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "source_image_path":  0
+                                                  },
+                        "original_sha256":  "f10e6ae688aa067cac7af05b5fcbce30caab301337f4929bd43c29324d503c82",
+                        "portable_sha256":  "c95fffa1c0b2f3b83b527a814f67dea3b1168feabe5799a440207aed8ac7c14d",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/derived/localization_masks_v1/mask_manifest.csv",
+                        "portable_file":  "data/portable/derived/localization_masks_v1/mask_manifest.csv",
+                        "rows":  3316,
+                        "path_columns":  [
+                                             "source_image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "source_image_path":  3316
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "source_image_path":  0
+                                                  },
+                        "original_sha256":  "3ce10b258d8d3ccc4c1ce2879b1213cdb5963e99ab695a19b14ee19d155f9c59",
+                        "portable_sha256":  "21f9018b28e29b3c1a8e24b02076f95f2f14d380eadf356f215f8f8a0238b186",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/derived/localization_masks_v2/mask_manifest.csv",
+                        "portable_file":  "data/portable/derived/localization_masks_v2/mask_manifest.csv",
+                        "rows":  3316,
+                        "path_columns":  [
+                                             "source_image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "source_image_path":  3316
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "source_image_path":  0
+                                                  },
+                        "original_sha256":  "4629dfedbd6ceeb6307869ef3db88c9dc149c526a4f4d96f7b6c86f75168d475",
+                        "portable_sha256":  "b25d6c84b112fd37ef99f9f8aaa4c9d610904a3a8ee42acb61cfb86821b459b4",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/audit/folder_conflict_recheck.csv",
+                        "portable_file":  "data/portable/audit/folder_conflict_recheck.csv",
+                        "rows":  2,
+                        "path_columns":  [
+                                             "fractured_path",
+                                             "non_fractured_path"
+                                         ],
+                        "converted_paths":  {
+                                                "fractured_path":  2,
+                                                "non_fractured_path":  2
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "fractured_path":  0,
+                                                      "non_fractured_path":  0
+                                                  },
+                        "original_sha256":  "d2841334caf23ba827ce9b94b2572caf3434e3f83aae3f56ab3ab395a8eaeada",
+                        "portable_sha256":  "4d1d29ac48d6ffff019d6168cc0987ccb6cb2a3ac206f34b59116fdea4ca53bf",
+                        "verified":  true
+                    },
+                    {
+                        "original_file":  "data/audit/annotation_localization_followup_v1/dimension_orientation_investigation.csv",
+                        "portable_file":  "data/portable/audit/annotation_localization_followup_v1/dimension_orientation_investigation.csv",
+                        "rows":  19,
+                        "path_columns":  [
+                                             "image_path"
+                                         ],
+                        "converted_paths":  {
+                                                "image_path":  19
+                                            },
+                        "blank_paths_preserved":  {
+                                                      "image_path":  0
+                                                  },
+                        "original_sha256":  "8b6c6f1bbb5b051f836904979296bc509dd176e274b23dbc0cae9b8db60be555",
+                        "portable_sha256":  "585a2133f4384c1e7a8bbf0c9d9e70d30bf56b76b8a56354f23b24abab6629a5",
+                        "verified":  true
+                    }
+                ]
+}

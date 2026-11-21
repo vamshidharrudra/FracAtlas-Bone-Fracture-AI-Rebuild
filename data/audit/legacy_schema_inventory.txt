@@ -1,0 +1,1399 @@
+FRACATLAS LEGACY AUDIT SCHEMA INVENTORY
+CSV files inspected: 29
+JSON files inspected: 12
+Inspection errors: 0
+
+================ CSV SCHEMAS ================
+
+FILE: stage_6_183_exclusion_provenance\15_missing_from_both_record_details.csv
+ROWS: 15
+SIZE: 2941 bytes
+COLUMNS: image_id, normalized_id, exclusion_type, original_split, clean_split, source_fractured, segmentation_manifest_entries, manifest_split, coco_image_present, coco_annotation_count, coco_width, coco_height, physical_image_file_count, physical_image_found, physical_image_paths, source_fracture_count, source_hand, source_leg, source_hip, source_shoulder, source_mixed, source_hardware, source_multiscan, source_frontal, source_lateral, source_oblique
+SAMPLE:
+[
+  {
+    "image_id": "IMG0000005.jpg",
+    "normalized_id": "IMG0000005",
+    "exclusion_type": "ABSENT_FROM_BOTH_SPLIT_FAMILIES",
+    "original_split": "NONE",
+    "clean_split": "NONE",
+    "source_fractured": "0",
+    "segmentation_manifest_entries": "0",
+    "manifest_split": "",
+    "coco_image_present": "False",
+    "coco_annotation_count": "0",
+    "coco_width": "",
+    "coco_height": "",
+    "physical_image_file_count": "1",
+    "physical_image_found": "True",
+    "physical_image_paths": "dataset\\FracAtlas\\images\\Non_fractured\\IMG0000005.jpg",
+    "source_fracture_count": "0",
+    "source_hand": "0",
+    "source_leg": "1",
+    "source_hip": "0",
+    "source_shoulder": "0",
+    "source_mixed": "0",
+    "source_hardware": "0",
+    "source_multiscan": "1",
+    "source_frontal": "0",
+    "source_lateral": "1",
+    "source_oblique": "1"
+  },
+  {
+    "image_id": "IMG0002291.jpg",
+    "normalized_id": "IMG0002291",
+    "exclusion_type": "ABSENT_FROM_BOTH_SPLIT_FAMILIES",
+    "original_split": "NONE",
+    "clean_split": "NONE",
+    "source_fractured": "0",
+    "segmentation_manifest_entries": "0",
+    "manifest_split": "",
+    "coco_image_present": "False",
+    "coco_annotation_count": "0",
+    "coco_width": "",
+    "coco_height": "",
+    "physical_image_file_count": "1",
+    "physical_image_found": "True",
+    "physical_image_paths": "dataset\\FracAtlas\\images\\Non_fractured\\IMG0002291.jpg",
+    "source_fracture_count": "0",
+    "source_hand": "0",
+    "source_leg": "1",
+    "source_hip": "0",
+    "source_shoulder": "0",
+    "source_mixed": "0",
+    "source_hardware": "0",
+    "source_multiscan": "1",
+    "source_frontal": "0",
+    "source_lateral": "1",
+    "source_oblique": "1"
+  }
+]
+
+FILE: stage_6_183_exclusion_provenance\58_clean_excluded_record_details.csv
+ROWS: 58
+SIZE: 10276 bytes
+COLUMNS: image_id, normalized_id, exclusion_type, original_split, clean_split, source_fractured, segmentation_manifest_entries, manifest_split, coco_image_present, coco_annotation_count, coco_width, coco_height, physical_image_file_count, physical_image_found, physical_image_paths, source_fracture_count, source_hand, source_leg, source_hip, source_shoulder, source_mixed, source_hardware, source_multiscan, source_frontal, source_lateral, source_oblique
+SAMPLE:
+[
+  {
+    "image_id": "IMG0004028.jpg",
+    "normalized_id": "IMG0004028",
+    "exclusion_type": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+    "original_split": "test",
+    "clean_split": "NONE",
+    "source_fractured": "0",
+    "segmentation_manifest_entries": "0",
+    "manifest_split": "",
+    "coco_image_present": "False",
+    "coco_annotation_count": "0",
+    "coco_width": "",
+    "coco_height": "",
+    "physical_image_file_count": "1",
+    "physical_image_found": "True",
+    "physical_image_paths": "dataset\\FracAtlas\\images\\Non_fractured\\IMG0004028.jpg",
+    "source_fracture_count": "0",
+    "source_hand": "0",
+    "source_leg": "1",
+    "source_hip": "0",
+    "source_shoulder": "0",
+    "source_mixed": "0",
+    "source_hardware": "0",
+    "source_multiscan": "0",
+    "source_frontal": "1",
+    "source_lateral": "0",
+    "source_oblique": "0"
+  },
+  {
+    "image_id": "IMG0004029.jpg",
+    "normalized_id": "IMG0004029",
+    "exclusion_type": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+    "original_split": "train",
+    "clean_split": "NONE",
+    "source_fractured": "0",
+    "segmentation_manifest_entries": "0",
+    "manifest_split": "",
+    "coco_image_present": "False",
+    "coco_annotation_count": "0",
+    "coco_width": "",
+    "coco_height": "",
+    "physical_image_file_count": "1",
+    "physical_image_found": "True",
+    "physical_image_paths": "dataset\\FracAtlas\\images\\Non_fractured\\IMG0004029.jpg",
+    "source_fracture_count": "0",
+    "source_hand": "0",
+    "source_leg": "1",
+    "source_hip": "0",
+    "source_shoulder": "0",
+    "source_mixed": "0",
+    "source_hardware": "0",
+    "source_multiscan": "0",
+    "source_frontal": "0",
+    "source_lateral": "1",
+    "source_oblique": "0"
+  }
+]
+
+FILE: stage_6_184_decode_exclusion_verification\current_opencv_decode_recheck.csv
+ROWS: 58
+SIZE: 7747 bytes
+COLUMNS: image_id, status, error, sha256
+SAMPLE:
+[
+  {
+    "image_id": "IMG0004028",
+    "status": "FAIL",
+    "error": "RuntimeError('OpenCV returned no decoded pixels.')",
+    "sha256": "4c271811178f7794aa69829c5f81002249671b7890304eb44829b6f7f83b8954"
+  },
+  {
+    "image_id": "IMG0004029",
+    "status": "FAIL",
+    "error": "RuntimeError('OpenCV returned no decoded pixels.')",
+    "sha256": "157cdbe3a1ed061e302f35e61a196186c707bac9a7dc761db32ce3e53166b481"
+  }
+]
+
+FILE: stage_6_184_decode_exclusion_verification\current_pillow_decode_recheck.csv
+ROWS: 58
+SIZE: 8249 bytes
+COLUMNS: image_id, status, error, sha256
+SAMPLE:
+[
+  {
+    "image_id": "IMG0004028",
+    "status": "FAIL",
+    "error": "OSError('image file is truncated (20 bytes not processed)')",
+    "sha256": "4c271811178f7794aa69829c5f81002249671b7890304eb44829b6f7f83b8954"
+  },
+  {
+    "image_id": "IMG0004029",
+    "status": "FAIL",
+    "error": "OSError('image file is truncated (22 bytes not processed)')",
+    "sha256": "157cdbe3a1ed061e302f35e61a196186c707bac9a7dc761db32ce3e53166b481"
+  }
+]
+
+FILE: stage_6_184_decode_exclusion_verification\historical_exclusion_id_coverage.csv
+ROWS: 58
+SIZE: 17162 bytes
+COLUMNS: image_id, found_in_stage4_output, historical_files
+SAMPLE:
+[
+  {
+    "image_id": "IMG0004028",
+    "found_in_stage4_output": "True",
+    "historical_files": "audit_outputs\\stage_4\\stage_4_1_smoke_test.json|audit_outputs\\stage_4\\stage_4_2_corrupt_image_investigation.json|audit_o"
+  },
+  {
+    "image_id": "IMG0004029",
+    "found_in_stage4_output": "True",
+    "historical_files": "audit_outputs\\stage_4\\stage_4_1_smoke_test.json|audit_outputs\\stage_4\\stage_4_2_corrupt_image_investigation.json|audit_o"
+  }
+]
+
+FILE: stage_6_185_unassigned_record_review\15_unassigned_current_decode_results.csv
+ROWS: 15
+SIZE: 4412 bytes
+COLUMNS: image_id, normalized_id, source_label, physical_path_count, pillow_status, pillow_error, opencv_status, opencv_error, file_sha256, file_size_bytes, coco_present, coco_annotation_count, coco_width, coco_height, coco_annotation_details, pillow_format, pillow_width, pillow_height, opencv_width, opencv_height, opencv_channels
+SAMPLE:
+[
+  {
+    "image_id": "IMG0000005.jpg",
+    "normalized_id": "IMG0000005",
+    "source_label": "0",
+    "physical_path_count": "1",
+    "pillow_status": "PASS",
+    "pillow_error": "",
+    "opencv_status": "PASS",
+    "opencv_error": "",
+    "file_sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+    "file_size_bytes": "163274",
+    "coco_present": "False",
+    "coco_annotation_count": "0",
+    "coco_width": "",
+    "coco_height": "",
+    "coco_annotation_details": "",
+    "pillow_format": "JPEG",
+    "pillow_width": "1760",
+    "pillow_height": "2140",
+    "opencv_width": "1760.0",
+    "opencv_height": "2140.0",
+    "opencv_channels": "3.0"
+  },
+  {
+    "image_id": "IMG0002291.jpg",
+    "normalized_id": "IMG0002291",
+    "source_label": "0",
+    "physical_path_count": "1",
+    "pillow_status": "PASS",
+    "pillow_error": "",
+    "opencv_status": "PASS",
+    "opencv_error": "",
+    "file_sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+    "file_size_bytes": "163274",
+    "coco_present": "False",
+    "coco_annotation_count": "0",
+    "coco_width": "",
+    "coco_height": "",
+    "coco_annotation_details": "",
+    "pillow_format": "JPEG",
+    "pillow_width": "1760",
+    "pillow_height": "2140",
+    "opencv_width": "1760.0",
+    "opencv_height": "2140.0",
+    "opencv_channels": "3.0"
+  }
+]
+
+FILE: stage_6_186_unassigned_split_provenance\15_unassigned_source_metadata_and_current_status.csv
+ROWS: 15
+SIZE: 5136 bytes
+COLUMNS: source_csv_row, image_id, hand, leg, hip, shoulder, mixed, hardware, multiscan, fractured, fracture_count, frontal, lateral, oblique, __normalized_id, normalized_id, source_label, physical_path_count, pillow_status, pillow_error, opencv_status, opencv_error, file_sha256, file_size_bytes, coco_present, coco_annotation_count, coco_width, coco_height, coco_annotation_details, pillow_format, pillow_width, pillow_height, opencv_width, opencv_height, opencv_channels
+SAMPLE:
+[
+  {
+    "source_csv_row": "7",
+    "image_id": "IMG0000005.jpg",
+    "hand": "0",
+    "leg": "1",
+    "hip": "0",
+    "shoulder": "0",
+    "mixed": "0",
+    "hardware": "0",
+    "multiscan": "1",
+    "fractured": "0",
+    "fracture_count": "0",
+    "frontal": "0",
+    "lateral": "1",
+    "oblique": "1",
+    "__normalized_id": "IMG0000005",
+    "normalized_id": "IMG0000005",
+    "source_label": "0",
+    "physical_path_count": "1",
+    "pillow_status": "PASS",
+    "pillow_error": "",
+    "opencv_status": "PASS",
+    "opencv_error": "",
+    "file_sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+    "file_size_bytes": "163274",
+    "coco_present": "False",
+    "coco_annotation_count": "0",
+    "coco_width": "",
+    "coco_height": "",
+    "coco_annotation_details": "",
+    "pillow_format": "JPEG",
+    "pillow_width": "1760",
+    "pillow_height": "2140",
+    "opencv_width": "1760.0",
+    "opencv_height": "2140.0",
+    "opencv_channels": "3.0"
+  },
+  {
+    "source_csv_row": "2262",
+    "image_id": "IMG0002291.jpg",
+    "hand": "0",
+    "leg": "1",
+    "hip": "0",
+    "shoulder": "0",
+    "mixed": "0",
+    "hardware": "0",
+    "multiscan": "1",
+    "fractured": "0",
+    "fracture_count": "0",
+    "frontal": "0",
+    "lateral": "1",
+    "oblique": "1",
+    "__normalized_id": "IMG0002291",
+    "normalized_id": "IMG0002291",
+    "source_label": "0",
+    "physical_path_count": "1",
+    "pillow_status": "PASS",
+    "pillow_error": "",
+    "opencv_status": "PASS",
+    "opencv_error": "",
+    "file_sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+    "file_size_bytes": "163274",
+    "coco_present": "False",
+    "coco_annotation_count": "0",
+    "coco_width": "",
+    "coco_height": "",
+    "coco_annotation_details": "",
+    "pillow_format": "JPEG",
+    "pillow_width": "1760",
+    "pillow_height": "2140",
+    "opencv_width": "1760.0",
+    "opencv_height": "2140.0",
+    "opencv_channels": "3.0"
+  }
+]
+
+FILE: stage_6_186_unassigned_split_provenance\per_image_project_occurrence_coverage.csv
+ROWS: 15
+SIZE: 25809 bytes
+COLUMNS: image_id, project_file_occurrence_count, files
+SAMPLE:
+[
+  {
+    "image_id": "IMG0000005",
+    "project_file_occurrence_count": "25",
+    "files": "audit_outputs\\stage_1\\stage_1_0_annotation_inventory.json|audit_outputs\\stage_1\\stage_1_0_exact_duplicates.json|audit_ou"
+  },
+  {
+    "image_id": "IMG0002291",
+    "project_file_occurrence_count": "24",
+    "files": "audit_outputs\\stage_1\\stage_1_0_annotation_inventory.json|audit_outputs\\stage_1\\stage_1_0_exact_duplicates.json|audit_ou"
+  }
+]
+
+FILE: stage_6_188_duplicate_group_split_closure\duplicate_group_split_membership.csv
+ROWS: 12
+SIZE: 2249 bytes
+COLUMNS: duplicate_group, sha256, group_size, removed_from_manifest_count, selected_representative, source_label, group_members, original_split_members, clean_split_members, representative_original_split, representative_clean_split, stage3_inventory_splits_present, all_members_same_original_split, all_members_same_clean_split
+SAMPLE:
+[
+  {
+    "duplicate_group": "DUP_0001",
+    "sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2",
+    "group_size": "2",
+    "removed_from_manifest_count": "1",
+    "selected_representative": "IMG0000001",
+    "source_label": "0",
+    "group_members": "IMG0000001|IMG0002295",
+    "original_split_members": "IMG0000001",
+    "clean_split_members": "IMG0000001",
+    "representative_original_split": "test",
+    "representative_clean_split": "test",
+    "stage3_inventory_splits_present": "",
+    "all_members_same_original_split": "True",
+    "all_members_same_clean_split": "True"
+  },
+  {
+    "duplicate_group": "DUP_0002",
+    "sha256": "2b86b8befc22c0f61caa2c5bfff974269e8970bae378e2af445b3526632d7153",
+    "group_size": "2",
+    "removed_from_manifest_count": "1",
+    "selected_representative": "IMG0000006",
+    "source_label": "0",
+    "group_members": "IMG0000006|IMG0002294",
+    "original_split_members": "IMG0000006",
+    "clean_split_members": "IMG0000006",
+    "representative_original_split": "train",
+    "representative_clean_split": "train",
+    "stage3_inventory_splits_present": "",
+    "all_members_same_original_split": "True",
+    "all_members_same_clean_split": "True"
+  }
+]
+
+FILE: stage_6_188_duplicate_group_split_closure\excluded_image_to_representative_map.csv
+ROWS: 15
+SIZE: 4794 bytes
+COLUMNS: excluded_image_id, duplicate_group, sha256, group_size, duplicate_removed_count, source_label, selected_representative, excluded_is_selected_representative, group_members, representative_original_split, representative_clean_split, original_split_members, clean_split_members, original_group_split_detail, clean_group_split_detail, stage3_inventory_splits_present
+SAMPLE:
+[
+  {
+    "excluded_image_id": "IMG0000005",
+    "duplicate_group": "DUP_0008",
+    "sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+    "group_size": "4",
+    "duplicate_removed_count": "3",
+    "source_label": "0",
+    "selected_representative": "IMG0000003",
+    "excluded_is_selected_representative": "False",
+    "group_members": "IMG0000003|IMG0000005|IMG0002291|IMG0002293",
+    "representative_original_split": "train",
+    "representative_clean_split": "train",
+    "original_split_members": "IMG0000003",
+    "clean_split_members": "IMG0000003",
+    "original_group_split_detail": "{\"IMG0000003\": [\"train\"], \"IMG0000005\": [], \"IMG0002291\": [], \"IMG0002293\": []}",
+    "clean_group_split_detail": "{\"IMG0000003\": [\"train\"], \"IMG0000005\": [], \"IMG0002291\": [], \"IMG0002293\": []}",
+    "stage3_inventory_splits_present": ""
+  },
+  {
+    "excluded_image_id": "IMG0002291",
+    "duplicate_group": "DUP_0008",
+    "sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+    "group_size": "4",
+    "duplicate_removed_count": "3",
+    "source_label": "0",
+    "selected_representative": "IMG0000003",
+    "excluded_is_selected_representative": "False",
+    "group_members": "IMG0000003|IMG0000005|IMG0002291|IMG0002293",
+    "representative_original_split": "train",
+    "representative_clean_split": "train",
+    "original_split_members": "IMG0000003",
+    "clean_split_members": "IMG0000003",
+    "original_group_split_detail": "{\"IMG0000003\": [\"train\"], \"IMG0000005\": [], \"IMG0002291\": [], \"IMG0002293\": []}",
+    "clean_group_split_detail": "{\"IMG0000003\": [\"train\"], \"IMG0000005\": [], \"IMG0002291\": [], \"IMG0002293\": []}",
+    "stage3_inventory_splits_present": ""
+  }
+]
+
+FILE: stage_6_189_current_duplicate_hash_verification\per_group_current_hash_verification.csv
+ROWS: 12
+SIZE: 1657 bytes
+COLUMNS: duplicate_group, sha256, group_size, selected_representative, representative_original_split, representative_clean_split, all_files_found_once, all_current_hashes_match, all_members_have_same_hash, all_members_strict_decode_pass
+SAMPLE:
+[
+  {
+    "duplicate_group": "DUP_0001",
+    "sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2",
+    "group_size": "2",
+    "selected_representative": "IMG0000001",
+    "representative_original_split": "test",
+    "representative_clean_split": "test",
+    "all_files_found_once": "True",
+    "all_current_hashes_match": "True",
+    "all_members_have_same_hash": "True",
+    "all_members_strict_decode_pass": "True"
+  },
+  {
+    "duplicate_group": "DUP_0002",
+    "sha256": "2b86b8befc22c0f61caa2c5bfff974269e8970bae378e2af445b3526632d7153",
+    "group_size": "2",
+    "selected_representative": "IMG0000006",
+    "representative_original_split": "train",
+    "representative_clean_split": "train",
+    "all_files_found_once": "True",
+    "all_current_hashes_match": "True",
+    "all_members_have_same_hash": "True",
+    "all_members_strict_decode_pass": "True"
+  }
+]
+
+FILE: stage_6_189_current_duplicate_hash_verification\per_image_current_hash_and_decode.csv
+ROWS: 27
+SIZE: 6996 bytes
+COLUMNS: duplicate_group, image_id, selected_representative, source_fractured, expected_group_sha256, actual_file_sha256, hash_matches_historical_group, file_status, file_path, file_size_bytes, pillow_strict_decode, pillow_error, original_split, clean_split
+SAMPLE:
+[
+  {
+    "duplicate_group": "DUP_0001",
+    "image_id": "IMG0000001",
+    "selected_representative": "True",
+    "source_fractured": "0",
+    "expected_group_sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2",
+    "actual_file_sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2",
+    "hash_matches_historical_group": "True",
+    "file_status": "FOUND",
+    "file_path": "dataset\\FracAtlas\\images\\Non_fractured\\IMG0000001.jpg",
+    "file_size_bytes": "148782",
+    "pillow_strict_decode": "PASS",
+    "pillow_error": "",
+    "original_split": "test",
+    "clean_split": "test"
+  },
+  {
+    "duplicate_group": "DUP_0001",
+    "image_id": "IMG0002295",
+    "selected_representative": "False",
+    "source_fractured": "0",
+    "expected_group_sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2",
+    "actual_file_sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2",
+    "hash_matches_historical_group": "True",
+    "file_status": "FOUND",
+    "file_path": "dataset\\FracAtlas\\images\\Non_fractured\\IMG0002295.jpg",
+    "file_size_bytes": "148782",
+    "pillow_strict_decode": "PASS",
+    "pillow_error": "",
+    "original_split": "NONE",
+    "clean_split": "NONE"
+  }
+]
+
+FILE: stage_6_194_linked_component_integrity_validation\component_integrity_results.csv
+ROWS: 5
+SIZE: 1679 bytes
+COLUMNS: historical_exact_group, candidate_visual_group, exact_hash_member_count, candidate_row_member_count, shared_connector_count, expected_component_size, reported_component_size, exact_members_match_stage_193, candidate_members_match_stage_193, component_matches_stage_193, member_flags_correct, source_records_missing, representative_count, all_current_exact_hashes_match, unique_current_exact_hash_count, strict_decode_pass_count, strict_decode_fail_count, fractured_values, fracture_count_values, fracture_label_consistent, fracture_count_consistent, metadata_conflict_columns, original_assigned_splits, clean_assigned_splits, original_train_image_ids, original_valid_image_ids, original_test_image_ids, crosses_original_splits, crosses_clean_splits, review_findings, visual_relationship_is_still_preliminary
+SAMPLE:
+[
+  {
+    "historical_exact_group": "DUP_0006",
+    "candidate_visual_group": "DUPGROUP_0001",
+    "exact_hash_member_count": "2",
+    "candidate_row_member_count": "2",
+    "shared_connector_count": "1",
+    "expected_component_size": "3",
+    "reported_component_size": "3",
+    "exact_members_match_stage_193": "True",
+    "candidate_members_match_stage_193": "True",
+    "component_matches_stage_193": "True",
+    "member_flags_correct": "True",
+    "source_records_missing": "0",
+    "representative_count": "1",
+    "all_current_exact_hashes_match": "True",
+    "unique_current_exact_hash_count": "1",
+    "strict_decode_pass_count": "2",
+    "strict_decode_fail_count": "0",
+    "fractured_values": "1",
+    "fracture_count_values": "2",
+    "fracture_label_consistent": "True",
+    "fracture_count_consistent": "True",
+    "metadata_conflict_columns": "frontal",
+    "original_assigned_splits": "test|train",
+    "clean_assigned_splits": "test|train",
+    "original_train_image_ids": "IMG0002467",
+    "original_valid_image_ids": "NONE",
+    "original_test_image_ids": "IMG0002298",
+    "crosses_original_splits": "True",
+    "crosses_clean_splits": "True",
+    "review_findings": "SOURCE_METADATA_CONFLICT",
+    "visual_relationship_is_still_preliminary": "True"
+  },
+  {
+    "historical_exact_group": "DUP_0010",
+    "candidate_visual_group": "DUPGROUP_0013",
+    "exact_hash_member_count": "2",
+    "candidate_row_member_count": "2",
+    "shared_connector_count": "1",
+    "expected_component_size": "3",
+    "reported_component_size": "3",
+    "exact_members_match_stage_193": "True",
+    "candidate_members_match_stage_193": "True",
+    "component_matches_stage_193": "True",
+    "member_flags_correct": "True",
+    "source_records_missing": "0",
+    "representative_count": "1",
+    "all_current_exact_hashes_match": "True",
+    "unique_current_exact_hash_count": "1",
+    "strict_decode_pass_count": "2",
+    "strict_decode_fail_count": "0",
+    "fractured_values": "0|1",
+    "fracture_count_values": "0|1",
+    "fracture_label_consistent": "False",
+    "fracture_count_consistent": "False",
+    "metadata_conflict_columns": "lateral|oblique",
+    "original_assigned_splits": "train|valid",
+    "clean_assigned_splits": "train|valid",
+    "original_train_image_ids": "IMG0003034",
+    "original_valid_image_ids": "IMG0004314",
+    "original_test_image_ids": "NONE",
+    "crosses_original_splits": "True",
+    "crosses_clean_splits": "True",
+    "review_findings": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|SOURCE_METADATA_CONFLICT",
+    "visual_relationship_is_still_preliminary": "True"
+  }
+]
+
+FILE: stage_6_194_linked_component_integrity_validation\cross_component_overlap.csv
+ROWS: 0
+SIZE: 64 bytes
+COLUMNS: component_a, component_b, overlapping_image_ids, overlap_count
+SAMPLE:
+[]
+
+FILE: stage_6_194_linked_component_integrity_validation\revalidated_component_members.csv
+ROWS: 17
+SIZE: 2223 bytes
+COLUMNS: historical_exact_group, candidate_visual_group, image_id, relationship_type, current_hash_matches, strict_decode, fractured, fracture_count, hand, leg, hip, shoulder, mixed, hardware, multiscan, frontal, lateral, oblique, original_split, clean_split, source_record_found
+SAMPLE:
+[
+  {
+    "historical_exact_group": "DUP_0006",
+    "candidate_visual_group": "DUPGROUP_0001",
+    "image_id": "IMG0002298",
+    "relationship_type": "EXACT_AND_VISUAL_CONNECTOR",
+    "current_hash_matches": "True",
+    "strict_decode": "PASS",
+    "fractured": "1",
+    "fracture_count": "2",
+    "hand": "1",
+    "leg": "0",
+    "hip": "0",
+    "shoulder": "0",
+    "mixed": "0",
+    "hardware": "0",
+    "multiscan": "1",
+    "frontal": "0",
+    "lateral": "1",
+    "oblique": "0",
+    "original_split": "test",
+    "clean_split": "test",
+    "source_record_found": "True"
+  },
+  {
+    "historical_exact_group": "DUP_0006",
+    "candidate_visual_group": "DUPGROUP_0001",
+    "image_id": "IMG0002379",
+    "relationship_type": "EXACT_HASH_MEMBER",
+    "current_hash_matches": "True",
+    "strict_decode": "PASS",
+    "fractured": "1",
+    "fracture_count": "2",
+    "hand": "1",
+    "leg": "0",
+    "hip": "0",
+    "shoulder": "0",
+    "mixed": "0",
+    "hardware": "0",
+    "multiscan": "1",
+    "frontal": "1",
+    "lateral": "1",
+    "oblique": "0",
+    "original_split": "NONE",
+    "clean_split": "NONE",
+    "source_record_found": "True"
+  }
+]
+
+FILE: stage_6_196_integrated_group_register\integrated_component_register.csv
+ROWS: 58
+SIZE: 10823 bytes
+COLUMNS: integrated_component, candidate_group_count, exact_hash_group_count, candidate_group_ids, exact_hash_group_ids, image_count, image_ids, train_image_ids, validation_image_ids, test_image_ids, original_split_coverage, clean_split_coverage, fractured_values, fracture_count_values, label_consistency, count_consistency, metadata_conflict_columns, missing_source_ids, exact_hashes_verified, review_status, visual_matches_remain_preliminary, split_assignment_made
+SAMPLE:
+[
+  {
+    "integrated_component": "ICOMP_001",
+    "candidate_group_count": "1",
+    "exact_hash_group_count": "1",
+    "candidate_group_ids": "DUPGROUP_0016",
+    "exact_hash_group_ids": "DUP_0001",
+    "image_count": "3",
+    "image_ids": "IMG0000001|IMG0001508|IMG0002295",
+    "train_image_ids": "IMG0001508",
+    "validation_image_ids": "NONE",
+    "test_image_ids": "IMG0000001",
+    "original_split_coverage": "test|train",
+    "clean_split_coverage": "test|train",
+    "fractured_values": "0",
+    "fracture_count_values": "0",
+    "label_consistency": "True",
+    "count_consistency": "True",
+    "metadata_conflict_columns": "NONE",
+    "missing_source_ids": "NONE",
+    "exact_hashes_verified": "True",
+    "review_status": "CROSS_SPLIT_REVIEW_REQUIRED",
+    "visual_matches_remain_preliminary": "True",
+    "split_assignment_made": "False"
+  },
+  {
+    "integrated_component": "ICOMP_002",
+    "candidate_group_count": "0",
+    "exact_hash_group_count": "1",
+    "candidate_group_ids": "NONE",
+    "exact_hash_group_ids": "DUP_0002",
+    "image_count": "2",
+    "image_ids": "IMG0000006|IMG0002294",
+    "train_image_ids": "IMG0000006",
+    "validation_image_ids": "NONE",
+    "test_image_ids": "NONE",
+    "original_split_coverage": "train",
+    "clean_split_coverage": "train",
+    "fractured_values": "0",
+    "fracture_count_values": "0",
+    "label_consistency": "True",
+    "count_consistency": "True",
+    "metadata_conflict_columns": "frontal|oblique",
+    "missing_source_ids": "NONE",
+    "exact_hashes_verified": "True",
+    "review_status": "METADATA_REVIEW_REQUIRED",
+    "visual_matches_remain_preliminary": "True",
+    "split_assignment_made": "False"
+  }
+]
+
+FILE: stage_6_196_integrated_group_register\integrated_image_membership.csv
+ROWS: 124
+SIZE: 8639 bytes
+COLUMNS: integrated_component, image_id, candidate_group_membership, exact_group_membership, fractured, fracture_count, original_split, clean_split, current_exact_hash_result
+SAMPLE:
+[
+  {
+    "integrated_component": "ICOMP_001",
+    "image_id": "IMG0000001",
+    "candidate_group_membership": "DUPGROUP_0016",
+    "exact_group_membership": "DUP_0001",
+    "fractured": "0",
+    "fracture_count": "0",
+    "original_split": "test",
+    "clean_split": "test",
+    "current_exact_hash_result": "True"
+  },
+  {
+    "integrated_component": "ICOMP_001",
+    "image_id": "IMG0001508",
+    "candidate_group_membership": "DUPGROUP_0016",
+    "exact_group_membership": "NONE",
+    "fractured": "0",
+    "fracture_count": "0",
+    "original_split": "train",
+    "clean_split": "train",
+    "current_exact_hash_result": "NOT_APPLICABLE"
+  }
+]
+
+FILE: stage_6_196_integrated_group_register\shared_image_link_crosswalk.csv
+ROWS: 5
+SIZE: 267 bytes
+COLUMNS: image_id, node_a, node_b
+SAMPLE:
+[
+  {
+    "image_id": "IMG0000001",
+    "node_a": "VISUAL:DUPGROUP_0016",
+    "node_b": "EXACT:DUP_0001"
+  },
+  {
+    "image_id": "IMG0002298",
+    "node_a": "VISUAL:DUPGROUP_0001",
+    "node_b": "EXACT:DUP_0006"
+  }
+]
+
+FILE: stage_6_202_integrated_risk_reconciliation\master_integrated_risk_register.csv
+ROWS: 58
+SIZE: 17062 bytes
+COLUMNS: integrated_component, candidate_group_ids, image_ids, original_split_coverage, fracture_label_conflict, fracture_count_conflict, metadata_conflict, test_split_involved, visual_review_present, identity_confirmation_pending, risk_count, risk_categories, reconciled_priority, existing_priority, existing_disposition, existing_future_action, dataset_action_authorized
+SAMPLE:
+[
+  {
+    "integrated_component": "ICOMP_008",
+    "candidate_group_ids": "DUPGROUP_0013",
+    "image_ids": "IMG0003034|IMG0004314|IMG0004341",
+    "original_split_coverage": "train|valid",
+    "fracture_label_conflict": "True",
+    "fracture_count_conflict": "True",
+    "metadata_conflict": "True",
+    "test_split_involved": "False",
+    "visual_review_present": "False",
+    "identity_confirmation_pending": "False",
+    "risk_count": "3",
+    "risk_categories": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|METADATA_CONFLICT",
+    "reconciled_priority": "CRITICAL",
+    "existing_priority": "CRITICAL",
+    "existing_disposition": "HOLD_LABEL_ADJUDICATION",
+    "existing_future_action": "Do not resolve labels or assign this component to a corrected split until the source-label conflict is reviewed.",
+    "dataset_action_authorized": "False"
+  },
+  {
+    "integrated_component": "ICOMP_022",
+    "candidate_group_ids": "DUPGROUP_0011",
+    "image_ids": "IMG0002998|IMG0004280",
+    "original_split_coverage": "test|train",
+    "fracture_label_conflict": "True",
+    "fracture_count_conflict": "True",
+    "metadata_conflict": "False",
+    "test_split_involved": "True",
+    "visual_review_present": "False",
+    "identity_confirmation_pending": "False",
+    "risk_count": "3",
+    "risk_categories": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW",
+    "reconciled_priority": "CRITICAL",
+    "existing_priority": "CRITICAL",
+    "existing_disposition": "HOLD_LABEL_ADJUDICATION",
+    "existing_future_action": "Do not resolve labels or assign this component to a corrected split until the source-label conflict is reviewed.",
+    "dataset_action_authorized": "False"
+  }
+]
+
+FILE: stage_6_203_final_leakage_assessment\checkpoint_counterpart_exposure.csv
+ROWS: 14
+SIZE: 876 bytes
+COLUMNS: image_id, duplicate_group, stage_6_12_replay_presentations, stage_6_33_replay_presentations, stage_6_75_replay_presentations, stage_6_109_replay_presentations, stage_6_129_replay_presentations, total_reconstructed_presentations, included_in_primary_lineage
+SAMPLE:
+[
+  {
+    "image_id": "IMG0002998",
+    "duplicate_group": "DUPGROUP_0011",
+    "stage_6_12_replay_presentations": "21",
+    "stage_6_33_replay_presentations": "31",
+    "stage_6_75_replay_presentations": "17",
+    "stage_6_109_replay_presentations": "11",
+    "stage_6_129_replay_presentations": "8",
+    "total_reconstructed_presentations": "88",
+    "included_in_primary_lineage": "True"
+  },
+  {
+    "image_id": "IMG0004320",
+    "duplicate_group": "DUPGROUP_0012",
+    "stage_6_12_replay_presentations": "29",
+    "stage_6_33_replay_presentations": "23",
+    "stage_6_75_replay_presentations": "7",
+    "stage_6_109_replay_presentations": "18",
+    "stage_6_129_replay_presentations": "6",
+    "total_reconstructed_presentations": "83",
+    "included_in_primary_lineage": "True"
+  }
+]
+
+FILE: stage_6_203_final_leakage_assessment\leakage_evidence_register.csv
+ROWS: 9
+SIZE: 1056 bytes
+COLUMNS: evidence_item, count, interpretation, evidence_limit
+SAMPLE:
+[
+  {
+    "evidence_item": "Test-involved duplicate groups",
+    "count": "29",
+    "interpretation": "22 train-test and 7 validation-test groups",
+    "evidence_limit": "Verified duplicate audit"
+  },
+  {
+    "evidence_item": "Exact decoded-pixel test-involved groups",
+    "count": "18",
+    "interpretation": "14 train-test and 4 validation-test",
+    "evidence_limit": "Pixel equivalence; not patient identity"
+  }
+]
+
+FILE: stage_6_203_final_leakage_assessment\source_test_involved_groups.csv
+ROWS: 29
+SIZE: 7188 bytes
+COLUMNS: duplicate_group_id, evidence_tier, identity_assessment, identity_review_status, test_image, test_label, counterpart_image, counterpart_split, counterpart_label, split_pair, exact_exif_pixel_match, source_fracture_label_conflict, fracture_count_conflict, body_region_metadata_conflict, view_metadata_conflict, independent_human_review, clinical_label_adjudication, automatic_dataset_action
+SAMPLE:
+[
+  {
+    "duplicate_group_id": "DUPGROUP_0001",
+    "evidence_tier": "TIER_2_HIGH_CONFIDENCE_VISUAL_CANDIDATE",
+    "identity_assessment": "HIGH_CONFIDENCE_VISUAL_MATCH",
+    "identity_review_status": "PENDING_INDEPENDENT_CONFIRMATION",
+    "test_image": "img0002298.jpg",
+    "test_label": "1",
+    "counterpart_image": "img0002467.jpg",
+    "counterpart_split": "train",
+    "counterpart_label": "1",
+    "split_pair": "train|test",
+    "exact_exif_pixel_match": "False",
+    "source_fracture_label_conflict": "False",
+    "fracture_count_conflict": "False",
+    "body_region_metadata_conflict": "False",
+    "view_metadata_conflict": "False",
+    "independent_human_review": "PENDING",
+    "clinical_label_adjudication": "NOT_PERFORMED",
+    "automatic_dataset_action": "NONE"
+  },
+  {
+    "duplicate_group_id": "DUPGROUP_0004",
+    "evidence_tier": "TIER_2_HIGH_CONFIDENCE_VISUAL_CANDIDATE",
+    "identity_assessment": "HIGH_CONFIDENCE_VISUAL_MATCH",
+    "identity_review_status": "PENDING_INDEPENDENT_CONFIRMATION",
+    "test_image": "img0004068.jpg",
+    "test_label": "1",
+    "counterpart_image": "img0002653.jpg",
+    "counterpart_split": "valid",
+    "counterpart_label": "1",
+    "split_pair": "valid|test",
+    "exact_exif_pixel_match": "False",
+    "source_fracture_label_conflict": "False",
+    "fracture_count_conflict": "False",
+    "body_region_metadata_conflict": "False",
+    "view_metadata_conflict": "False",
+    "independent_human_review": "PENDING",
+    "clinical_label_adjudication": "NOT_PERFORMED",
+    "automatic_dataset_action": "NONE"
+  }
+]
+
+FILE: stage_6_204_final_integrity_verification\image_integrity_inventory.csv
+ROWS: 4083
+SIZE: 583734 bytes
+COLUMNS: image_id, physical_matches, file, decode_status, decode_error, sha256
+SAMPLE:
+[
+  {
+    "image_id": "IMG0000000.jpg",
+    "physical_matches": "1",
+    "file": "dataset\\FracAtlas\\images\\Non_fractured\\IMG0000000.jpg",
+    "decode_status": "PASS",
+    "decode_error": "",
+    "sha256": "336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b"
+  },
+  {
+    "image_id": "IMG0000001.jpg",
+    "physical_matches": "1",
+    "file": "dataset\\FracAtlas\\images\\Non_fractured\\IMG0000001.jpg",
+    "decode_status": "PASS",
+    "decode_error": "",
+    "sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2"
+  }
+]
+
+FILE: stage_6_204_final_integrity_verification\split_integrity_verification.csv
+ROWS: 6
+SIZE: 954 bytes
+COLUMNS: split, rows, unique_ids, duplicate_rows, unknown_source_ids, split_label_column, source_label_mismatches, csv_columns
+SAMPLE:
+[
+  {
+    "split": "original_train",
+    "rows": "2847",
+    "unique_ids": "2847",
+    "duplicate_rows": "0",
+    "unknown_source_ids": "0",
+    "split_label_column": "label",
+    "source_label_mismatches": "0",
+    "csv_columns": "duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256"
+  },
+  {
+    "split": "original_valid",
+    "rows": "609",
+    "unique_ids": "609",
+    "duplicate_rows": "0",
+    "unknown_source_ids": "0",
+    "split_label_column": "label",
+    "source_label_mismatches": "0",
+    "csv_columns": "duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256"
+  }
+]
+
+FILE: stage_6_205_final_evaluator_audit_report\audit_artifact_manifest.csv
+ROWS: 8
+SIZE: 832 bytes
+COLUMNS: file, bytes, sha256
+SAMPLE:
+[
+  {
+    "file": "checkpoint_exposure_register.csv",
+    "bytes": "876",
+    "sha256": "a234372639c3ed5a9363be5d0a0f9a65d145be3c55ff04379d42aa0a5aed0bf8"
+  },
+  {
+    "file": "checkpoint_hash_reconciliation.csv",
+    "bytes": "1049",
+    "sha256": "069bcd953a128e4fb050832e606114307a40ec83709c3f78f7855c603a64a66b"
+  }
+]
+
+FILE: stage_6_205_final_evaluator_audit_report\final_findings_register.csv
+ROWS: 13
+SIZE: 2593 bytes
+COLUMNS: finding_id, topic, severity, evidence, interpretation_or_limit
+SAMPLE:
+[
+  {
+    "finding_id": "F-01",
+    "topic": "Split contamination",
+    "severity": "HIGH",
+    "evidence": "29 duplicate/candidate groups cross the test boundary: 22 train-test and 7 validation-test.",
+    "interpretation_or_limit": "Image-level evaluation independence is compromised for affected cases."
+  },
+  {
+    "finding_id": "F-02",
+    "topic": "Exact image duplication",
+    "severity": "HIGH",
+    "evidence": "18 test-involved groups have exact decoded-pixel matches.",
+    "interpretation_or_limit": "Exact pixel equivalence establishes image duplication, not patient or exam identity."
+  }
+]
+
+FILE: stage_6_205_final_evaluator_audit_report\final_integrated_risk_register.csv
+ROWS: 58
+SIZE: 10218 bytes
+COLUMNS: integrated_component, candidate_group_ids, original_split_coverage, label_conflict, fracture_count_conflict, count_conflict_excluding_label_overlap, count_conflict_overlapping_label_conflict, metadata_conflict, cross_split_test_boundary, formal_test_boundary_review, visual_review, explicit_identity_uncertainty, ai_possible_visual_match, risk_categories, corrected_priority, existing_disposition, dataset_action_authorized
+SAMPLE:
+[
+  {
+    "integrated_component": "ICOMP_001",
+    "candidate_group_ids": "DUPGROUP_0016",
+    "original_split_coverage": "test|train",
+    "label_conflict": "False",
+    "fracture_count_conflict": "False",
+    "count_conflict_excluding_label_overlap": "False",
+    "count_conflict_overlapping_label_conflict": "False",
+    "metadata_conflict": "False",
+    "cross_split_test_boundary": "True",
+    "formal_test_boundary_review": "True",
+    "visual_review": "True",
+    "explicit_identity_uncertainty": "False",
+    "ai_possible_visual_match": "True",
+    "risk_categories": "CROSS_SPLIT_TEST_BOUNDARY|FORMAL_TEST_BOUNDARY_REVIEW|VISUAL_REVIEW|AI_POSSIBLE_VISUAL_MATCH",
+    "corrected_priority": "HIGH",
+    "existing_disposition": "TEST_BOUNDARY_REVIEW",
+    "dataset_action_authorized": "False"
+  },
+  {
+    "integrated_component": "ICOMP_002",
+    "candidate_group_ids": "NONE",
+    "original_split_coverage": "train",
+    "label_conflict": "False",
+    "fracture_count_conflict": "False",
+    "count_conflict_excluding_label_overlap": "False",
+    "count_conflict_overlapping_label_conflict": "False",
+    "metadata_conflict": "True",
+    "cross_split_test_boundary": "False",
+    "formal_test_boundary_review": "False",
+    "visual_review": "False",
+    "explicit_identity_uncertainty": "False",
+    "ai_possible_visual_match": "False",
+    "risk_categories": "METADATA_CONFLICT",
+    "corrected_priority": "HIGH",
+    "existing_disposition": "HOLD_METADATA_REVIEW",
+    "dataset_action_authorized": "False"
+  }
+]
+
+FILE: stage_6_205_final_evaluator_audit_report\integrity_exceptions.csv
+ROWS: 62
+SIZE: 11609 bytes
+COLUMNS: exception_type, stage, image_id, physical_matches, decode_status, decode_error, fractured, fracture_count, file, expected_sha256, disposition
+SAMPLE:
+[
+  {
+    "exception_type": "NO_UNIQUE_PHYSICAL_IMAGE_MATCH",
+    "stage": "6.204",
+    "image_id": "IMG0003375.jpg",
+    "physical_matches": "2",
+    "decode_status": "NOT_CHECKED",
+    "decode_error": "Missing or multiple physical matches",
+    "fractured": "1",
+    "fracture_count": "1",
+    "file": "",
+    "expected_sha256": "",
+    "disposition": "RECORDED_ONLY_NOT_REPAIRED"
+  },
+  {
+    "exception_type": "NO_UNIQUE_PHYSICAL_IMAGE_MATCH",
+    "stage": "6.204",
+    "image_id": "IMG0003376.jpg",
+    "physical_matches": "2",
+    "decode_status": "NOT_CHECKED",
+    "decode_error": "Missing or multiple physical matches",
+    "fractured": "1",
+    "fracture_count": "1",
+    "file": "",
+    "expected_sha256": "",
+    "disposition": "RECORDED_ONLY_NOT_REPAIRED"
+  }
+]
+
+FILE: stage_6_205_final_evaluator_audit_report\split_integrity_register.csv
+ROWS: 6
+SIZE: 954 bytes
+COLUMNS: split, rows, unique_ids, duplicate_rows, unknown_source_ids, split_label_column, source_label_mismatches, csv_columns
+SAMPLE:
+[
+  {
+    "split": "original_train",
+    "rows": "2847",
+    "unique_ids": "2847",
+    "duplicate_rows": "0",
+    "unknown_source_ids": "0",
+    "split_label_column": "label",
+    "source_label_mismatches": "0",
+    "csv_columns": "duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256"
+  },
+  {
+    "split": "original_valid",
+    "rows": "609",
+    "unique_ids": "609",
+    "duplicate_rows": "0",
+    "unknown_source_ids": "0",
+    "split_label_column": "label",
+    "source_label_mismatches": "0",
+    "csv_columns": "duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256"
+  }
+]
+
+================ JSON SCHEMAS ================
+
+FILE: stage_6_183_exclusion_provenance\audit_summary.json
+TOP-LEVEL KEYS: stage, excluded_records_examined, original_only_records, missing_from_both_records, register_inventory, excluded_ids_matched_to_any_duplicate_register, excluded_ids_not_matched_to_duplicate_register, duplicate_register_match_rows, project_text_files_scanned, large_files_skipped, provenance_search_hits, source_dataset_modified, split_files_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.183",
+  "excluded_records_examined": "73",
+  "original_only_records": "58",
+  "missing_from_both_records": "15",
+  "register_inventory": "LIST (3 items)",
+  "excluded_ids_matched_to_any_duplicate_register": "0",
+  "excluded_ids_not_matched_to_duplicate_register": "73",
+  "duplicate_register_match_rows": "0",
+  "project_text_files_scanned": "480",
+  "large_files_skipped": "0",
+  "provenance_search_hits": "414",
+  "source_dataset_modified": "False",
+  "split_files_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_184_decode_exclusion_verification\audit_summary.json
+TOP-LEVEL KEYS: stage, historical_stage4_script_found, historical_stage4_report_found, historical_stage4_report_top_level_keys, clean_excluded_records, clean_excluded_by_original_split, records_never_assigned_to_original_splits, clean_excluded_ids_found_in_stage4_outputs, clean_excluded_ids_not_found_in_stage4_outputs, pillow_available, pillow_current_decode_results, opencv_available, opencv_current_decode_results, historical_decode_failure_recovered, source_dataset_modified, split_files_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.184",
+  "historical_stage4_script_found": "True",
+  "historical_stage4_report_found": "True",
+  "historical_stage4_report_top_level_keys": "LIST (17 items)",
+  "clean_excluded_records": "58",
+  "clean_excluded_by_original_split": "OBJECT (3 keys)",
+  "records_never_assigned_to_original_splits": "15",
+  "clean_excluded_ids_found_in_stage4_outputs": "58",
+  "clean_excluded_ids_not_found_in_stage4_outputs": "0",
+  "pillow_available": "True",
+  "pillow_current_decode_results": "OBJECT (1 keys)",
+  "opencv_available": "True",
+  "opencv_current_decode_results": "OBJECT (1 keys)",
+  "historical_decode_failure_recovered": "False",
+  "source_dataset_modified": "False",
+  "split_files_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_185_unassigned_record_review\audit_summary.json
+TOP-LEVEL KEYS: stage, historical_58_exclusions, historical_58_ids_with_error_record_matches, historical_58_ids_without_error_record_match, unassigned_records_examined, unassigned_source_label_counts, unassigned_pillow_results, unassigned_opencv_results, unassigned_coco_image_count, unassigned_coco_annotation_total, source_dataset_modified, split_files_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.185",
+  "historical_58_exclusions": "58",
+  "historical_58_ids_with_error_record_matches": "58",
+  "historical_58_ids_without_error_record_match": "0",
+  "unassigned_records_examined": "15",
+  "unassigned_source_label_counts": "OBJECT (2 keys)",
+  "unassigned_pillow_results": "OBJECT (2 keys)",
+  "unassigned_opencv_results": "OBJECT (2 keys)",
+  "unassigned_coco_image_count": "4",
+  "unassigned_coco_annotation_total": "7",
+  "source_dataset_modified": "False",
+  "split_files_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_186_unassigned_split_provenance\audit_summary.json
+TOP-LEVEL KEYS: stage, unassigned_records, source_metadata_matches, project_text_files_scanned, large_files_skipped, files_containing_any_unassigned_id, records_found_in_any_project_text_file, records_without_any_project_text_occurrence, historical_split_manifest_files_with_matches, candidate_split_creation_scripts, source_dataset_modified, split_files_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.186",
+  "unassigned_records": "15",
+  "source_metadata_matches": "15",
+  "project_text_files_scanned": "935",
+  "large_files_skipped": "0",
+  "files_containing_any_unassigned_id": "40",
+  "records_found_in_any_project_text_file": "15",
+  "records_without_any_project_text_occurrence": "0",
+  "historical_split_manifest_files_with_matches": "0",
+  "candidate_split_creation_scripts": "65",
+  "source_dataset_modified": "False",
+  "split_files_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_188_duplicate_group_split_closure\audit_summary.json
+TOP-LEVEL KEYS: stage, excluded_targets, targets_mapped_to_duplicate_resolution, targets_without_duplicate_resolution, targets_with_multiple_resolution_matches, unique_duplicate_groups_involved, groups_with_representative_in_original_splits, groups_with_representative_in_clean_splits, groups_with_no_member_in_original_splits, groups_with_no_member_in_clean_splits, source_dataset_modified, split_files_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.188",
+  "excluded_targets": "15",
+  "targets_mapped_to_duplicate_resolution": "15",
+  "targets_without_duplicate_resolution": "LIST (0 items)",
+  "targets_with_multiple_resolution_matches": "LIST (0 items)",
+  "unique_duplicate_groups_involved": "12",
+  "groups_with_representative_in_original_splits": "12",
+  "groups_with_representative_in_clean_splits": "11",
+  "groups_with_no_member_in_original_splits": "0",
+  "groups_with_no_member_in_clean_splits": "1",
+  "source_dataset_modified": "False",
+  "split_files_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_189_current_duplicate_hash_verification\audit_summary.json
+TOP-LEVEL KEYS: stage, duplicate_groups_checked, physical_images_checked, files_found_once, files_missing_or_ambiguous, current_hashes_matching_historical_group, pillow_decode_results, groups_with_all_hashes_matching, groups_with_all_members_strict_decode_pass, groups_with_representative_in_original_splits, groups_with_representative_in_clean_splits, source_dataset_modified, split_files_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.189",
+  "duplicate_groups_checked": "12",
+  "physical_images_checked": "27",
+  "files_found_once": "27",
+  "files_missing_or_ambiguous": "0",
+  "current_hashes_matching_historical_group": "27",
+  "pillow_decode_results": "OBJECT (2 keys)",
+  "groups_with_all_hashes_matching": "12",
+  "groups_with_all_members_strict_decode_pass": "11",
+  "groups_with_representative_in_original_splits": "12",
+  "groups_with_representative_in_clean_splits": "11",
+  "source_dataset_modified": "False",
+  "split_files_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_194_linked_component_integrity_validation\audit_summary.json
+TOP-LEVEL KEYS: stage, components_checked, unique_component_image_rows, unique_component_image_ids, components_reconstructing_correctly, components_with_correct_member_flags, components_with_all_source_records, components_with_verified_exact_hashes, components_with_fracture_label_conflicts, components_with_fracture_count_conflicts, components_with_metadata_conflicts, components_crossing_original_splits, components_crossing_clean_splits, cross_component_overlap_pairs, candidate_visual_matches_confirmed_as_exact, source_dataset_modified, split_files_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.194",
+  "components_checked": "5",
+  "unique_component_image_rows": "17",
+  "unique_component_image_ids": "17",
+  "components_reconstructing_correctly": "5",
+  "components_with_correct_member_flags": "5",
+  "components_with_all_source_records": "5",
+  "components_with_verified_exact_hashes": "5",
+  "components_with_fracture_label_conflicts": "1",
+  "components_with_fracture_count_conflicts": "1",
+  "components_with_metadata_conflicts": "2",
+  "components_crossing_original_splits": "5",
+  "components_crossing_clean_splits": "5",
+  "cross_component_overlap_pairs": "0",
+  "candidate_visual_matches_confirmed_as_exact": "False",
+  "source_dataset_modified": "False",
+  "split_files_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_196_integrated_group_register\audit_summary.json
+TOP-LEVEL KEYS: stage, candidate_groups, exact_hash_groups, total_nodes, integrated_components, image_membership_rows, unique_image_ids, shared_image_links, components_with_label_or_count_review, components_with_metadata_review, components_crossing_splits, visual_matches_confirmed_as_exact, automatic_split_changes, source_dataset_modified, split_files_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.196",
+  "candidate_groups": "51",
+  "exact_hash_groups": "12",
+  "total_nodes": "63",
+  "integrated_components": "58",
+  "image_membership_rows": "124",
+  "unique_image_ids": "124",
+  "shared_image_links": "5",
+  "components_with_label_or_count_review": "6",
+  "components_with_metadata_review": "6",
+  "components_crossing_splits": "51",
+  "visual_matches_confirmed_as_exact": "False",
+  "automatic_split_changes": "False",
+  "source_dataset_modified": "False",
+  "split_files_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_202_integrated_risk_reconciliation\audit_summary.json
+TOP-LEVEL KEYS: stage, integrated_components, priority_counts, risk_category_combinations, components_with_any_flagged_risk, critical_label_conflict_components, test_involved_components, visual_review_components, identity_confirmation_pending_components, source_modified, splits_modified, labels_modified, images_modified, checkpoints_modified, dataset_action_authorized
+VALUE PREVIEW:
+{
+  "stage": "6.202",
+  "integrated_components": "58",
+  "priority_counts": "OBJECT (4 keys)",
+  "risk_category_combinations": "OBJECT (11 keys)",
+  "components_with_any_flagged_risk": "40",
+  "critical_label_conflict_components": "2",
+  "test_involved_components": "30",
+  "visual_review_components": "10",
+  "identity_confirmation_pending_components": "10",
+  "source_modified": "False",
+  "splits_modified": "False",
+  "labels_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False",
+  "dataset_action_authorized": "False"
+}
+
+FILE: stage_6_203_final_leakage_assessment\audit_summary.json
+TOP-LEVEL KEYS: stage, test_involved_duplicate_groups, train_test_groups, validation_test_groups, exact_pixel_test_involved_groups, high_confidence_visual_candidates, probable_visual_candidates, uncertain_visual_candidates, exact_train_side_counterpart_images, primary_lineage, sampler_replay_stages, reconstructed_sampler_presentations, stage_6_8_exact_counterpart_membership, stage_6_8_exact_sample_exposure, stage_6_74_separate_branch_included_in_total, test_split_loaded_in_stage_6_129_script, patient_or_exam_identity_established, patient_level_leakage_assessed, metric_inflation_quantified, test_predictions_used, retraining_performed, source_modified, splits_modified, labels_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.203",
+  "test_involved_duplicate_groups": "29",
+  "train_test_groups": "22",
+  "validation_test_groups": "7",
+  "exact_pixel_test_involved_groups": "18",
+  "high_confidence_visual_candidates": "8",
+  "probable_visual_candidates": "2",
+  "uncertain_visual_candidates": "1",
+  "exact_train_side_counterpart_images": "14",
+  "primary_lineage": "LIST (6 items)",
+  "sampler_replay_stages": "LIST (5 items)",
+  "reconstructed_sampler_presentations": "371",
+  "stage_6_8_exact_counterpart_membership": "2",
+  "stage_6_8_exact_sample_exposure": "UNKNOWN",
+  "stage_6_74_separate_branch_included_in_total": "False",
+  "test_split_loaded_in_stage_6_129_script": "False",
+  "patient_or_exam_identity_established": "False",
+  "patient_level_leakage_assessed": "False",
+  "metric_inflation_quantified": "False",
+  "test_predictions_used": "False",
+  "retraining_performed": "False",
+  "source_modified": "False",
+  "splits_modified": "False",
+  "labels_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_204_final_integrity_verification\audit_summary.json
+TOP-LEVEL KEYS: stage, source_records, source_unique_ids, split_row_counts, original_split_union, clean_split_union, original_only_vs_clean, clean_only_vs_original, unassigned_from_original, original_cross_split_overlap_count, clean_cross_split_overlap_count, shared_assignment_changes, duplicate_split_rows, unknown_source_ids_across_splits, split_label_validation_available, split_label_validation_not_available, split_label_mismatches_where_checked, source_images_with_one_physical_match, source_images_missing_or_multiple, strict_decode_pass, strict_decode_fail, original_only_images_found, original_only_images_failing_decode, checkpoint_files_discovered, historical_checkpoint_hash_matches, historical_checkpoint_hashes_checked, prior_audit_outputs_present, prior_audit_outputs_expected, source_modified, splits_modified, labels_modified, images_modified, checkpoints_modified
+VALUE PREVIEW:
+{
+  "stage": "6.204",
+  "source_records": "4083",
+  "source_unique_ids": "4083",
+  "split_row_counts": "OBJECT (6 keys)",
+  "original_split_union": "4068",
+  "clean_split_union": "4010",
+  "original_only_vs_clean": "58",
+  "clean_only_vs_original": "0",
+  "unassigned_from_original": "15",
+  "original_cross_split_overlap_count": "0",
+  "clean_cross_split_overlap_count": "0",
+  "shared_assignment_changes": "0",
+  "duplicate_split_rows": "0",
+  "unknown_source_ids_across_splits": "0",
+  "split_label_validation_available": "6",
+  "split_label_validation_not_available": "0",
+  "split_label_mismatches_where_checked": "0",
+  "source_images_with_one_physical_match": "4081",
+  "source_images_missing_or_multiple": "2",
+  "strict_decode_pass": "4022",
+  "strict_decode_fail": "59",
+  "original_only_images_found": "58",
+  "original_only_images_failing_decode": "58",
+  "checkpoint_files_discovered": "19",
+  "historical_checkpoint_hash_matches": "6",
+  "historical_checkpoint_hashes_checked": "7",
+  "prior_audit_outputs_present": "6",
+  "prior_audit_outputs_expected": "6",
+  "source_modified": "False",
+  "splits_modified": "False",
+  "labels_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False"
+}
+
+FILE: stage_6_205_final_evaluator_audit_report\final_audit_summary.json
+TOP-LEVEL KEYS: stage, audit_status, integrated_components, integrated_priority_counts, critical_label_conflict_components, fracture_count_conflict_components_including_overlap, metadata_hold_components, cross_test_boundary_components, formal_test_boundary_review_components, visual_review_components, test_involved_duplicate_candidate_groups, exact_pixel_test_involved_groups, visual_candidate_breakdown, exact_train_side_counterpart_images, reconstructed_sampler_presentations, patient_level_leakage_assessed, metric_inflation_quantified, source_records, original_split_union, clean_split_union, original_only_vs_clean, unassigned_from_original, split_duplicate_rows, split_unknown_source_ids, split_label_mismatches_where_checked, source_images_strict_decode_pass, source_images_strict_decode_fail, source_images_not_checked_due_to_nonunique_match, source_images_without_one_physical_match, historical_checkpoint_hash_matches, historical_checkpoint_hashes_not_found, integrity_exception_rows, test_predictions_used, retraining_performed, source_modified, splits_modified, labels_modified, images_modified, checkpoints_modified, dataset_action_authorized
+VALUE PREVIEW:
+{
+  "stage": "6.205",
+  "audit_status": "COMPLETED_WITH_DOCUMENTED_EXCEPTIONS",
+  "integrated_components": "58",
+  "integrated_priority_counts": "OBJECT (4 keys)",
+  "critical_label_conflict_components": "2",
+  "fracture_count_conflict_components_including_overlap": "6",
+  "metadata_hold_components": "7",
+  "cross_test_boundary_components": "29",
+  "formal_test_boundary_review_components": "23",
+  "visual_review_components": "10",
+  "test_involved_duplicate_candidate_groups": "29",
+  "exact_pixel_test_involved_groups": "18",
+  "visual_candidate_breakdown": "OBJECT (3 keys)",
+  "exact_train_side_counterpart_images": "14",
+  "reconstructed_sampler_presentations": "371",
+  "patient_level_leakage_assessed": "False",
+  "metric_inflation_quantified": "False",
+  "source_records": "4083",
+  "original_split_union": "4068",
+  "clean_split_union": "4010",
+  "original_only_vs_clean": "58",
+  "unassigned_from_original": "15",
+  "split_duplicate_rows": "0",
+  "split_unknown_source_ids": "0",
+  "split_label_mismatches_where_checked": "0",
+  "source_images_strict_decode_pass": "4022",
+  "source_images_strict_decode_fail": "59",
+  "source_images_not_checked_due_to_nonunique_match": "2",
+  "source_images_without_one_physical_match": "2",
+  "historical_checkpoint_hash_matches": "6",
+  "historical_checkpoint_hashes_not_found": "1",
+  "integrity_exception_rows": "62",
+  "test_predictions_used": "False",
+  "retraining_performed": "False",
+  "source_modified": "False",
+  "splits_modified": "False",
+  "labels_modified": "False",
+  "images_modified": "False",
+  "checkpoints_modified": "False",
+  "dataset_action_authorized": "False"
+}

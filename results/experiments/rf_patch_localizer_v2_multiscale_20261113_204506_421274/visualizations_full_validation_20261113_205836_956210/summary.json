@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETED",
+  "model": "rf_patch_localizer_v2_multiscale",
+  "total_validation_images": 586,
+  "positive_heatmaps": 103,
+  "negative_heatmaps": 483,
+  "visualization_type": "Random Forest patch probability heatmap",
+  "ground_truth_overlay": true,
+  "top_1_percent_region_overlay": true,
+  "model_retrained": false,
+  "test_data_accessed": false,
+  "created_utc": "2026-11-13T21:04:24.450544",
+  "output": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\rf_patch_localizer_v2_multiscale_20261113_204506_421274\\visualizations_full_validation_20261113_205836_956210"
+}

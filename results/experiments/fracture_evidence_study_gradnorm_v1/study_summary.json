@@ -1,0 +1,30 @@
+{
+    "study": "FracAtlas Fracture-Evidence Study \u2014 GradNorm V1",
+    "status": "COMPLETED",
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "total_runs": 3,
+    "input_resolution": 384,
+    "localization_resolution": 96,
+    "batch_size": 8,
+    "maximum_epochs": 12,
+    "early_stopping_patience": 4,
+    "model_optimizer": "AdamW",
+    "model_learning_rate": 0.0001,
+    "task_weight_optimizer": "Adam",
+    "gradnorm_learning_rate": 0.025,
+    "gradnorm_alpha": 1.5,
+    "gradnorm_shared_layer": "encoder.features[12]",
+    "task_weight_constraint": "Positive weights summing to 2",
+    "model_selection": "Validation AUROC, then AP, then lowest classification loss",
+    "matched_reference": "fracture_evidence_study_v2/multitask_seed_<seed>",
+    "test_data_used": false,
+    "test_evaluation_performed": false,
+    "frozen_baseline_modified": false,
+    "frozen_split_modified": false,
+    "original_dataset_modified": false,
+    "results_index": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_gradnorm_v1\\study_results_index.csv"
+}

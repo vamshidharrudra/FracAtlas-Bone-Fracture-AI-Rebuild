@@ -1,0 +1,31 @@
+{
+    "stage": "32B",
+    "status": "COMPLETED",
+    "mask_records": 4064,
+    "hashes_verified": 4064,
+    "combined_negative_masks_empty": 2735,
+    "input_sizes": [
+        224,
+        288,
+        320,
+        384,
+        448,
+        512
+    ],
+    "strides_tested": [
+        4,
+        8,
+        16
+    ],
+    "downsampling_methods": [
+        "nearest-neighbour",
+        "max-pooling occupancy"
+    ],
+    "positive_combined_records": 581,
+    "individual_instances": 748,
+    "feature_map_results_are_approximations": true,
+    "test_data_used": false,
+    "original_dataset_modified": false,
+    "training_performed": false,
+    "output_directory": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\mask_resolution_audit_v2"
+}

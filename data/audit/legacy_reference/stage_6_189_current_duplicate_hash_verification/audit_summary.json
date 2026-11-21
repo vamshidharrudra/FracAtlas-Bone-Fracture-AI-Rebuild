@@ -1,0 +1,20 @@
+{
+  "stage": "6.189",
+  "duplicate_groups_checked": 12,
+  "physical_images_checked": 27,
+  "files_found_once": 27,
+  "files_missing_or_ambiguous": 0,
+  "current_hashes_matching_historical_group": 27,
+  "pillow_decode_results": {
+    "PASS": 25,
+    "FAIL": 2
+  },
+  "groups_with_all_hashes_matching": 12,
+  "groups_with_all_members_strict_decode_pass": 11,
+  "groups_with_representative_in_original_splits": 12,
+  "groups_with_representative_in_clean_splits": 11,
+  "source_dataset_modified": false,
+  "split_files_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

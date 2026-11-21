@@ -1,0 +1,99 @@
+{
+  "status": "COMPLETED",
+  "cohort_policy_id": "FRACATLAS_COHORT_V1",
+  "policy_status": "FROZEN_FOR_EXPERIMENTAL_SPLIT",
+  "source_records": 4083,
+  "analysis_groups": 4017,
+  "candidate_groups": 3900,
+  "candidate_images": 3900,
+  "candidate_label_counts": {
+    "0": 3217,
+    "1": 683
+  },
+  "held_groups": 117,
+  "held_images": 183,
+  "held_label_counts": {
+    "0": 147,
+    "1": 36
+  },
+  "candidate_and_hold_union_validated": true,
+  "candidate_and_hold_overlap": false,
+  "all_candidate_groups_singletons": true,
+  "split_protocol": {
+    "name": "STRATIFIED_GROUP_AWARE_70_15_15",
+    "seed": 42,
+    "ratios": {
+      "train": 0.7,
+      "valid": 0.15,
+      "test": 0.15
+    },
+    "stratification_variable": "Original source binary fracture label",
+    "grouping_unit": "Integrated image-similarity component. Singleton images remain individual groups.",
+    "candidate_groups_are_all_singletons": true,
+    "assignment_method": "SHA256_RANK",
+    "rank_expression": "SHA256('FRACATLAS_SPLIT_V1|SEED=42|' + normalized_image_id)",
+    "allocation_method": "LARGEST_REMAINDER",
+    "rounding_tie_priority": [
+      "train",
+      "valid",
+      "test"
+    ],
+    "class_allocations": {
+      "0": {
+        "total": 3217,
+        "train": 2252,
+        "valid": 483,
+        "test": 482
+      },
+      "1": {
+        "total": 683,
+        "train": 478,
+        "valid": 103,
+        "test": 102
+      }
+    }
+  },
+  "split_counts": {
+    "train": 2730,
+    "valid": 586,
+    "test": 584
+  },
+  "split_label_counts": {
+    "train": {
+      "0": 2252,
+      "1": 478
+    },
+    "valid": {
+      "0": 483,
+      "1": 103
+    },
+    "test": {
+      "0": 482,
+      "1": 102
+    }
+  },
+  "split_overlap": {
+    "train_valid": 0,
+    "train_test": 0,
+    "valid_test": 0
+  },
+  "new_split_union_equals_candidate": true,
+  "source_dataset_modified": false,
+  "historical_split_files_modified": false,
+  "legacy_audit_evidence_modified": false,
+  "training_performed": false,
+  "training_authorized": false,
+  "patient_or_exam_independence_established": false,
+  "outputs": {
+    "policy": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\cohort_policy_v1.json",
+    "cohort_membership": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\cohort_v1_membership.csv",
+    "candidate": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\cohort_v1_candidate.csv",
+    "hold": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\cohort_v1_hold.csv",
+    "split_master": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\experiment_split_v1.csv",
+    "train": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\split_v1_train.csv",
+    "valid": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\split_v1_valid.csv",
+    "test": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\split_v1_test.csv",
+    "summary_json": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\cohort_split_v1_summary.json",
+    "summary_text": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\cohort_split_v1_summary.txt"
+  }
+}

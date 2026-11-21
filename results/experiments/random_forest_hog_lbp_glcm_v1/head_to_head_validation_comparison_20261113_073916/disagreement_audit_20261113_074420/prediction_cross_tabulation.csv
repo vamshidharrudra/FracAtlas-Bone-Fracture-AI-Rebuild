@@ -1,0 +1,9 @@
+﻿true_label,gradnorm_prediction,rf_prediction,count
+0,0,0,322
+0,0,1,115
+0,1,0,8
+0,1,1,38
+1,0,0,10
+1,0,1,12
+1,1,0,9
+1,1,1,72

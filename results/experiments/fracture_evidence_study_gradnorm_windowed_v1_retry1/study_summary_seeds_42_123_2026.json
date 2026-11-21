@@ -1,0 +1,38 @@
+{
+    "study": "FracAtlas Fracture-Evidence Windowed GradNorm",
+    "protocol_id": "windowed_bounded_ema_gradnorm_v1_retry1",
+    "status": "COMPLETED",
+    "planned_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "completed_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "requested_seeds_in_this_execution": [
+        2026
+    ],
+    "completed_runs": 3,
+    "model": "MobileNetV3-Small multi-task classifier/localizer",
+    "gradnorm_variant": "Window-averaged bounded EMA GradNorm approximation",
+    "shared_layer": "encoder.features[12]",
+    "window_batches": 25,
+    "gradnorm_alpha": 1.5,
+    "loss_ema_beta": 0.9,
+    "task_weight_learning_rate": 0.005,
+    "task_weight_bounds": [
+        0.2,
+        1.8
+    ],
+    "task_weight_sum": 2.0,
+    "model_selection_policy": "Validation AUROC, then AP, then lowest validation classification loss",
+    "test_data_used": false,
+    "test_evaluation_performed": false,
+    "frozen_baseline_modified": false,
+    "original_dataset_modified": false,
+    "frozen_split_modified": false,
+    "results_index": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_gradnorm_windowed_v1_retry1\\study_results_index_seeds_42_123_2026.csv"
+}

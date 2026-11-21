@@ -1,0 +1,28 @@
+{
+    "stage": "34C",
+    "status": "COMPLETED",
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "batches_per_seed": 4,
+    "images_per_batch": 4,
+    "total_distinct_training_images": 16,
+    "batch_composition": "2 negative + 2 positive",
+    "training_augmentation": false,
+    "model_state": "Saved classification-AUROC-selected multi-task checkpoints",
+    "gradient_scope": "Shared MobileNet encoder features only",
+    "segmentation_task_weight": 0.5,
+    "gradient_cosine_interpretation": {
+        "positive": "Locally aligned task gradients",
+        "near_zero": "Approximately orthogonal task gradients",
+        "negative": "Locally opposing task gradients"
+    },
+    "gradient_measurement_mode": "Evaluation mode with gradients enabled; no BatchNorm updates or optimizer steps",
+    "optimizer_updates": 0,
+    "checkpoints_modified": false,
+    "test_data_used": false,
+    "training_performed": false,
+    "output_directory": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\development_analysis\\multitask_gradient_alignment_v1"
+}

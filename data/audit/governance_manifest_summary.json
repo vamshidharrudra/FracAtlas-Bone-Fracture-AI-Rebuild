@@ -1,0 +1,177 @@
+{
+  "status": "COMPLETED",
+  "manifest_rows": 4083,
+  "source_record_count": 4083,
+  "source_unique_image_ids": 4083,
+  "source_id_column": "image_id",
+  "source_label_column": "fractured",
+  "source_label_distribution": {
+    "0": 3364,
+    "1": 719
+  },
+  "image_integrity_decode_status_counts": {
+    "PASS": 4022,
+    "NOT_CHECKED": 2,
+    "FAIL": 59
+  },
+  "integrated_membership_rows": 124,
+  "integrated_component_count": 58,
+  "risk_component_count": 58,
+  "risk_priority_counts": {
+    "CRITICAL": 2,
+    "HIGH": 35,
+    "LOW": 18,
+    "MODERATE": 3
+  },
+  "clean_exclusion_count": 58,
+  "unassigned_original_split_record_count": 15,
+  "fractured_only_subset_partition": {
+    "row_count": 719,
+    "split_counts": {
+      "train": 574,
+      "valid": 82,
+      "test": 63
+    },
+    "interpretation": "This is a fractured-only partition. It is not a complete binary-classification train/validation/test split."
+  },
+  "image_linked_integrity_exception_count": 61,
+  "non_image_integrity_exceptions": [
+    {
+      "exception_type": "HISTORICAL_CHECKPOINT_HASH_NOT_FOUND",
+      "stage": "6.8",
+      "image_id": "",
+      "physical_matches": "",
+      "decode_status": "",
+      "decode_error": "",
+      "fractured": "",
+      "fracture_count": "",
+      "file": "",
+      "expected_sha256": "a7265a1bc1285a0efa51e753608b469254464a95fa833a3e24f344a9ee5dd7d",
+      "disposition": "Expected historical hash was not located in the current project search. This is not a confirmed hash mismatch or proof of deletion."
+    }
+  ],
+  "project_level_final_findings_count": 13,
+  "project_level_final_findings_source": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_205_final_evaluator_audit_report\\final_findings_register.csv",
+  "row_summary": {
+    "governance_review_status_counts": {
+      "REVIEW_OR_HOLD_REQUIRED": 183,
+      "NO_FLAGGED_RISK_RECORDED_NOT_CLEARED": 3900
+    },
+    "training_eligibility_status_counts": {
+      "NOT_AUTHORIZED_PENDING_REVIEW_AND_APPROVED_SPLIT_PROTOCOL": 4083
+    },
+    "hold_reason_counts": {
+      "VISUAL_MATCHES_REMAIN_PRELIMINARY": 124,
+      "CROSS_SPLIT_REVIEW_REQUIRED": 85,
+      "TEST_SPLIT_BOUNDARY_REVIEW": 66,
+      "IDENTITY_CONFIRMATION_PENDING": 25,
+      "VISUAL_REVIEW_PRESENT": 25,
+      "UNASSIGNED_FROM_HISTORICAL_ORIGINAL_SPLIT": 15,
+      "COMPONENT_METADATA_CONFLICT": 16,
+      "METADATA_CONFLICT": 16,
+      "NO_FLAGGED_RISK_RECORDED_NOT_CLEARANCE": 3900,
+      "COMPONENT_FRACTURE_COUNT_CONFLICT": 13,
+      "FRACTURE_COUNT_CONFLICT": 13,
+      "COMPONENT_LABEL_CONSISTENCY_CONFLICT": 5,
+      "FRACTURE_LABEL_CONFLICT": 5,
+      "PHYSICAL_MATCH_COUNT_NOT_EQUAL_TO_ONE": 2,
+      "INTEGRITY_EXCEPTION:NO_UNIQUE_PHYSICAL_IMAGE_MATCH": 2,
+      "STRICT_DECODE_FAILURE": 59,
+      "HISTORICAL_CLEAN_SPLIT_EXCLUSION": 58,
+      "INTEGRITY_EXCEPTION:STRICT_DECODE_FAILURE": 59
+    },
+    "historical_original_split_counts": {
+      "train": 86,
+      "test": 40,
+      "UNASSIGNED": 15,
+      "NOT_AVAILABLE_IN_IMAGE_LEVEL_REGISTERS": 3902,
+      "valid": 40
+    },
+    "historical_clean_split_counts": {
+      "train": 49,
+      "test": 30,
+      "NONE": 73,
+      "NOT_AVAILABLE_IN_IMAGE_LEVEL_REGISTERS": 3902,
+      "valid": 29
+    }
+  },
+  "dataset_action_authorized": false,
+  "training_authorized_by_this_manifest": false,
+  "corrected_split_assignment_performed": false,
+  "labels_modified": false,
+  "source_images_modified": false,
+  "source_annotations_modified": false,
+  "source_split_files_modified": false,
+  "legacy_audit_evidence_modified": false,
+  "limitations": [
+    "Historical split membership is only populated where image-level membership evidence is present in the imported registers.",
+    "Unavailable historical split membership is not inferred.",
+    "The 719-row fractured-only partition is not treated as a complete binary-classification split.",
+    "No patient-level independence is established by this manifest.",
+    "Absence of a recorded risk is not evidence of training eligibility or dataset clearance.",
+    "Candidate V2 is not used by this manifest.",
+    "Project-level findings are retained separately and are not misrepresented as image-level attributes."
+  ],
+  "input_evidence_sha256": {
+    "source_dataset_csv": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\dataset.csv",
+      "sha256": "cd2c5f7b625b3989b3d57ab37862f809466b669a96c9b620b4f02a24aa95bd6c"
+    },
+    "membership": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_196_integrated_group_register\\integrated_image_membership.csv",
+      "sha256": "701c3f3a672ef8f87ff4555e2e00e49615f5d076d736eca6e9a44e5b782b91fd"
+    },
+    "components": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_196_integrated_group_register\\integrated_component_register.csv",
+      "sha256": "125fbedb5f99f9643aeba164bbe4827ba7da9aaa3d730b614f6867f3b8eb99b7"
+    },
+    "risk": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_202_integrated_risk_reconciliation\\master_integrated_risk_register.csv",
+      "sha256": "8608b2ebfacba2a790ece992b0c60c765dffaedc6553b03feea3b116bf3beff4"
+    },
+    "integrity": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_204_final_integrity_verification\\image_integrity_inventory.csv",
+      "sha256": "36bcbe64e48e52d7f40fdeadb429eac9a98cd17af97fa07ecc92660baa452f31"
+    },
+    "exceptions": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_205_final_evaluator_audit_report\\integrity_exceptions.csv",
+      "sha256": "11f12dae8042c8f8c43d5f6e5cc36c79809ca194dc4294c97335b94a34722107"
+    },
+    "clean_exclusions": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_183_exclusion_provenance\\58_clean_excluded_record_details.csv",
+      "sha256": "da91f8cbe2819cc76ac410c49cd195f13a929c3f5494d5916d5c7fda21e52a93"
+    },
+    "unassigned": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_186_unassigned_split_provenance\\15_unassigned_source_metadata_and_current_status.csv",
+      "sha256": "1d556153a625f72946f44c92dc0505b640d2c73e7811a8540dc85187f520f722"
+    },
+    "duplicate_groups": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_188_duplicate_group_split_closure\\duplicate_group_split_membership.csv",
+      "sha256": "a66ccb1c0dab408672691a3603ee6dd495a663526706039edbe96ca5a30f2379"
+    },
+    "final_findings": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\legacy_reference\\stage_6_205_final_evaluator_audit_report\\final_findings_register.csv",
+      "sha256": "004316f622cbc9cab177c18d756763d7d51757f18449af9ee2cd2607acbe244b"
+    },
+    "fractured_subset_splits": {
+      "train": {
+        "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\train.csv",
+        "sha256": "c2f9f79a1eeb07c67661168c2176566c66f5ee0e4702b9db9f629fca68a9205b"
+      },
+      "valid": {
+        "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\valid.csv",
+        "sha256": "ef9fd5aefea8b74ebe6a624d7c4bd5e1392a0a506e244de982cf14b212bd44a2"
+      },
+      "test": {
+        "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\test.csv",
+        "sha256": "965bc065f4397511cc471c63c9fe8adde901572fff9c2782b4180952935e08e0"
+      }
+    }
+  },
+  "outputs": {
+    "manifest": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\governance_manifest.csv",
+    "summary_json": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\governance_manifest_summary.json",
+    "summary_text": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\governance_manifest_summary.txt",
+    "non_image_integrity_exceptions": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\non_image_integrity_exceptions.csv"
+  }
+}

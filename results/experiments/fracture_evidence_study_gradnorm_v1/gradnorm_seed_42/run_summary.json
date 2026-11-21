@@ -1,0 +1,64 @@
+{
+    "run_name": "gradnorm_seed_42",
+    "model_type": "multitask_gradnorm",
+    "seed": 42,
+    "status": "COMPLETED",
+    "best_epoch": 12,
+    "epochs_completed": 12,
+    "early_stopping_used": false,
+    "training_seconds": 4349.868,
+    "trainable_parameters": 2075362,
+    "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_gradnorm_v1\\gradnorm_seed_42\\best_validation_checkpoint.pt",
+    "checkpoint_source_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5",
+    "best_validation_classification": {
+        "n": 586,
+        "positive_count": 103,
+        "negative_count": 483,
+        "auroc": 0.9313956059418279,
+        "average_precision": 0.8264677756842294,
+        "accuracy_at_0_5": 0.9112627986348123,
+        "balanced_accuracy_at_0_5": 0.8430521216506864,
+        "precision_at_0_5": 0.7524752475247525,
+        "sensitivity_at_0_5": 0.7378640776699029,
+        "specificity_at_0_5": 0.94824016563147,
+        "f1_at_0_5": 0.7450980392156863,
+        "true_negative": 458,
+        "false_positive": 25,
+        "false_negative": 27,
+        "true_positive": 76,
+        "classification_loss": 1.1455508375178018
+    },
+    "best_validation_segmentation": {
+        "positive_images_evaluated": 103,
+        "mean_dice_positive_images": 0.3421004111954655,
+        "median_dice_positive_images": 0.28571428605442173,
+        "mean_iou_positive_images": 0.25917102441241,
+        "pixel_precision_positive_images": 0.5126705653021443,
+        "pixel_recall_positive_images": 0.49119530416221985,
+        "pixel_f1_positive_images": 0.5017032293227961,
+        "negative_images_evaluated": 483,
+        "mean_negative_predicted_foreground_fraction": 3.819085001150219e-05,
+        "median_negative_predicted_foreground_fraction": 0.0,
+        "segmentation_loss": 0.19162900883183137
+    },
+    "best_epoch_task_weights": {
+        "classification": 1.951465129852295,
+        "segmentation": 0.04853491485118866,
+        "sum": 2.0000000447034836
+    },
+    "final_task_weights": {
+        "classification": 1.951465129852295,
+        "segmentation": 0.04853491485118866
+    },
+    "initial_task_losses": {
+        "classification": 1.1499474048614502,
+        "segmentation": 1.043641448020935
+    },
+    "augmentation_totals": {
+        "attempts": 32763,
+        "rejections": 3,
+        "fallbacks": 0
+    },
+    "test_data_used": false,
+    "test_evaluation_performed": false
+}

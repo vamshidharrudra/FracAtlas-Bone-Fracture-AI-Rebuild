@@ -1,0 +1,55 @@
+{
+  "status": "COMPLETED",
+  "source_manifest": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\governance_manifest.csv",
+  "source_manifest_rows": 4083,
+  "unique_source_image_ids": 4083,
+  "experiment_group_count": 4017,
+  "grouped_image_count": 4083,
+  "group_basis_counts": {
+    "INTEGRATED_IMAGE_SIMILARITY_COMPONENT": 58,
+    "SINGLE_IMAGE_NO_INTEGRATED_COMPONENT": 3959
+  },
+  "source_label_distribution": {
+    "0": 3364,
+    "1": 719
+  },
+  "image_decode_status_distribution": {
+    "PASS": 4022,
+    "NOT_CHECKED": 2,
+    "FAIL": 59
+  },
+  "group_feasibility_status_counts": {
+    "HOLD_OR_REVIEW_METADATA_AND_IDENTITY": 19,
+    "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN": 3904,
+    "GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT": 32,
+    "HOLD_LABEL_CONFLICT_REVIEW": 2,
+    "HOLD_TECHNICAL_INTEGRITY_REVIEW": 60
+  },
+  "integrated_component_group_count": 58,
+  "integrated_component_image_count": 124,
+  "groups_with_multiple_images": 58,
+  "groups_crossing_historical_original_splits": 51,
+  "groups_crossing_historical_clean_splits": 51,
+  "groups_with_source_label_conflict": 2,
+  "groups_with_fracture_count_conflict": 6,
+  "groups_with_metadata_conflict": 7,
+  "groups_with_historical_test_boundary_review": 30,
+  "groups_with_identity_confirmation_pending": 10,
+  "new_split_assignment_performed": false,
+  "training_performed": false,
+  "training_authorized": false,
+  "patient_or_exam_independence_established": false,
+  "interpretation": [
+    "Integrated components are used as conservative image-similarity groups, not confirmed patient or examination groups.",
+    "Images without an integrated component are represented as single-image groups; this does not establish patient independence.",
+    "Historical split membership is evidence for review only and is not reused as a new experiment split.",
+    "The 719-row fractured-only subset is not treated as a complete binary-classification split.",
+    "No group has been assigned to a new train, validation or test partition.",
+    "A group with no flagged risk is not thereby cleared for training."
+  ],
+  "outputs": {
+    "group_feasibility_csv": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\experiment_group_feasibility.csv",
+    "summary_json": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\experiment_group_feasibility_summary.json",
+    "summary_text": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\experiment_group_feasibility_summary.txt"
+  }
+}

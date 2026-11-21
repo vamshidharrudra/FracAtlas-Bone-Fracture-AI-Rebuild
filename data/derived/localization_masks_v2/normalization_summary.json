@@ -1,0 +1,19 @@
+{
+    "stage": "31B",
+    "status": "COMPLETED",
+    "version": "localization_masks_v2",
+    "combined_masks": 3316,
+    "individual_instance_masks": 748,
+    "all_masks_png_format": true,
+    "all_masks_grayscale": true,
+    "combined_mask_dimensions_verified": true,
+    "instance_mask_dimensions_verified": true,
+    "copied_file_hashes_verified": true,
+    "visual_review_examples": 6,
+    "contact_sheet": "visual_review/localization_overlay_contact_sheet.png",
+    "source_v1_modified": false,
+    "original_dataset_modified": false,
+    "frozen_split_modified": false,
+    "test_data_used": false,
+    "training_performed": false
+}

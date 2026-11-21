@@ -1,0 +1,15 @@
+{
+  "analysis_name": "final_test_error_analysis_v1",
+  "created_utc": "2026-11-09T14:59:07.946058+00:00",
+  "source": "Saved final test predictions only. No test images were reopened and no new inference was run.",
+  "sample_count": 584,
+  "total_errors": 105,
+  "false_negatives": 33,
+  "false_positives": 72,
+  "false_negative_rate": 0.3235294117647059,
+  "false_positive_rate": 0.14937759336099585,
+  "threshold": 0.4665113687515259,
+  "ranking_note": "Error cases are ordered by absolute distance from the fixed threshold. This is not a calibrated confidence or severity measure.",
+  "interpretation_limit": "Error counts identify prediction disagreements only. They do not establish the clinical or radiological cause of an error.",
+  "error_case_file": "test_error_cases.csv"
+}

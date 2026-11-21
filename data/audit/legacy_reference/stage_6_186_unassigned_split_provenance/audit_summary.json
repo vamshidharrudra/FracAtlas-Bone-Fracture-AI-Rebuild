@@ -1,0 +1,16 @@
+{
+  "stage": "6.186",
+  "unassigned_records": 15,
+  "source_metadata_matches": 15,
+  "project_text_files_scanned": 935,
+  "large_files_skipped": 0,
+  "files_containing_any_unassigned_id": 40,
+  "records_found_in_any_project_text_file": 15,
+  "records_without_any_project_text_occurrence": 0,
+  "historical_split_manifest_files_with_matches": 0,
+  "candidate_split_creation_scripts": 65,
+  "source_dataset_modified": false,
+  "split_files_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

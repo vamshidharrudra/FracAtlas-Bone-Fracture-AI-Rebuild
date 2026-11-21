@@ -1,0 +1,105 @@
+{
+  "stage": "6.120",
+  "release_status": "RELEASE_VALIDATED",
+  "created_at": "2026-11-02T13:54:08",
+  "model": "DeepLabV3-MobileNetV3-Large",
+  "model_stage": "6.109",
+  "checkpoint_sha256": "393e5852ea7f5e7a7c29b297cfd071deecbae8a9473b3830c282093756401756",
+  "image_size": 384,
+  "threshold": 0.1,
+  "device_used_for_batch_test": "cpu",
+  "batch_images": 719,
+  "batch_failures": 0,
+  "checks_passed": 7,
+  "checks_total": 7,
+  "checks": {
+    "required_package_and_audit_files_present": true,
+    "checkpoint_sha256_verified": true,
+    "model_configuration_valid": true,
+    "package_manifest_valid": true,
+    "stage_6_119_audit_valid": true,
+    "inference_script_present_and_nonempty": true,
+    "readme_present_and_nonempty": true
+  },
+  "configuration_checks": {
+    "correct_model": true,
+    "correct_stage": true,
+    "correct_checkpoint_hash": true,
+    "correct_resolution": true,
+    "correct_threshold": true,
+    "correct_input_color": true,
+    "clinical_use_disabled": true,
+    "correct_mean": true,
+    "correct_std": true
+  },
+  "package_manifest_checks": {
+    "package_status_created": true,
+    "hash_verified": true,
+    "manifest_checkpoint_hash": true,
+    "training_not_performed": true,
+    "model_not_modified": true,
+    "threshold_not_changed": true,
+    "test_not_accessed": true
+  },
+  "audit_checks": {
+    "audit_stage_correct": true,
+    "audit_passed": true,
+    "all_audit_checks_passed": true,
+    "expected_image_count": true,
+    "all_prediction_rows_present": true,
+    "zero_inference_failures": true,
+    "all_masks_present": true,
+    "all_overlays_present": true,
+    "all_masks_readable": true,
+    "all_overlays_readable": true
+  },
+  "package_files": {
+    "inference.py": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\deployment\\stage_6_117_inference_package\\inference.py",
+      "size_bytes": 10898,
+      "sha256": "89fabbb31a92ec53f5ee336195ae0eccb4a71b8ab1395d88e0c06cd7ed93eb53"
+    },
+    "model_config.json": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\deployment\\stage_6_117_inference_package\\model_config.json",
+      "size_bytes": 562,
+      "sha256": "0e53e0317233e29a19ba7be2e60c0a58cd1941325385dd6c2780f0058601baf0"
+    },
+    "package_manifest.json": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\deployment\\stage_6_117_inference_package\\package_manifest.json",
+      "size_bytes": 984,
+      "sha256": "731f359018fa38ff4f7ea400e765a5cecf95c6b92bb5993bc2eedb13f3577021"
+    },
+    "README.md": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\deployment\\stage_6_117_inference_package\\README.md",
+      "size_bytes": 1623,
+      "sha256": "fd4d849ed1bac396dd27beb6c2b6579337fc6be27427fe8107a26cf31277527a"
+    },
+    "model/best_validation_checkpoint.pt": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\deployment\\stage_6_117_inference_package\\model\\best_validation_checkpoint.pt",
+      "size_bytes": 44334809,
+      "sha256": "393e5852ea7f5e7a7c29b297cfd071deecbae8a9473b3830c282093756401756"
+    }
+  },
+  "audit_files": {
+    "audit_summary.json": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\audit_outputs\\stage_6_119_deployment_output_audit\\audit_summary.json",
+      "size_bytes": 1484,
+      "sha256": "5c54aa056b10e7912bd13c22db7a98c4e9d1b3df6f1c05a91a065c2bb6a8673a"
+    },
+    "audit_checks.csv": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\audit_outputs\\stage_6_119_deployment_output_audit\\audit_checks.csv",
+      "size_bytes": 372,
+      "sha256": "c36f2e2c3eea44129df5f27f341371fe83fc425c3f9596759f7e763812bd4728"
+    },
+    "audit_report.txt": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\audit_outputs\\stage_6_119_deployment_output_audit\\audit_report.txt",
+      "size_bytes": 1008,
+      "sha256": "603e93766db6cd5d064880c51c6beaadb743f8dc3ee9b59f4c2927481f06b3ff"
+    }
+  },
+  "training_performed": false,
+  "model_modified": false,
+  "threshold_changed": false,
+  "test_split_accessed": false,
+  "clinical_validation_status": "NOT_CLINICALLY_VALIDATED"
+}

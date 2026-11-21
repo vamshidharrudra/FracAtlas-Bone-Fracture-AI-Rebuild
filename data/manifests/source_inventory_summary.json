@@ -1,0 +1,28 @@
+{
+    "created_utc": "2026-11-09T01:47:47.881050+00:00",
+    "dataset_root": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas",
+    "purpose": "Read-only source inventory",
+    "training_approval": false,
+    "evaluation_approval": false,
+    "csv_records": 4083,
+    "csv_label_counts": {
+        "0": 3364,
+        "1": 719
+    },
+    "physical_image_counts": {
+        "fractured": 719,
+        "non_fractured": 3366,
+        "total": 4085
+    },
+    "duplicate_csv_ids": 0,
+    "record_status_counts": {
+        "SOURCE_CONSISTENT": 4081,
+        "PRESENT_IN_BOTH_FOLDERS": 2
+    },
+    "unlisted_physical_files": {
+        "fractured": 0,
+        "non_fractured": 0
+    },
+    "manifest": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\source_inventory.csv",
+    "important_note": "This inventory is not an approved training dataset. Previous audit exclusions, duplicate groups, label conflicts and split restrictions must be reconciled before training."
+}

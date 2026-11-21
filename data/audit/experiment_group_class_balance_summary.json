@@ -1,0 +1,76 @@
+{
+  "status": "COMPLETED",
+  "manifest_image_count": 4083,
+  "group_count": 4017,
+  "unique_grouped_image_count": 4083,
+  "group_class_category_counts": {
+    "NON_FRACTURED_ONLY_GROUP": 3315,
+    "FRACTURED_ONLY_GROUP": 700,
+    "MIXED_LABEL_GROUP_REQUIRES_REVIEW": 2
+  },
+  "group_feasibility_status_counts": {
+    "HOLD_OR_REVIEW_METADATA_AND_IDENTITY": 19,
+    "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN": 3904,
+    "GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT": 32,
+    "HOLD_LABEL_CONFLICT_REVIEW": 2,
+    "HOLD_TECHNICAL_INTEGRITY_REVIEW": 60
+  },
+  "image_class_counts": {
+    "0": 3364,
+    "1": 719
+  },
+  "group_size_distribution": {
+    "3": 5,
+    "2": 52,
+    "5": 1,
+    "1": 3959
+  },
+  "cross_split_group_counts": {
+    "original": 51,
+    "clean": 51,
+    "test_boundary": 30
+  },
+  "status_by_class_category": {
+    "HOLD_OR_REVIEW_METADATA_AND_IDENTITY||NON_FRACTURED_ONLY_GROUP": 13,
+    "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN||NON_FRACTURED_ONLY_GROUP": 3220,
+    "GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT||FRACTURED_ONLY_GROUP": 8,
+    "HOLD_OR_REVIEW_METADATA_AND_IDENTITY||FRACTURED_ONLY_GROUP": 6,
+    "HOLD_LABEL_CONFLICT_REVIEW||MIXED_LABEL_GROUP_REQUIRES_REVIEW": 2,
+    "GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT||NON_FRACTURED_ONLY_GROUP": 24,
+    "HOLD_TECHNICAL_INTEGRITY_REVIEW||NON_FRACTURED_ONLY_GROUP": 58,
+    "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN||FRACTURED_ONLY_GROUP": 684,
+    "HOLD_TECHNICAL_INTEGRITY_REVIEW||FRACTURED_ONLY_GROUP": 2
+  },
+  "status_by_original_split_crossing": {
+    "HOLD_OR_REVIEW_METADATA_AND_IDENTITY||crosses_original=True": 18,
+    "HOLD_OR_REVIEW_METADATA_AND_IDENTITY||crosses_original=False": 1,
+    "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN||crosses_original=False": 3904,
+    "GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT||crosses_original=False": 1,
+    "HOLD_LABEL_CONFLICT_REVIEW||crosses_original=True": 2,
+    "GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT||crosses_original=True": 31,
+    "HOLD_TECHNICAL_INTEGRITY_REVIEW||crosses_original=False": 60
+  },
+  "potential_groups_class_category_counts": {
+    "NON_FRACTURED_ONLY_GROUP": 3220,
+    "FRACTURED_ONLY_GROUP": 684
+  },
+  "potential_groups_image_class_counts": {
+    "0": 3223,
+    "1": 685
+  },
+  "new_split_assignment_performed": false,
+  "training_performed": false,
+  "training_authorized": false,
+  "interpretation": [
+    "This is a group-level class-balance and membership analysis.",
+    "A mixed-label group requires review; no source label is changed.",
+    "The potential-group category is not training clearance.",
+    "Historical split crossing is counted independently of the exclusive group feasibility status.",
+    "No new train, validation or test split is assigned."
+  ],
+  "outputs": {
+    "group_class_balance_csv": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\experiment_group_class_balance.csv",
+    "summary_json": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\experiment_group_class_balance_summary.json",
+    "summary_text": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\experiment_group_class_balance_summary.txt"
+  }
+}

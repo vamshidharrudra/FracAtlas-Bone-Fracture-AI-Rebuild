@@ -1,0 +1,161 @@
+FRACATLAS LEGACY AUDIT EVIDENCE INVENTORY
+Generated: 2026-11-09T07:21:29.5130570+05:30
+
+========== DATASET UTILITIES ==========
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\dataset\FracAtlas\Utilities\coco2yolo.ipynb [677475 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\dataset\FracAtlas\Utilities\yolo2voc.ipynb [3352 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\dataset\FracAtlas\Utilities\Fracture Split\test.csv [1018 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\dataset\FracAtlas\Utilities\Fracture Split\train.csv [9194 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\dataset\FracAtlas\Utilities\Fracture Split\valid.csv [1322 bytes]
+
+========== FINAL AUDIT EVIDENCE ==========
+
+FOLDER: stage_6_183_exclusion_provenance
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_183_exclusion_provenance\15_missing_from_both_record_details.csv [2941 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_183_exclusion_provenance\58_clean_excluded_record_details.csv [10276 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_183_exclusion_provenance\audit_summary.json [1444 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_183_exclusion_provenance\clean_split_provenance_search.csv [139744 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_183_exclusion_provenance\duplicate_register_matches.csv [93 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_183_exclusion_provenance\excluded_id_register_coverage.csv [1152 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_183_exclusion_provenance\register_inventory.csv [570 bytes]
+
+FOLDER: stage_6_184_decode_exclusion_verification
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_184_decode_exclusion_verification\audit_summary.json [1208 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_184_decode_exclusion_verification\current_opencv_decode_recheck.csv [7747 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_184_decode_exclusion_verification\current_pillow_decode_recheck.csv [8249 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_184_decode_exclusion_verification\historical_exclusion_id_coverage.csv [17162 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_184_decode_exclusion_verification\historical_stage4_id_evidence.csv [3562 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_184_decode_exclusion_verification\stage4_decoder_implementation_context.csv [3228 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_184_decode_exclusion_verification\stage4_historical_report_copy.json [83378 bytes]
+
+FOLDER: stage_6_185_unassigned_record_review
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_185_unassigned_record_review\15_unassigned_current_decode_results.csv [4412 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_185_unassigned_record_review\audit_summary.json [633 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_185_unassigned_record_review\historical_58_decode_failure_details.csv [65925 bytes]
+
+FOLDER: stage_6_186_unassigned_split_provenance
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_186_unassigned_split_provenance\15_unassigned_source_metadata_and_current_status.csv [5136 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_186_unassigned_split_provenance\all_project_file_occurrences.csv [7246 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_186_unassigned_split_provenance\audit_summary.json [532 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_186_unassigned_split_provenance\candidate_split_creation_scripts.csv [10736 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_186_unassigned_split_provenance\historical_split_manifest_occurrences.csv [5 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_186_unassigned_split_provenance\per_image_project_occurrence_coverage.csv [25809 bytes]
+
+FOLDER: stage_6_188_duplicate_group_split_closure
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_188_duplicate_group_split_closure\audit_summary.json [581 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_188_duplicate_group_split_closure\duplicate_group_split_membership.csv [2249 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_188_duplicate_group_split_closure\excluded_image_to_representative_map.csv [4794 bytes]
+
+FOLDER: stage_6_189_current_duplicate_hash_verification
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_189_current_duplicate_hash_verification\audit_summary.json [613 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_189_current_duplicate_hash_verification\per_group_current_hash_verification.csv [1657 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_189_current_duplicate_hash_verification\per_image_current_hash_and_decode.csv [6996 bytes]
+
+FOLDER: stage_6_190_duplicate_metadata_consistency
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_190_duplicate_metadata_consistency\audit_summary.json [681 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_190_duplicate_metadata_consistency\per_group_metadata_consistency.csv [1377 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_190_duplicate_metadata_consistency\per_image_source_metadata.csv [2280 bytes]
+
+FOLDER: stage_6_191_metadata_conflict_details
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_191_metadata_conflict_details\audit_summary.json [370 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_191_metadata_conflict_details\metadata_conflict_summary.csv [338 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_191_metadata_conflict_details\per_image_metadata_conflict_values.csv [588 bytes]
+
+FOLDER: stage_6_192_historical_group_overlap_audit
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_192_historical_group_overlap_audit\audit_summary.json [1098 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_192_historical_group_overlap_audit\candidate_registry_row_links.csv [1389 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_192_historical_group_overlap_audit\historical_group_overlap_summary.csv [2942 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_192_historical_group_overlap_audit\row_level_overlap_crosswalk.csv [17772 bytes]
+
+FOLDER: stage_6_193_linked_group_component_review
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_193_linked_group_component_review\audit_summary.json [630 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_193_linked_group_component_review\linked_component_summary.csv [6511 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_193_linked_group_component_review\provisional_component_members.csv [2135 bytes]
+
+FOLDER: stage_6_194_linked_component_integrity_validation
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_194_linked_component_integrity_validation\audit_summary.json [770 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_194_linked_component_integrity_validation\component_integrity_results.csv [1679 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_194_linked_component_integrity_validation\cross_component_overlap.csv [64 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_194_linked_component_integrity_validation\revalidated_component_members.csv [2223 bytes]
+
+FOLDER: stage_6_195_component_risk_disposition_register
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_195_component_risk_disposition_register\audit_summary.json [621 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_195_component_risk_disposition_register\component_member_disposition_register.csv [2426 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_195_component_risk_disposition_register\component_risk_disposition_register.csv [2268 bytes]
+
+FOLDER: stage_6_196_integrated_group_register
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_196_integrated_group_register\audit_summary.json [565 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_196_integrated_group_register\integrated_component_register.csv [10823 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_196_integrated_group_register\integrated_image_membership.csv [8639 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_196_integrated_group_register\integrated_node_register.csv [153038 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_196_integrated_group_register\shared_image_link_crosswalk.csv [267 bytes]
+
+FOLDER: stage_6_197_integrated_correction_proposal
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_197_integrated_correction_proposal\audit_summary.json [446 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_197_integrated_correction_proposal\integrated_component_correction_proposal.csv [105879 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_197_integrated_correction_proposal\integrated_member_correction_proposal.csv [10821 bytes]
+
+FOLDER: stage_6_198_uncertain_visual_hold_reconciliation
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_198_uncertain_visual_hold_reconciliation\audit_summary.json [301 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_198_uncertain_visual_hold_reconciliation\uncertain_visual_group_reconciliation.csv [8465 bytes]
+
+FOLDER: stage_6_200_corrected_visual_uncertainty_reconciliation
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_200_corrected_visual_uncertainty_reconciliation\audit_summary.json [763 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_200_corrected_visual_uncertainty_reconciliation\corrected_visual_uncertainty_register.csv [1845 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_200_corrected_visual_uncertainty_reconciliation\stage_6_200_report.txt [946 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_200_corrected_visual_uncertainty_reconciliation\three_ai_possible_integrated_component_rows.csv [6529 bytes]
+
+FOLDER: stage_6_201_integrated_visual_review_overlay
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_201_integrated_visual_review_overlay\audit_summary.json [650 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_201_integrated_visual_review_overlay\integrated_proposal_with_visual_review_overlay.csv [108537 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_201_integrated_visual_review_overlay\stage_6_201_report.txt [1228 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_201_integrated_visual_review_overlay\visual_groups_with_integrated_component_ids.csv [1908 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_201_integrated_visual_review_overlay\visual_review_component_action_matrix.csv [3054 bytes]
+
+FOLDER: stage_6_202A_corrected_risk_verification
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202A_corrected_risk_verification\corrected_master_risk_register.csv [9000 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202A_corrected_risk_verification\stage_6_202A_report.txt [805 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202A_corrected_risk_verification\verification_summary.json [523 bytes]
+
+FOLDER: stage_6_202B_final_count_correction
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202B_final_count_correction\audit_summary.json [762 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202B_final_count_correction\corrected_master_risk_register.csv [10218 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202B_final_count_correction\stage_6_202B_report.txt [913 bytes]
+
+FOLDER: stage_6_202_integrated_risk_reconciliation
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202_integrated_risk_reconciliation\audit_summary.json [1235 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202_integrated_risk_reconciliation\master_integrated_risk_register.csv [17062 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_202_integrated_risk_reconciliation\stage_6_202_report.txt [612 bytes]
+
+FOLDER: stage_6_203_final_leakage_assessment
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_203_final_leakage_assessment\audit_summary.json [1149 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_203_final_leakage_assessment\checkpoint_counterpart_exposure.csv [876 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_203_final_leakage_assessment\checkpoint_lineage_summary.csv [988 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_203_final_leakage_assessment\leakage_evidence_register.csv [1056 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_203_final_leakage_assessment\source_test_involved_groups.csv [7188 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_203_final_leakage_assessment\source_test_split_breakdown.csv [203 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_203_final_leakage_assessment\stage_6_203_report.txt [1534 bytes]
+
+FOLDER: stage_6_204_final_integrity_verification
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_204_final_integrity_verification\audit_summary.json [1348 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_204_final_integrity_verification\current_checkpoint_inventory.csv [2857 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_204_final_integrity_verification\historical_checkpoint_hash_verification.csv [1049 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_204_final_integrity_verification\image_integrity_inventory.csv [583734 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_204_final_integrity_verification\prior_audit_output_presence.csv [588 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_204_final_integrity_verification\source_and_split_sha256_snapshot.csv [715 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_204_final_integrity_verification\split_integrity_verification.csv [954 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_204_final_integrity_verification\stage_6_204_report.txt [1678 bytes]
+
+FOLDER: stage_6_205_final_evaluator_audit_report
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\audit_artifact_manifest.csv [832 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\checkpoint_exposure_register.csv [876 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\checkpoint_hash_reconciliation.csv [1049 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\final_audit_summary.json [1722 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\final_evaluator_audit_report.md [8940 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\final_findings_register.csv [2593 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\final_integrated_risk_register.csv [10218 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\integrity_exceptions.csv [11609 bytes]
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\stage_6_205_final_evaluator_audit_report\split_integrity_register.csv [954 bytes]
+
+========== FINAL TECHNICAL AUDIT ==========
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\audit_outputs\FRACATLAS_FINAL_TECHNICAL_AUDIT_AI_RECONCILED_20261108_181236.md

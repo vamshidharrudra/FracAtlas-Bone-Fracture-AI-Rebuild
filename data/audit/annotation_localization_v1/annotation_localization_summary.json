@@ -1,0 +1,67 @@
+{
+  "status": "COMPLETED",
+  "audit_name": "annotation_localization_v1",
+  "created_utc": "2026-11-09T17:24:00.370007+00:00",
+  "scope": {
+    "training_images": 2730,
+    "validation_images": 586,
+    "development_images": 3316,
+    "test_annotation_contents_accessed": false,
+    "original_dataset_modified": false
+  },
+  "image_level_labels": {
+    "negative": 2735,
+    "positive": 581
+  },
+  "voc": {
+    "files_expected": 3316,
+    "files_missing": 0,
+    "parse_failures": 0,
+    "images_with_objects": 581,
+    "total_objects": 748,
+    "wrong_object_names": 0,
+    "dimension_mismatches": 19,
+    "invalid_boxes": 0
+  },
+  "yolo": {
+    "files_expected": 3316,
+    "files_missing": 0,
+    "parse_failures": 0,
+    "empty_files": 2735,
+    "nonempty_images": 581,
+    "total_objects": 748,
+    "wrong_class_ids": 0,
+    "invalid_boxes": 0
+  },
+  "cross_format_checks": {
+    "label_annotation_presence_mismatches": 0,
+    "voc_yolo_box_count_mismatch_images": 0,
+    "voc_yolo_box_pairs_compared": 747,
+    "box_order_assumption": "Boxes are compared by annotation order. This is appropriate for checking conversion order, but is not an independent annotation validation.",
+    "iou_using_pascal_1based_inclusive": {
+      "box_pairs": 747,
+      "mean": 0.916115694800861,
+      "median": 0.9179529027857947,
+      "minimum": 0.7028536323159967,
+      "maximum": 0.9966393078420026,
+      "at_least_0_95": 183,
+      "fraction_at_least_0_95": 0.24497991967871485
+    },
+    "iou_using_zero_based": {
+      "box_pairs": 747,
+      "mean": 0.9642456140448471,
+      "median": 0.9670710708399796,
+      "minimum": 0.8694659866157134,
+      "maximum": 0.9987177900814411,
+      "at_least_0_95": 570,
+      "fraction_at_least_0_95": 0.7630522088353414
+    }
+  },
+  "interpretation_limits": [
+    "VOC and YOLO annotations are converted representations of the same primary annotation source.",
+    "High agreement indicates conversion consistency, not independent radiologist agreement.",
+    "IoU comparisons are based on corresponding box order.",
+    "The coordinate convention must be interpreted using the observed IoU distributions.",
+    "This audit does not inspect or use test annotation geometry."
+  ]
+}

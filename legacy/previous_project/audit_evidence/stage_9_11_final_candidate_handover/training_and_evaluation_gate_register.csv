@@ -1,0 +1,14 @@
+﻿gate,status,evidence,required_before_training
+Candidate V2 creation,PASS,Stage 9.9; 3856 retained records,True
+Independent image re-verification,PASS,Stage 9.10; 3856 images decoded and rehashed,True
+Exact decoded-pixel duplicate scan,PASS,Zero known exact-pixel groups remain in V2,True
+Train/validation/test disjointness,PASS,Zero cross-split ID overlaps,True
+Metadata consistency with source,PASS,Stage 9.10 source metadata comparison,True
+Eight held exact-pixel groups,QUARANTINED_PENDING_REVIEW,Both members of all eight groups excluded from V2,False
+Original 58 integrated components,CONSERVATIVELY_QUARANTINED,124 registered component members removed from clean splits,False
+Human clinical adjudication,PENDING,Prior AI review was indeterminate; human review forms not completed,True
+VOC generation provenance,UNRESOLVED_LIMITATION_DOCUMENTED,Stage 8.5; available notebook does not explain current VOC files,Task-dependent
+Patient/exam-level independence,NOT_ESTABLISHED,No patient or exam identifiers found in inspected metadata,True
+Task-specific annotation validation,PENDING,No global human annotation adjudication completed,Task-dependent
+Training authorization,BLOCKED,Candidate V2 is not approved for training,True
+Evaluation authorization,BLOCKED,Candidate V2 is not approved for evaluation,True

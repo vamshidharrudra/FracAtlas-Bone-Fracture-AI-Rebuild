@@ -1,0 +1,7 @@
+﻿split,rows,unique_ids,duplicate_rows,unknown_source_ids,split_label_column,source_label_mismatches,csv_columns
+original_train,2847,2847,0,0,label,0,duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256
+original_valid,609,609,0,0,label,0,duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256
+original_test,612,612,0,0,label,0,duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256
+clean_train,2810,2810,0,0,label,0,duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256
+clean_valid,598,598,0,0,label,0,duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256
+clean_test,602,602,0,0,label,0,duplicate_group_size|folder_class|folder_label|image_id|image_path|label|label_name|relative_path|sha256

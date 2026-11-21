@@ -1,0 +1,134 @@
+{
+  "status": "COMPLETED",
+  "experiment": "rf_patch_localizer_v3_hard_negative",
+  "v2_model_sha256": "5d887e35016453a60079cf6af915ed865aaaaf79f003c7f39562a4c5de1ebd3d",
+  "mining": {
+    "training_normal_images_selected": 800,
+    "candidate_grid_step": 4,
+    "minimum_v2_probability": 0.5,
+    "maximum_hard_negatives_per_image": 24,
+    "minimum_spacing": 8,
+    "minimum_distance_from_original_negative_samples": 8,
+    "hard_negative_patches_added": 18412
+  },
+  "training": {
+    "positive_patches": 55377,
+    "original_negative_patches": 96240,
+    "new_hard_negative_patches": 18412,
+    "total_negative_patches": 114652,
+    "total_patches": 170029,
+    "feature_count": 293,
+    "trees": 120
+  },
+  "same_16_validation_comparison": {
+    "V2": {
+      "pixel_roc_auc": 0.9694897678631855,
+      "pixel_average_precision": 0.07418175741500399,
+      "precision_at_0_50": 0.02325122374861835,
+      "recall_at_0_50": 0.9408945686900958,
+      "f1_at_0_50": 0.04538100007704754,
+      "dice_at_0_50": 0.04538100007704754,
+      "iou_at_0_50": 0.023217312467972723,
+      "tp": 1178,
+      "fp": 49486,
+      "fn": 74,
+      "tn": 434638,
+      "topk_positive_image_metrics": {
+        "0.01": {
+          "positive_images": 8,
+          "mean_precision": 0.14845887132071345,
+          "mean_recall": 0.31053626580594273,
+          "mean_dice": 0.17700029564607964
+        },
+        "0.02": {
+          "positive_images": 8,
+          "mean_precision": 0.1121133147913119,
+          "mean_recall": 0.456892367347573,
+          "mean_dice": 0.16599902233248814
+        },
+        "0.05": {
+          "positive_images": 8,
+          "mean_precision": 0.07655708008288581,
+          "mean_recall": 0.7773907241024144,
+          "mean_dice": 0.13416053773511855
+        }
+      }
+    },
+    "V3": {
+      "pixel_roc_auc": 0.972554374782866,
+      "pixel_average_precision": 0.09503688412517675,
+      "precision_at_0_50": 0.03294014305433555,
+      "recall_at_0_50": 0.8386581469648562,
+      "f1_at_0_50": 0.06339048539000242,
+      "dice_at_0_50": 0.06339048539000242,
+      "iou_at_0_50": 0.03273271400960159,
+      "tp": 1050,
+      "fp": 30826,
+      "fn": 202,
+      "tn": 453298,
+      "topk_positive_image_metrics": {
+        "0.01": {
+          "positive_images": 8,
+          "mean_precision": 0.18734384688332056,
+          "mean_recall": 0.39197075587365127,
+          "mean_dice": 0.22566957628039486
+        },
+        "0.02": {
+          "positive_images": 8,
+          "mean_precision": 0.12617478596364326,
+          "mean_recall": 0.5295287831061154,
+          "mean_dice": 0.1894125003112615
+        },
+        "0.05": {
+          "positive_images": 8,
+          "mean_precision": 0.07292758454559041,
+          "mean_recall": 0.7400534978185824,
+          "mean_dice": 0.12792607995896235
+        }
+      }
+    }
+  },
+  "topk_comparison": [
+    {
+      "top_fraction": 0.01,
+      "v2_mean_precision": 0.14845887132071345,
+      "v3_mean_precision": 0.18734384688332056,
+      "v2_mean_recall": 0.31053626580594273,
+      "v3_mean_recall": 0.39197075587365127,
+      "v2_mean_dice": 0.17700029564607964,
+      "v3_mean_dice": 0.22566957628039486
+    },
+    {
+      "top_fraction": 0.02,
+      "v2_mean_precision": 0.1121133147913119,
+      "v3_mean_precision": 0.12617478596364326,
+      "v2_mean_recall": 0.456892367347573,
+      "v3_mean_recall": 0.5295287831061154,
+      "v2_mean_dice": 0.16599902233248814,
+      "v3_mean_dice": 0.1894125003112615
+    },
+    {
+      "top_fraction": 0.05,
+      "v2_mean_precision": 0.07655708008288581,
+      "v3_mean_precision": 0.07292758454559041,
+      "v2_mean_recall": 0.7773907241024144,
+      "v3_mean_recall": 0.7400534978185824,
+      "v2_mean_dice": 0.13416053773511855,
+      "v3_mean_dice": 0.12792607995896235
+    }
+  ],
+  "validation_images": 16,
+  "validation_used_for_training": false,
+  "test_data_accessed": false,
+  "v2_model_modified": false,
+  "image_level_rf_modified": false,
+  "limitations": [
+    "Hard-negative mining uses V2 predictions on training images only.",
+    "The mined patch candidates were not the original sampled patch centres.",
+    "This is a first hard-negative iteration, not final model selection.",
+    "Comparison uses the same 16-image validation smoke set.",
+    "Full validation must be run before choosing between V2 and V3."
+  ],
+  "elapsed_seconds": 148.153478799999,
+  "created_utc": "2026-11-13T15:46:57.131199+00:00"
+}

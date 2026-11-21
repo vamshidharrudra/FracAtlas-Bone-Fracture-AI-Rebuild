@@ -1,0 +1,46 @@
+{
+  "stage": "6.184",
+  "historical_stage4_script_found": true,
+  "historical_stage4_report_found": true,
+  "historical_stage4_report_top_level_keys": [
+    "stage",
+    "paper_basis",
+    "python_version",
+    "pytorch_version",
+    "torchvision_version",
+    "device",
+    "image_size",
+    "strict_decoding",
+    "truncated_image_loading_enabled",
+    "original_dataset_modified",
+    "original_split_csvs_modified",
+    "splits",
+    "excluded_records",
+    "cross_split_checks",
+    "summary",
+    "gate",
+    "failures"
+  ],
+  "clean_excluded_records": 58,
+  "clean_excluded_by_original_split": {
+    "test": 10,
+    "train": 37,
+    "valid": 11
+  },
+  "records_never_assigned_to_original_splits": 15,
+  "clean_excluded_ids_found_in_stage4_outputs": 58,
+  "clean_excluded_ids_not_found_in_stage4_outputs": 0,
+  "pillow_available": true,
+  "pillow_current_decode_results": {
+    "FAIL": 58
+  },
+  "opencv_available": true,
+  "opencv_current_decode_results": {
+    "FAIL": 58
+  },
+  "historical_decode_failure_recovered": false,
+  "source_dataset_modified": false,
+  "split_files_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

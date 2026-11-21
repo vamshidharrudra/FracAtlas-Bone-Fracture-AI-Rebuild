@@ -1,0 +1,58 @@
+FRACATLAS ? FINAL TECHNICAL CANDIDATE HANDOVER
+================================================
+
+CANDIDATE:
+dataset_versions/fracatlas_group_aware_candidate_v2
+
+FINAL TECHNICAL RESULT:
+Candidate V2 contains 3856 records:
+- Train: 2718
+- Validation: 569
+- Test: 569
+
+TECHNICAL CHECKS:
+- Candidate V2 creation completed.
+- All 3856 retained images independently re-decoded and rehashed.
+- Zero raw-file or decoded-pixel hash mismatches.
+- Zero known exact decoded-pixel duplicate groups remain.
+- Zero train/validation/test ID overlaps.
+- Metadata matches the corresponding source metadata.
+- V1-to-V2 exclusion register reconciles.
+- Candidate V2 file manifest verified.
+
+DUPLICATE DISPOSITION:
+- 28 exact-pixel pairs were reduced to one deterministic representative
+  after COCO, YOLO and VOC annotation signatures matched.
+- Both members of eight groups were excluded pending review.
+- IMG0003375 and IMG0003376 were excluded due to ambiguous physical
+  image matches.
+- The earlier 58 integrated component quarantine remains in effect.
+  Its membership includes preliminary visual candidates, not only
+  proven duplicates.
+
+OPEN LIMITATIONS:
+1. Human clinical adjudication remains incomplete.
+2. VOC provenance remains unresolved; this is documented.
+3. Patient/exam-level identity and independence are not established.
+4. Task-specific annotation quality still requires appropriate review.
+5. No model training or evaluation authorization has been granted.
+
+IMPORTANT:
+Exact decoded-pixel equality establishes image pixel equivalence.
+It does not establish patient identity or exam identity.
+Matching annotation signatures do not prove annotation provenance
+or clinical correctness.
+
+NEXT REQUIRED ACTIONS:
+- Obtain qualified human review for the unresolved label and annotation
+  conflict cases.
+- Establish patient/exam-level grouping from an authoritative source,
+  or explicitly document that it cannot be done.
+- Resolve or formally accept the VOC provenance limitation according
+  to the selected training task.
+- Have the dataset owner approve the intended task and candidate version.
+- Only then create a separate, versioned training run.
+
+No original source image, source label, annotation, original split,
+Candidate V1, Candidate V2 or historical checkpoint was modified
+during this handover. No model was trained.

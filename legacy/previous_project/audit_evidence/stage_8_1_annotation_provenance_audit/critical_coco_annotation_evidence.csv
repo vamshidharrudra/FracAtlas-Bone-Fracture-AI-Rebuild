@@ -1,0 +1,6 @@
+﻿case_id,image_id,image_file_name,coco_json,coco_image_id,annotation_count,category_names,category_definitions,evidence_status
+CASE_A,img0002998,IMG0002998.jpg,dataset\FracAtlas\Annotations\COCO JSON\COCO_fracture_masks.json,524,1,fractured,"[{""id"": 1, ""name"": ""fractured""}]",
+CASE_B,img0003034,IMG0003034.jpg,dataset\FracAtlas\Annotations\COCO JSON\COCO_fracture_masks.json,530,1,fractured,"[{""id"": 1, ""name"": ""fractured""}]",
+CASE_A,img0004280,,,,0,,,NO_MATCHING_COCO_IMAGE_RECORD_FOUND
+CASE_B,img0004314,,,,0,,,NO_MATCHING_COCO_IMAGE_RECORD_FOUND
+CASE_B,img0004341,,,,0,,,NO_MATCHING_COCO_IMAGE_RECORD_FOUND

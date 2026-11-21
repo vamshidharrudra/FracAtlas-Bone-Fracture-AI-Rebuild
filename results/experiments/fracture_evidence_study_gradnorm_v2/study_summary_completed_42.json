@@ -1,0 +1,31 @@
+{
+    "protocol_id": "bounded_epochwise_ema_gradnorm_v2_stage35c",
+    "study": "Bounded epoch-wise EMA-smoothed GradNorm V2",
+    "status": "PARTIAL",
+    "completed_seeds": [
+        42
+    ],
+    "planned_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "task_weight_bounds": [
+        0.2,
+        1.8
+    ],
+    "task_weight_sum": 2.0,
+    "task_weight_learning_rate": 0.005,
+    "gradnorm_alpha": 1.5,
+    "ema_beta": 0.9,
+    "task_weight_update_frequency": "Once per complete training epoch",
+    "initial_loss_reference": "Complete epoch 1 training averages",
+    "shared_layer": "encoder.features[12]",
+    "matched_reference": "fracture_evidence_study_v2/multitask_seed_<seed>",
+    "test_data_used": false,
+    "test_evaluation_performed": false,
+    "frozen_split_modified": false,
+    "original_dataset_modified": false,
+    "frozen_baseline_modified": false,
+    "results_index": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_gradnorm_v2\\study_results_index_completed_42.csv"
+}

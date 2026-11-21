@@ -1,0 +1,126 @@
+﻿# Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Original datasets - never upload raw radiographs
+/dataset/
+/datasets/
+/raw_dataset/
+/data/raw/
+/data/images/
+
+# Large intermediate feature arrays (re-creatable)
+*.npy
+*.npz
+
+# Local inventory and temporary archives
+/git_upload_inventory/
+*.zip
+*.tmp
+*.log
+*.bak
+
+# Local backups and old app versions
+app_backup_*.py
+app_before_*.py
+app_before_dual_model_*.py
+app_legacy_backup_*.py
+app_backup_final_*.py
+fracatlas_rf_demo_app*.py
+stage35_source_review_*.txt
+
+# Keep the reproducible project artifacts:
+# - data/manifests/
+# - data/derived/ localization masks
+# - data/audit/
+# - results/ checkpoints, models, metrics and visualizations
+# - paper/ and slides/
+
+# CURATED MODEL FILES FOR GITHUB
+# Exclude experimental checkpoints and retain only application models.
+results/**/*.pt
+results/**/*.pth
+results/**/*.joblib
+
+# Required application models
+!results/experiments/fracture_evidence_study_gradnorm_windowed_v1_retry1/windowed_gradnorm_seed_42/best_checkpoint.pt
+!results/legacy_models/stage_6_109_deeplabv3_mobilenetv3_large/best_validation_checkpoint.pt
+!results/experiments/random_forest_hog_lbp_glcm_v1/random_forest_model.joblib
+!results/experiments/rf_patch_localizer_v3_hard_negative_20261113_211429_340453/rf_patch_localizer_v3.joblib
+
+# CURATED VISUALIZATION FILES FOR GITHUB
+# Keep metrics and reports, exclude bulky historical PNG outputs.
+results/experiments/rf_patch_localizer_v2_multiscale_20261113_204506_421274/**/*.png
+results/experiments/rf_patch_localizer_v1_20261113_203423_115901/**/*.png
+results/experiments/random_forest_hog_lbp_glcm_v1/**/*.png
+
+# Local dataset location - never upload
+/data/dataset_link.txt
+
+# Original manifests with machine-specific absolute paths - retain locally
+/data/manifests/cohort_v1_candidate.csv
+/data/manifests/cohort_v1_membership.csv
+/data/manifests/experiment_split_v1.csv
+/data/manifests/split_v1_train.csv
+/data/manifests/split_v1_valid.csv
+/data/manifests/split_v1_test.csv
+/data/derived/localization_masks_v1/mask_manifest.csv
+/data/derived/localization_masks_v2/mask_manifest.csv
+/data/audit/folder_conflict_recheck.csv
+/data/audit/annotation_localization_followup_v1/dimension_orientation_investigation.csv
+
+# Archived scripts with historical machine-specific dataset paths
+/legacy/previous_project/scripts/
+/legacy/previous_project/root_files/README.md
+
+# Historical split files with absolute dataset paths
+/legacy/previous_project/historical_data_splits/train.csv
+/legacy/previous_project/historical_data_splits/valid.csv
+/legacy/previous_project/historical_data_splits/test.csv
+/legacy/previous_project/historical_data_splits_clean/train.csv
+/legacy/previous_project/historical_data_splits_clean/valid.csv
+/legacy/previous_project/historical_data_splits_clean/test.csv
+
+# Path-dependent exploratory visual-review metadata
+/results/experiments/rf_patch_localizer_v2_multiscale_20261113_204506_421274/visualizations_full_validation_20261113_205836_956210/heatmap_manifest.csv
+/results/experiments/rf_patch_localizer_v2_multiscale_20261113_204506_421274/visual_review_contact_sheets_20261113_210614_190792/review_cases.csv
+/results/experiments/random_forest_hog_lbp_glcm_v1/**/review_key.csv
+/results/experiments/random_forest_hog_lbp_glcm_v1/**/gradcam_case_manifest.csv
+/results/experiments/random_forest_hog_lbp_glcm_v1/**/case_predictions.csv
+/results/experiments/random_forest_hog_lbp_glcm_v1/**/superpixel_comparison_metrics.csv
+/results/experiments/random_forest_hog_lbp_glcm_v1/**/image_explanation_metrics.csv
+/results/experiments/random_forest_hog_lbp_glcm_v1/**/annotation_comparison_metrics.csv
+
+# Original audit summaries with machine-specific paths - retain locally
+/data/audit/legacy_evidence_inventory.txt
+/data/audit/cohort_split_v1_summary.txt
+/data/audit/original_split_schema.txt
+/data/audit/experiment_group_feasibility_v2_summary.txt
+/data/audit/governance_manifest_summary.txt
+/data/audit/experiment_group_class_balance_summary.txt
+/data/audit/experiment_group_feasibility_summary.txt
+/data/audit/split_membership_validation.txt
+
+# Required for frozen MobileNet baseline evaluation and Grad-CAM
+!results/experiments/mobilenet_frozen_full_v1/best_checkpoint.pt
+
+# Exclude redundant historical inspection script
+/code/data/nspect_original_split_csvs.py

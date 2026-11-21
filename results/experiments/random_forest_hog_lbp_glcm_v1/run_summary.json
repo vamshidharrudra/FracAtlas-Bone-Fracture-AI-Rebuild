@@ -1,0 +1,33 @@
+{
+  "experiment": "random_forest_hog_lbp_glcm_v1",
+  "status": "COMPLETED",
+  "train_images": 2730,
+  "validation_images": 586,
+  "feature_count": 1900,
+  "validation_metrics": {
+    "sample_count": 586,
+    "positive_count": 103,
+    "negative_count": 483,
+    "roc_auc": 0.8319564212345976,
+    "average_precision": 0.5874207424984044,
+    "accuracy_at_0_50": 0.841296928327645,
+    "balanced_accuracy_at_0_50": 0.5638203782990613,
+    "precision_at_0_50": 0.7777777777777778,
+    "sensitivity_at_0_50": 0.13592233009708737,
+    "specificity_at_0_50": 0.9917184265010351,
+    "f1_at_0_50": 0.23140495867768596,
+    "tn": 479,
+    "fp": 4,
+    "fn": 89,
+    "tp": 14,
+    "threshold": 0.5,
+    "threshold_tuned_on_validation": false,
+    "training_seconds": 5.117355199996382
+  },
+  "training_seconds": 5.117355199996382,
+  "total_recovery_seconds": 479.7458232999925,
+  "cached_features_reused": true,
+  "test_data_used": false,
+  "prior_models_modified": false,
+  "source_data_modified": false
+}

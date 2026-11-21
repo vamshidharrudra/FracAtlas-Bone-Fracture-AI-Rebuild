@@ -1,0 +1,179 @@
+{
+  "status": "COMPLETED",
+  "experiment": "rf_patch_localizer_v2_multiscale",
+  "patch_size": 15,
+  "feature_count": 293,
+  "feature_groups": {
+    "normalized_15x15_pixels": 225,
+    "normalized_31x31_context_samples": 49,
+    "local_hog_orientation_histogram": 9,
+    "multiscale_intensity_gradient_statistics": 10
+  },
+  "training_images": 2730,
+  "positive_training_patches": 55377,
+  "negative_training_patches": 96240,
+  "pooled_validation_metrics": {
+    "validation_images": 16,
+    "pixel_roc_auc": 0.9694897678631855,
+    "pixel_average_precision": 0.07418175741500399,
+    "precision_at_0_50": 0.02325122374861835,
+    "recall_at_0_50": 0.9408945686900958,
+    "f1_at_0_50": 0.04538100007704754,
+    "dice_at_0_50": 0.04538100007704754,
+    "iou_at_0_50": 0.023217312467972723,
+    "tp": 1178,
+    "fp": 49486,
+    "fn": 74
+  },
+  "positive_image_topk_metrics": {
+    "0.01": {
+      "mean_precision": 0.14845887132071345,
+      "mean_recall": 0.31053626580594273,
+      "mean_dice": 0.17700029564607964
+    },
+    "0.02": {
+      "mean_precision": 0.1121133147913119,
+      "mean_recall": 0.456892367347573,
+      "mean_dice": 0.16599902233248814
+    },
+    "0.05": {
+      "mean_precision": 0.07655708008288581,
+      "mean_recall": 0.7773907241024144,
+      "mean_dice": 0.13416053773511855
+    }
+  },
+  "image_metrics": [
+    {
+      "image_id": "IMG0000189.jpg",
+      "label": 1,
+      "probability_mean_inside_mask": 0.9418759346008301,
+      "probability_mean_outside_mask": 0.12534476816654205,
+      "dice_at_0_50": 0.012342366514623022,
+      "predicted_fraction_at_0_50": 0.12527056277056278
+    },
+    {
+      "image_id": "IMG0000822.jpg",
+      "label": 1,
+      "probability_mean_inside_mask": 0.5874993801116943,
+      "probability_mean_outside_mask": 0.26269155740737915,
+      "dice_at_0_50": 0.037383177570093455,
+      "predicted_fraction_at_0_50": 0.24370385021097046
+    },
+    {
+      "image_id": "IMG0002314.jpg",
+      "label": 1,
+      "probability_mean_inside_mask": 0.8125380277633667,
+      "probability_mean_outside_mask": 0.0969359427690506,
+      "dice_at_0_50": 0.19606772255598034,
+      "predicted_fraction_at_0_50": 0.10599922839506173
+    },
+    {
+      "image_id": "IMG0002429.jpg",
+      "label": 1,
+      "probability_mean_inside_mask": 0.8883009552955627,
+      "probability_mean_outside_mask": 0.09983253479003906,
+      "dice_at_0_50": 0.08643617021276596,
+      "predicted_fraction_at_0_50": 0.0948707805907173
+    },
+    {
+      "image_id": "IMG0002437.jpg",
+      "label": 1,
+      "probability_mean_inside_mask": 0.6449162364006042,
+      "probability_mean_outside_mask": 0.10723385959863663,
+      "dice_at_0_50": 0.048459467544122045,
+      "predicted_fraction_at_0_50": 0.10733122362869198
+    },
+    {
+      "image_id": "IMG0002472.jpg",
+      "label": 1,
+      "probability_mean_inside_mask": 0.8957616686820984,
+      "probability_mean_outside_mask": 0.1649889200925827,
+      "dice_at_0_50": 0.09465968586387434,
+      "predicted_fraction_at_0_50": 0.14995385021097046
+    },
+    {
+      "image_id": "IMG0002604.jpg",
+      "label": 1,
+      "probability_mean_inside_mask": 0.876971423625946,
+      "probability_mean_outside_mask": 0.10455470532178879,
+      "dice_at_0_50": 0.0968944099378882,
+      "predicted_fraction_at_0_50": 0.10100210970464135
+    },
+    {
+      "image_id": "IMG0003280.jpg",
+      "label": 1,
+      "probability_mean_inside_mask": 0.8336142897605896,
+      "probability_mean_outside_mask": 0.06933323293924332,
+      "dice_at_0_50": 0.05650764242704956,
+      "predicted_fraction_at_0_50": 0.0691587552742616
+    },
+    {
+      "image_id": "IMG0000363.jpg",
+      "label": 0,
+      "probability_mean_inside_mask": null,
+      "probability_mean_outside_mask": 0.12605103850364685,
+      "dice_at_0_50": 0.0,
+      "predicted_fraction_at_0_50": 0.13465849156118143
+    },
+    {
+      "image_id": "IMG0000584.jpg",
+      "label": 0,
+      "probability_mean_inside_mask": null,
+      "probability_mean_outside_mask": 0.0738397166132927,
+      "dice_at_0_50": 0.0,
+      "predicted_fraction_at_0_50": 0.050501054852320676
+    },
+    {
+      "image_id": "IMG0000644.jpg",
+      "label": 0,
+      "probability_mean_inside_mask": null,
+      "probability_mean_outside_mask": 0.08882921934127808,
+      "dice_at_0_50": 0.0,
+      "predicted_fraction_at_0_50": 0.08630010548523206
+    },
+    {
+      "image_id": "IMG0001066.jpg",
+      "label": 0,
+      "probability_mean_inside_mask": null,
+      "probability_mean_outside_mask": 0.10714210569858551,
+      "dice_at_0_50": 0.0,
+      "predicted_fraction_at_0_50": 0.10518855485232068
+    },
+    {
+      "image_id": "IMG0002253.jpg",
+      "label": 0,
+      "probability_mean_inside_mask": null,
+      "probability_mean_outside_mask": 0.141989603638649,
+      "dice_at_0_50": 0.0,
+      "predicted_fraction_at_0_50": 0.12012130801687763
+    },
+    {
+      "image_id": "IMG0002921.jpg",
+      "label": 0,
+      "probability_mean_inside_mask": null,
+      "probability_mean_outside_mask": 0.097601518034935,
+      "dice_at_0_50": 0.0,
+      "predicted_fraction_at_0_50": 0.05445675105485232
+    },
+    {
+      "image_id": "IMG0003355.jpg",
+      "label": 0,
+      "probability_mean_inside_mask": null,
+      "probability_mean_outside_mask": 0.06502650678157806,
+      "dice_at_0_50": 0.0,
+      "predicted_fraction_at_0_50": 0.04829245780590717
+    },
+    {
+      "image_id": "IMG0003806.jpg",
+      "label": 0,
+      "probability_mean_inside_mask": null,
+      "probability_mean_outside_mask": 0.1105073019862175,
+      "dice_at_0_50": 0.0,
+      "predicted_fraction_at_0_50": 0.0737737341772152
+    }
+  ],
+  "test_data_accessed": false,
+  "existing_image_level_rf_modified": false,
+  "created_utc": "2026-11-13T15:16:55.851859+00:00",
+  "elapsed_seconds": 109.46498910000082
+}

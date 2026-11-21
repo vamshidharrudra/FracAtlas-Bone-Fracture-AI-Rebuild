@@ -1,0 +1,43 @@
+STAGE 6.204 ? FINAL DATASET INTEGRITY VERIFICATION
+=================================================================
+
+stage: 6.204
+source_records: 4083
+source_unique_ids: 4083
+split_row_counts: {'original_train': 2847, 'original_valid': 609, 'original_test': 612, 'clean_train': 2810, 'clean_valid': 598, 'clean_test': 602}
+original_split_union: 4068
+clean_split_union: 4010
+original_only_vs_clean: 58
+clean_only_vs_original: 0
+unassigned_from_original: 15
+original_cross_split_overlap_count: 0
+clean_cross_split_overlap_count: 0
+shared_assignment_changes: 0
+duplicate_split_rows: 0
+unknown_source_ids_across_splits: 0
+split_label_validation_available: 6
+split_label_validation_not_available: 0
+split_label_mismatches_where_checked: 0
+source_images_with_one_physical_match: 4081
+source_images_missing_or_multiple: 2
+strict_decode_pass: 4022
+strict_decode_fail: 59
+original_only_images_found: 58
+original_only_images_failing_decode: 58
+checkpoint_files_discovered: 19
+historical_checkpoint_hash_matches: 6
+historical_checkpoint_hashes_checked: 7
+prior_audit_outputs_present: 6
+prior_audit_outputs_expected: 6
+source_modified: False
+splits_modified: False
+labels_modified: False
+images_modified: False
+checkpoints_modified: False
+
+Split CSVs without a fracture-label field were checked for membership and
+integrity; source-label comparison was not performed for those files.
+Current SHA-256 values are integrity snapshots, not historical baselines.
+Checkpoint hash matches are reported only for files found in the project.
+Image decode failures are recorded, not repaired.
+No source, split, label, image or checkpoint files were modified.

@@ -1,0 +1,41 @@
+{
+    "run_name": "control_seed_42",
+    "model_type": "control",
+    "seed": 42,
+    "status": "COMPLETED",
+    "best_epoch": 8,
+    "epochs_completed": 12,
+    "early_stopping_used": false,
+    "training_seconds": 2211.44,
+    "trainable_parameters": 1518881,
+    "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_v2\\control_seed_42\\best_checkpoint.pt",
+    "checkpoint_source_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5",
+    "best_validation_classification": {
+        "n": 586,
+        "positive_count": 103,
+        "negative_count": 483,
+        "auroc": 0.9246115499809042,
+        "average_precision": 0.7832029036737427,
+        "accuracy_at_0_5": 0.8720136518771331,
+        "balanced_accuracy_at_0_5": 0.8497959757985085,
+        "precision_at_0_5": 0.6,
+        "sensitivity_at_0_5": 0.8155339805825242,
+        "specificity_at_0_5": 0.8840579710144928,
+        "f1_at_0_5": 0.691358024691358,
+        "true_negative": 427,
+        "false_positive": 56,
+        "false_negative": 19,
+        "true_positive": 84,
+        "classification_loss": 0.9214299975198283
+    },
+    "best_validation_segmentation": null,
+    "augmentation_totals": {
+        "attempts": 32763,
+        "rejections": 3,
+        "fallbacks": 0
+    },
+    "classification_threshold": 0.5,
+    "segmentation_threshold": 0.5,
+    "test_data_used": false,
+    "test_evaluation_performed": false
+}

@@ -1,0 +1,51 @@
+{
+  "experiment": "random_forest_hog_lbp_glcm_v1",
+  "status": "COMPLETED",
+  "created_utc": "2026-11-12T17:51:50.446457+00:00",
+  "python": "3.14.6",
+  "numpy": "2.5.1",
+  "scikit_learn": "1.9.0",
+  "train_manifest_sha256": "588aab54538a6ff54dc676c85417e7f37b7e92bcb413b97b8d007e2867e23603",
+  "valid_manifest_sha256": "158011e9c1903a45ab9fb6decf8134201a15bec30646235be4b75fad090f39d1",
+  "train_count": 2730,
+  "valid_count": 586,
+  "train_class_counts": {
+    "0": 2252,
+    "1": 478
+  },
+  "valid_class_counts": {
+    "0": 483,
+    "1": 103
+  },
+  "feature_count": 1900,
+  "random_forest_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 500,
+    "n_jobs": 8,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "threshold": 0.5,
+  "threshold_tuned_on_validation": false,
+  "test_manifest_opened": false,
+  "test_images_loaded": false,
+  "test_evaluation_performed": false,
+  "source_images_modified": false,
+  "original_manifests_modified": false,
+  "existing_checkpoints_modified": false,
+  "feature_extraction_reused_from_existing_cache": true
+}

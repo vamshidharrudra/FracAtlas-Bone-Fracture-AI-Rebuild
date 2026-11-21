@@ -1,0 +1,13 @@
+{
+  "status": "TEST_ACCESS_STARTED",
+  "created_utc": "2026-11-09T14:54:31.428742+00:00",
+  "run_name": "mobilenet_frozen_full_v1",
+  "model_name": "mobilenet_v3_small",
+  "threshold": 0.4665113687515259,
+  "checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5",
+  "selection_record_sha256": "0efb9dd00fda39604e2732a341d9c21b37343467f3c960522cee9bcb73f80cd2",
+  "test_csv_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\split_v1_test.csv",
+  "test_csv_sha256": null,
+  "test_inference_completed": false,
+  "note": "This marker is created before reading test CSV content or test images. Do not rerun the evaluation if this directory exists."
+}

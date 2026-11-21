@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETED",
+  "scope": "same 16 validation smoke images",
+  "top_fraction_metrics": {
+    "0.01": {
+      "positive_images": 8,
+      "pooled_precision": 0.11430921052631579,
+      "pooled_recall": 0.2220447284345048,
+      "pooled_dice": 0.15092290988056462,
+      "macro_image_dice": 0.15269819615777566
+    },
+    "0.02": {
+      "positive_images": 8,
+      "pooled_precision": 0.08667901997117562,
+      "pooled_recall": 0.33626198083067094,
+      "pooled_dice": 0.13782943198559502,
+      "macro_image_dice": 0.13612902311702962
+    },
+    "0.05": {
+      "positive_images": 8,
+      "pooled_precision": 0.059569910191974954,
+      "pooled_recall": 0.5774760383386581,
+      "pooled_dice": 0.10799910374187766,
+      "macro_image_dice": 0.1054562430709915
+    }
+  },
+  "model_retrained": false,
+  "test_data_accessed": false
+}

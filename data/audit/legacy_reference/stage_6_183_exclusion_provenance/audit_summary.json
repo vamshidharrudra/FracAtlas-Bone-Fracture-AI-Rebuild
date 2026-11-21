@@ -1,0 +1,39 @@
+{
+  "stage": "6.183",
+  "excluded_records_examined": 73,
+  "original_only_records": 58,
+  "missing_from_both_records": 15,
+  "register_inventory": [
+    {
+      "register": "stage_6_146",
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\audit_outputs\\stage_6_146_consolidated_identity_review_corrected\\master_duplicate_identity_review_register.csv",
+      "exists": true,
+      "rows": 51,
+      "matched_excluded_ids": 0
+    },
+    {
+      "register": "stage_6_177",
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\audit_outputs\\stage_6_177_final_visual_candidate_register\\final_visual_candidate_register.csv",
+      "exists": true,
+      "rows": 20,
+      "matched_excluded_ids": 0
+    },
+    {
+      "register": "stage_6_178",
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\audit_outputs\\stage_6_178_clean_split_correction_proposal\\group_aware_split_proposal.csv",
+      "exists": true,
+      "rows": 51,
+      "matched_excluded_ids": 0
+    }
+  ],
+  "excluded_ids_matched_to_any_duplicate_register": 0,
+  "excluded_ids_not_matched_to_duplicate_register": 73,
+  "duplicate_register_match_rows": 0,
+  "project_text_files_scanned": 480,
+  "large_files_skipped": 0,
+  "provenance_search_hits": 414,
+  "source_dataset_modified": false,
+  "split_files_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

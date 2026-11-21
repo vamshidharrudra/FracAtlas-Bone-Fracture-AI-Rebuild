@@ -1,0 +1,21 @@
+{
+  "stage": "6.117",
+  "status": "PACKAGE_CREATED",
+  "source_checkpoint": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\experiments\\stage_6_109_augmentation_finetune_corrected\\best_validation_checkpoint.pt",
+  "packaged_checkpoint": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\deployment\\stage_6_117_inference_package\\model\\best_validation_checkpoint.pt",
+  "expected_sha256": "393e5852ea7f5e7a7c29b297cfd071deecbae8a9473b3830c282093756401756",
+  "actual_source_sha256": "393e5852ea7f5e7a7c29b297cfd071deecbae8a9473b3830c282093756401756",
+  "actual_packaged_sha256": "393e5852ea7f5e7a7c29b297cfd071deecbae8a9473b3830c282093756401756",
+  "hash_verified": true,
+  "training_performed": false,
+  "model_modified": false,
+  "threshold_changed": false,
+  "test_split_accessed": false,
+  "files": [
+    "inference.py",
+    "model_config.json",
+    "model/best_validation_checkpoint.pt",
+    "README.md",
+    "package_manifest.json"
+  ]
+}

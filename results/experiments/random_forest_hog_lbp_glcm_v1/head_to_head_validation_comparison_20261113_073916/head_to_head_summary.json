@@ -1,0 +1,85 @@
+{
+  "status": "COMPLETED",
+  "analysis": "saved_prediction_head_to_head_validation_only",
+  "validation_manifest_sha256": "158011e9c1903a45ab9fb6decf8134201a15bec30646235be4b75fad090f39d1",
+  "validation_count": 586,
+  "validation_class_counts": {
+    "negative": 483,
+    "positive": 103
+  },
+  "gradnorm": {
+    "run_name": "windowed_gradnorm_seed_42",
+    "protocol_id": "windowed_bounded_ema_gradnorm_v1_retry1",
+    "seed": 42,
+    "checkpoint_sha256_verified": "88b9a887d7ea471d1eaf8e9182790653444a86b4c21fb849ff1d7c7fc06159ef",
+    "threshold": 0.5,
+    "metrics": {
+      "threshold": 0.5,
+      "roc_auc": 0.9316569177269894,
+      "average_precision": 0.809975443033749,
+      "accuracy": 0.8839590443686007,
+      "balanced_accuracy": 0.845584835876098,
+      "precision": 0.6377952755905512,
+      "sensitivity": 0.7864077669902912,
+      "specificity": 0.9047619047619048,
+      "f1": 0.7043478260869566,
+      "tn": 437,
+      "fp": 46,
+      "fn": 22,
+      "tp": 81
+    }
+  },
+  "random_forest": {
+    "experiment": "rf_hog_glcm_statistics_oof_candidate",
+    "features": 1890,
+    "threshold_selection": "5-fold stratified training OOF maximum F2",
+    "threshold": 0.1909313192158529,
+    "metrics_at_oof_threshold": {
+      "threshold": 0.1909313192158529,
+      "roc_auc": 0.839614866630485,
+      "average_precision": 0.6049500983258819,
+      "accuracy": 0.7064846416382252,
+      "balanced_accuracy": 0.7493818971235602,
+      "precision": 0.35443037974683544,
+      "sensitivity": 0.8155339805825242,
+      "specificity": 0.6832298136645962,
+      "f1": 0.49411764705882355,
+      "tn": 330,
+      "fp": 153,
+      "fn": 19,
+      "tp": 84
+    },
+    "metrics_at_0_50": {
+      "threshold": 0.5,
+      "roc_auc": 0.839614866630485,
+      "average_precision": 0.6049500983258819,
+      "accuracy": 0.8464163822525598,
+      "balanced_accuracy": 0.5745643128505096,
+      "precision": 0.8421052631578947,
+      "sensitivity": 0.1553398058252427,
+      "specificity": 0.9937888198757764,
+      "f1": 0.26229508196721313,
+      "tn": 480,
+      "fp": 3,
+      "fn": 87,
+      "tp": 16
+    }
+  },
+  "paired_prediction_disagreements": 144,
+  "paired_prediction_agreements": 442,
+  "metric_differences_gradnorm_minus_rf_at_native_thresholds": {
+    "gradnorm_minus_rf_auroc": 0.09204205109650443,
+    "gradnorm_minus_rf_average_precision": 0.20502534470786715,
+    "gradnorm_minus_rf_sensitivity": -0.029126213592232997,
+    "gradnorm_minus_rf_specificity": 0.22153209109730854,
+    "gradnorm_minus_rf_f1": 0.210230179028133
+  },
+  "validation_manifest_and_row_alignment_verified": true,
+  "gradnorm_metrics_cross_checked_against_run_summary": true,
+  "test_manifest_opened": false,
+  "test_images_loaded": false,
+  "models_retrained": false,
+  "existing_models_modified": false,
+  "source_data_modified": false,
+  "interpretation_warning": "Descriptive same-validation comparison. Both models have validation-informed development histories, and RF feature selection used this validation set. These results are not an independent final benchmark."
+}

@@ -1,0 +1,31 @@
+{
+    "stage": "32A",
+    "status": "COMPLETED",
+    "combined_masks_audited": 3316,
+    "positive_images": 581,
+    "negative_images": 2735,
+    "individual_instances_audited": 748,
+    "combined_negative_empty_masks": 2735,
+    "all_mask_sha256_verified": true,
+    "all_masks_binary": true,
+    "input_sizes": [
+        224,
+        288,
+        320,
+        384,
+        448,
+        512
+    ],
+    "mask_records_processed": 4064,
+    "positive_combined_mask_bbox_width_median": 37,
+    "positive_combined_mask_bbox_height_median": 40,
+    "instance_bbox_width_median": 30,
+    "instance_bbox_height_median": 32,
+    "resampling": "Nearest-neighbor",
+    "aspect_ratio": "Preserved",
+    "padding": "Centered black padding",
+    "test_data_used": false,
+    "original_dataset_modified": false,
+    "training_performed": false,
+    "output_directory": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\mask_resolution_audit_v1"
+}

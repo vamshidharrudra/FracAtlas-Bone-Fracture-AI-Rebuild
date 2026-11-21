@@ -1,0 +1,32 @@
+{
+    "stage": "34D",
+    "status": "COMPLETED",
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "batches_per_seed": 32,
+    "batch_size": 4,
+    "samples_per_seed": 128,
+    "distinct_training_images_per_seed": 128,
+    "sampling_method": "Deterministic stratified random sampling without replacement",
+    "sampling_seed": 314159,
+    "identical_batches_across_checkpoints": true,
+    "batch_composition": "2 negative + 2 positive",
+    "augmentation": false,
+    "gradient_scope": "Shared MobileNet encoder only",
+    "segmentation_task_weight": 0.5,
+    "gradient_interpretation": {
+        "positive_cosine": "Aligned gradient directions",
+        "near_zero_cosine": "Approximately orthogonal",
+        "negative_cosine": "Locally opposing gradient directions",
+        "projection_fraction": "Magnitude fraction of segmentation gradient component opposing classification gradient"
+    },
+    "optimizer_updates": 0,
+    "checkpoint_modified": false,
+    "training_performed": false,
+    "test_data_used": false,
+    "elapsed_seconds": 37.708,
+    "output_directory": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\development_analysis\\multitask_gradient_alignment_v2"
+}

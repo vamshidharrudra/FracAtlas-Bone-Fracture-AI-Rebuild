@@ -1,0 +1,2 @@
+﻿exception_type,stage,image_id,physical_matches,decode_status,decode_error,fractured,fracture_count,file,expected_sha256,disposition
+HISTORICAL_CHECKPOINT_HASH_NOT_FOUND,6.8,,,,,,,,a7265a1bc1285a0efa51e753608b469254464a95fa833a3e24f344a9ee5dd7d,Expected historical hash was not located in the current project search. This is not a confirmed hash mismatch or proof of deletion.

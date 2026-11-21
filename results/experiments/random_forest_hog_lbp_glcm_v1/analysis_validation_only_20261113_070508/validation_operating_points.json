@@ -1,0 +1,89 @@
+{
+  "experiment": "random_forest_hog_lbp_glcm_v1",
+  "analysis_scope": "validation_only",
+  "validation_count": 586,
+  "validation_class_counts": {
+    "negative": 483,
+    "positive": 103
+  },
+  "roc_auc": 0.8319564212345976,
+  "average_precision": 0.5874207424984044,
+  "operating_points": {
+    "fixed_threshold_0_50": {
+      "threshold": 0.5,
+      "precision": 0.7777777777777778,
+      "sensitivity": 0.13592233009708737,
+      "specificity": 0.9917184265010351,
+      "f1": 0.23140495867768593,
+      "f2": 0.1627906976744186,
+      "tn": 479,
+      "fp": 4,
+      "fn": 89,
+      "tp": 14,
+      "predicted_positive": 18,
+      "predicted_positive_rate": 0.030716723549488054
+    },
+    "best_validation_f1": {
+      "threshold": 0.3176423307357569,
+      "precision": 0.6363636363636364,
+      "sensitivity": 0.5436893203883495,
+      "specificity": 0.9337474120082816,
+      "f1": 0.5863874345549738,
+      "f2": 0.5599999999999999,
+      "tn": 451,
+      "fp": 32,
+      "fn": 47,
+      "tp": 56,
+      "predicted_positive": 88,
+      "predicted_positive_rate": 0.15017064846416384
+    },
+    "best_validation_f2": {
+      "threshold": 0.14760813391642175,
+      "precision": 0.3006535947712418,
+      "sensitivity": 0.8932038834951457,
+      "specificity": 0.556935817805383,
+      "f1": 0.44987775061124685,
+      "f2": 0.6406685236768803,
+      "tn": 269,
+      "fp": 214,
+      "fn": 11,
+      "tp": 92,
+      "predicted_positive": 306,
+      "predicted_positive_rate": 0.5221843003412969
+    },
+    "sensitivity_at_least_0_80": {
+      "threshold": 0.1830516373887157,
+      "precision": 0.33739837398373984,
+      "sensitivity": 0.8058252427184466,
+      "specificity": 0.6625258799171843,
+      "f1": 0.47564469914040114,
+      "f2": 0.6306990881458966,
+      "tn": 320,
+      "fp": 163,
+      "fn": 20,
+      "tp": 83,
+      "predicted_positive": 246,
+      "predicted_positive_rate": 0.4197952218430034
+    },
+    "sensitivity_at_least_0_90": {
+      "threshold": 0.1399486965203236,
+      "precision": 0.2888198757763975,
+      "sensitivity": 0.9029126213592233,
+      "specificity": 0.525879917184265,
+      "f1": 0.43764705882352933,
+      "f2": 0.6335149863760218,
+      "tn": 254,
+      "fp": 229,
+      "fn": 10,
+      "tp": 93,
+      "predicted_positive": 322,
+      "predicted_positive_rate": 0.5494880546075085
+    }
+  },
+  "threshold_selection_warning": "Operating points selected on this validation set are exploratory and their reported validation performance may be optimistic.",
+  "test_manifest_opened": false,
+  "test_images_loaded": false,
+  "model_retrained": false,
+  "existing_model_modified": false,
+  "source_data_modified": false
+}

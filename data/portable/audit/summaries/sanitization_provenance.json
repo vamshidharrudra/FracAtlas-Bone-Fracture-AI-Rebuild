@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "purpose": "Portable sanitized copies of audit text summaries",
+  "transformation": "Machine-specific user-home prefixes replaced with <USER_HOME>. Remaining report content preserved.",
+  "original_files_modified": false,
+  "records": [
+    {
+      "original_file": "data/audit/legacy_evidence_inventory.txt",
+      "portable_file": "data/portable/audit/summaries/legacy_evidence_inventory.txt",
+      "redacted_prefix_count": 107,
+      "original_sha256": "ccf7ea01e64eeb4a96d7c8b8cebab31610c620ebbc4c065ae3d748b451d597d7",
+      "portable_sha256": "3f6af2f109ae5a1637278a7b1a005e98164c834328233b15e59694f0e8ac4eac",
+      "verified": true
+    },
+    {
+      "original_file": "data/audit/cohort_split_v1_summary.txt",
+      "portable_file": "data/portable/audit/summaries/cohort_split_v1_summary.txt",
+      "redacted_prefix_count": 10,
+      "original_sha256": "b2b916b49752dc94de239f252ea6a8240251f06a7a8c1536a2d86d26de45971c",
+      "portable_sha256": "0b3d4c24ecbb092b4cac1c69d92e970e29ffdb266a8f556311f60c637ebbb59e",
+      "verified": true
+    },
+    {
+      "original_file": "data/audit/original_split_schema.txt",
+      "portable_file": "data/portable/audit/summaries/original_split_schema.txt",
+      "redacted_prefix_count": 5,
+      "original_sha256": "9eb499254de263559e5d8a728bf0d456c6a13b903478c457c528ef57680b1b84",
+      "portable_sha256": "958c379865647129fe0d19f59792d64cc905bf66e004eac73b377d9aba7fa46d",
+      "verified": true
+    },
+    {
+      "original_file": "data/audit/experiment_group_feasibility_v2_summary.txt",
+      "portable_file": "data/portable/audit/summaries/experiment_group_feasibility_v2_summary.txt",
+      "redacted_prefix_count": 4,
+      "original_sha256": "c48a561bda03ed7dd71cf1098fc198e65e2f2911ffe86eadd32a7ea5c9eaf291",
+      "portable_sha256": "6dc2778cb42e061c2f7c4a897b26d1e4641ec2b57e3525534fa07e6ee88ec650",
+      "verified": true
+    },
+    {
+      "original_file": "data/audit/governance_manifest_summary.txt",
+      "portable_file": "data/portable/audit/summaries/governance_manifest_summary.txt",
+      "redacted_prefix_count": 4,
+      "original_sha256": "6468a987e9b3fd0497c961f646be55728b51810ed51117ee7ade81800b6f1bf1",
+      "portable_sha256": "2d6d806606ed1ad3fc8dc31b94c2173c553175cd215d47bdb19ac3831ed156da",
+      "verified": true
+    },
+    {
+      "original_file": "data/audit/experiment_group_class_balance_summary.txt",
+      "portable_file": "data/portable/audit/summaries/experiment_group_class_balance_summary.txt",
+      "redacted_prefix_count": 3,
+      "original_sha256": "e5a843188702fceae570b7e0a204cc378eee8cb33a0d5b0228b44fb0eadcb13a",
+      "portable_sha256": "1da0ff6c1086c64bcc097e14b13fd135f221f529e8eb442bcf9e277c0585cc35",
+      "verified": true
+    },
+    {
+      "original_file": "data/audit/experiment_group_feasibility_summary.txt",
+      "portable_file": "data/portable/audit/summaries/experiment_group_feasibility_summary.txt",
+      "redacted_prefix_count": 3,
+      "original_sha256": "b634d5a30e42a666b9869cb337fd4658086d7ca51c6c8da42ebbc1eb105fb025",
+      "portable_sha256": "dd08fb87d59dfb617e527b2d0335f1001787bca245b34cc771ce6d5224847bca",
+      "verified": true
+    },
+    {
+      "original_file": "data/audit/split_membership_validation.txt",
+      "portable_file": "data/portable/audit/summaries/split_membership_validation.txt",
+      "redacted_prefix_count": 1,
+      "original_sha256": "204b29d24a8b2398ad94cb0a2286a1ea2da981d91ec46d5544a406eb38daed84",
+      "portable_sha256": "9f8e9a667db6025188d6397aa5e8cefdce5b6487c8edc29e040ae1f8bdffec0c",
+      "verified": true
+    }
+  ]
+}

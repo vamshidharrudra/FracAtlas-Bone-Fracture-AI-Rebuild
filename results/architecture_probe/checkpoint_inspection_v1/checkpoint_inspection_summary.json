@@ -1,0 +1,64 @@
+{
+    "stage": "33A_checkpoint_inspection",
+    "status": "COMPLETED",
+    "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_frozen_full_v1\\best_checkpoint.pt",
+    "sha256_verified": true,
+    "unsupported_globals": [
+        "torch.torch_version.TorchVersion"
+    ],
+    "allowlisted_global": "torch.torch_version.TorchVersion",
+    "weights_only": true,
+    "state_dictionary_path": "root.model_state_dict",
+    "top_level_keys": [
+        "model_name",
+        "epoch",
+        "model_state_dict",
+        "optimizer_state_dict",
+        "best_validation_metrics",
+        "run_config"
+    ],
+    "top_level_types": {
+        "model_name": "str",
+        "epoch": "int",
+        "model_state_dict": "OrderedDict",
+        "optimizer_state_dict": "dict",
+        "best_validation_metrics": "dict",
+        "run_config": "dict"
+    },
+    "total_feature_tensors": 240,
+    "matched_feature_tensors": 240,
+    "missing_feature_keys": [],
+    "feature_shape_errors": [],
+    "encoder_compatible": true,
+    "total_classifier_tensors": 4,
+    "matched_classifier_tensors": 2,
+    "missing_classifier_keys": [],
+    "classifier_shape_errors": [
+        {
+            "key": "classifier.3.weight",
+            "checkpoint_shape": [
+                1,
+                1024
+            ],
+            "model_shape": [
+                1000,
+                1024
+            ]
+        },
+        {
+            "key": "classifier.3.bias",
+            "checkpoint_shape": [
+                1
+            ],
+            "model_shape": [
+                1000
+            ]
+        }
+    ],
+    "classifier_compatible": false,
+    "warm_start_possible": true,
+    "checkpoint_modified": false,
+    "model_modified": false,
+    "training_performed": false,
+    "test_data_used": false
+}

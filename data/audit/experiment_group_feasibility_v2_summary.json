@@ -1,0 +1,81 @@
+{
+  "status": "COMPLETED",
+  "analysis_version": "V2_ALL_MANIFEST_HOLDS",
+  "previous_report_superseded_for_feasibility_interpretation": "experiment_group_feasibility.csv",
+  "manifest_rows": 4083,
+  "unique_manifest_image_ids": 4083,
+  "analysis_groups": 4017,
+  "grouped_image_count": 4083,
+  "group_feasibility_status_counts": {
+    "HOLD_METADATA_OR_IDENTITY_REVIEW": 15,
+    "HOLD_ORIGINAL_SPLIT_UNASSIGNED": 6,
+    "HOLD_SOURCE_LABEL_CONFLICT": 2,
+    "HOLD_TECHNICAL_INTEGRITY": 60,
+    "HOLD_FRACTURE_COUNT_CONFLICT": 4,
+    "HOLD_OTHER_GOVERNANCE_REVIEW": 30,
+    "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN_NOT_CLEARANCE": 3900
+  },
+  "group_class_category_counts": {
+    "NON_FRACTURED_ONLY_GROUP": 3315,
+    "FRACTURED_ONLY_GROUP": 700,
+    "MIXED_LABEL_GROUP_REQUIRES_REVIEW": 2
+  },
+  "image_class_counts": {
+    "0": 3364,
+    "1": 719
+  },
+  "group_size_distribution": {
+    "3": 5,
+    "2": 52,
+    "5": 1,
+    "1": 3959
+  },
+  "groups_crossing_original_splits": 51,
+  "groups_crossing_clean_splits": 51,
+  "groups_with_test_boundary_review": 30,
+  "groups_with_image_level_governance_review": 117,
+  "groups_with_historical_clean_exclusion": 58,
+  "groups_with_original_split_unassigned_records": 12,
+  "groups_requiring_group_lock_for_new_split": 0,
+  "potential_groups_pending_split_design_not_clearance": 3900,
+  "potential_group_class_counts": {
+    "NON_FRACTURED_ONLY_GROUP": 3217,
+    "FRACTURED_ONLY_GROUP": 683
+  },
+  "potential_group_image_class_counts": {
+    "0": 3217,
+    "1": 683
+  },
+  "hold_reason_group_counts": {
+    "CROSSES_HISTORICAL_CLEAN_SPLITS": 51,
+    "CROSSES_HISTORICAL_ORIGINAL_SPLITS": 51,
+    "HISTORICAL_TEST_BOUNDARY_REVIEW": 30,
+    "IDENTITY_CONFIRMATION_PENDING": 10,
+    "IMAGE_LEVEL_GOVERNANCE_REVIEW_REQUIRED": 117,
+    "ORIGINAL_SPLIT_UNASSIGNED": 12,
+    "METADATA_CONFLICT": 7,
+    "FRACTURE_COUNT_CONFLICT": 6,
+    "SOURCE_LABEL_CONFLICT": 2,
+    "HISTORICAL_CLEAN_SPLIT_EXCLUSION": 58,
+    "TECHNICAL_INTEGRITY_NOT_PASS": 60,
+    "NO_FLAGGED_HOLD_FOUND_NOT_CLEARANCE": 3900
+  },
+  "new_split_assignment_performed": false,
+  "training_performed": false,
+  "training_authorized": false,
+  "patient_or_exam_independence_established": false,
+  "interpretation": [
+    "V2 incorporates image-level governance review states, historical clean exclusions, original-split unassigned records, integrity exceptions and group-level risk flags.",
+    "The previous feasibility report did not explicitly include all member-level holds and must not be used to estimate eligible group counts.",
+    "GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT means all members must remain together if a new split is later approved; it is not itself a clearance.",
+    "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN_NOT_CLEARANCE is not training authorization.",
+    "Singleton groups do not establish patient or examination independence.",
+    "No source labels, files, annotations or historical splits were changed."
+  ],
+  "outputs": {
+    "group_feasibility_csv": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\experiment_group_feasibility_v2.csv",
+    "group_class_balance_csv": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\experiment_group_class_balance_v2.csv",
+    "summary_json": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\experiment_group_feasibility_v2_summary.json",
+    "summary_text": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\experiment_group_feasibility_v2_summary.txt"
+  }
+}

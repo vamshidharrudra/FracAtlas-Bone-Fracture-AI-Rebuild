@@ -1,0 +1,21 @@
+﻿image_id,true_label,gradnorm_probability,gradnorm_prediction,gradnorm_correct,rf_probability,rf_prediction,rf_correct,prediction_disagreement,prediction_direction,which_model_was_correct,case_category
+IMG0000373.jpg,0,0.7719399929046631,1,False,0.0788798228,0,True,True,GradNorm positive; RF negative,RF,RF correct; GradNorm incorrect
+IMG0000719.jpg,0,0.8594489097595215,1,False,0.1889486109,0,True,True,GradNorm positive; RF negative,RF,RF correct; GradNorm incorrect
+IMG0000760.jpg,0,0.9960989952087402,1,False,0.1440614157,0,True,True,GradNorm positive; RF negative,RF,RF correct; GradNorm incorrect
+IMG0001006.jpg,0,0.9862563014030457,1,False,0.0901636399,0,True,True,GradNorm positive; RF negative,RF,RF correct; GradNorm incorrect
+IMG0001338.jpg,0,0.6110334396362305,1,False,0.1164075297,0,True,True,GradNorm positive; RF negative,RF,RF correct; GradNorm incorrect
+IMG0003187.jpg,0,0.9990266561508179,1,False,0.1845128844,0,True,True,GradNorm positive; RF negative,RF,RF correct; GradNorm incorrect
+IMG0003433.jpg,0,0.5006718039512634,1,False,0.1728545902,0,True,True,GradNorm positive; RF negative,RF,RF correct; GradNorm incorrect
+IMG0003699.jpg,0,0.8007063269615173,1,False,0.1142878698,0,True,True,GradNorm positive; RF negative,RF,RF correct; GradNorm incorrect
+IMG0000100.jpg,1,0.013847828842699528,0,False,0.2713135568,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0000822.jpg,1,0.2554807960987091,0,False,0.1916980706,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0002425.jpg,1,0.4457072615623474,0,False,0.2795004211,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0002426.jpg,1,0.02233041636645794,0,False,0.3908772755,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0002433.jpg,1,0.19546197354793549,0,False,0.2835803802,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0002451.jpg,1,0.2917366027832031,0,False,0.3900240527,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0002466.jpg,1,0.019092362374067307,0,False,0.1961598174,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0002539.jpg,1,0.38067692518234253,0,False,0.3309642663,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0002592.jpg,1,0.43263477087020874,0,False,0.2559969871,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0003070.jpg,1,0.13697302341461182,0,False,0.4407103227,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0003214.jpg,1,0.1391286998987198,0,False,0.1937914116,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect
+IMG0003280.jpg,1,0.3186834454536438,0,False,0.2129192606,1,True,True,GradNorm negative; RF positive,RF,RF correct; GradNorm incorrect

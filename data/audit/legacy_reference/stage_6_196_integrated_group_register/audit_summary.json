@@ -1,0 +1,19 @@
+{
+  "stage": "6.196",
+  "candidate_groups": 51,
+  "exact_hash_groups": 12,
+  "total_nodes": 63,
+  "integrated_components": 58,
+  "image_membership_rows": 124,
+  "unique_image_ids": 124,
+  "shared_image_links": 5,
+  "components_with_label_or_count_review": 6,
+  "components_with_metadata_review": 6,
+  "components_crossing_splits": 51,
+  "visual_matches_confirmed_as_exact": false,
+  "automatic_split_changes": false,
+  "source_dataset_modified": false,
+  "split_files_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

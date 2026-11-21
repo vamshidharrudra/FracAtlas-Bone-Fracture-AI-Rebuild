@@ -1,0 +1,43 @@
+FRACATLAS CONSOLIDATED GOVERNANCE MANIFEST
+========================================================================
+Status: COMPLETED
+Source files modified: NO
+Legacy audit evidence modified: NO
+Training performed: NO
+Corrected splits assigned: NO
+
+Source records: 4083
+Manifest records: 4083
+Manifest columns: 172
+Source label distribution: {'0': 3364, '1': 719}
+Image decode status: {'PASS': 4022, 'NOT_CHECKED': 2, 'FAIL': 59}
+Integrated membership records: 124
+Integrated components: 58
+Risk components: 58
+Risk priorities: {'CRITICAL': 2, 'HIGH': 35, 'LOW': 18, 'MODERATE': 3}
+Historical clean exclusions: 58
+Original-split unassigned records: 15
+
+Fractured-only subset partition:
+  Rows: 719
+  Counts: {'train': 574, 'valid': 82, 'test': 63}
+  Type: NOT a complete binary-classification split
+
+Training eligibility:
+  All manifest rows: NOT AUTHORIZED
+  Reason: no approved corrected group-aware split and review protocol is established by this manifest.
+
+Important limitations:
+  - Historical split membership is only populated where image-level membership evidence is present in the imported registers.
+  - Unavailable historical split membership is not inferred.
+  - The 719-row fractured-only partition is not treated as a complete binary-classification split.
+  - No patient-level independence is established by this manifest.
+  - Absence of a recorded risk is not evidence of training eligibility or dataset clearance.
+  - Candidate V2 is not used by this manifest.
+  - Project-level findings are retained separately and are not misrepresented as image-level attributes.
+
+Output files:
+  Manifest: <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\governance_manifest.csv
+  Summary JSON: <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\governance_manifest_summary.json
+  Summary text: <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\governance_manifest_summary.txt
+  Non-image exceptions: <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\non_image_integrity_exceptions.csv

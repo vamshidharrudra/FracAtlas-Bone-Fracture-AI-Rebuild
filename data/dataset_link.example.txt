@@ -1,0 +1,16 @@
+﻿DATASET NAME: FracAtlas
+DATASET ROOT:
+C:\PATH\TO\YOUR\FracAtlas
+
+CSV:
+dataset.csv
+
+IMAGE DIRECTORIES:
+images/Fractured
+images/Non_fractured
+
+ANNOTATIONS:
+Annotations/
+
+STATUS:
+External dataset required. Configure the dataset root before running.

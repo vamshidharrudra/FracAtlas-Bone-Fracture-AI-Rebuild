@@ -1,0 +1,65 @@
+FRACATLAS COHORT POLICY V1 + EXPERIMENT SPLIT V1
+============================================================================
+Status: COMPLETED
+Cohort policy: FROZEN_FOR_EXPERIMENTAL_SPLIT
+Source dataset modified: NO
+Historical split files modified: NO
+Legacy audit evidence modified: NO
+Training performed: NO
+Training authorized: NO
+Patient/exam independence established: NO
+
+SOURCE DATASET:
+  Images: 4083
+  Analysis groups: 4017
+
+CANDIDATE COHORT:
+  Groups: 3900
+  Images: 3900
+  Labels: {'0': 3217, '1': 683}
+
+HELD COHORT:
+  Groups: 117
+  Images: 183
+  Labels: {'0': 147, '1': 36}
+
+SPLIT PROTOCOL:
+  Ratios: {'train': 0.7, 'valid': 0.15, 'test': 0.15}
+  Seed: 42
+  Method: stratified SHA-256 ranking
+  Allocation: largest remainder
+
+SPLIT COUNTS:
+  train: 2730 {'0': 2252, '1': 478}
+  valid: 586 {'0': 483, '1': 103}
+  test: 584 {'0': 482, '1': 102}
+
+VALIDATION:
+  Candidate/hold union equals source: PASS
+  Candidate/hold overlap: NONE
+  Candidate groups all singleton: PASS
+  Candidate source SHA-256 verification: PASS
+  Train/validation overlap: ZERO
+  Train/test overlap: ZERO
+  Validation/test overlap: ZERO
+  Split union equals candidate cohort: PASS
+
+LIMITATIONS:
+  - Image-similarity separation does not establish patient-level or examination-level independence.
+  - Patient or examination identifiers are not available in the audited source metadata.
+  - The 183 held images are retained and not relabeled.
+  - The 719-row fractured-only historical partition is not reused.
+  - Historical original and clean split assignments are not reused for this experimental split.
+  - Candidate cohort approval is for experimental split construction, not clinical deployment or training clearance.
+
+OUTPUT FILES:
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\cohort_policy_v1.json
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\cohort_v1_membership.csv
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\cohort_v1_candidate.csv
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\cohort_v1_hold.csv
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\experiment_split_v1.csv
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\split_v1_train.csv
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\split_v1_valid.csv
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\split_v1_test.csv
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\cohort_split_v1_summary.json
+  <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\cohort_split_v1_summary.txt

@@ -1,0 +1,79 @@
+CORRECTED EXPERIMENT GROUP FEASIBILITY ANALYSIS — V2
+========================================================================
+Status: COMPLETED
+All manifest-level holds included: YES
+New splits assigned: NO
+Training performed: NO
+Training authorized: NO
+
+Manifest images: 4083
+Analysis groups: 4017
+Grouped images: 4083
+
+Group feasibility status counts:
+{
+  "HOLD_METADATA_OR_IDENTITY_REVIEW": 15,
+  "HOLD_ORIGINAL_SPLIT_UNASSIGNED": 6,
+  "HOLD_SOURCE_LABEL_CONFLICT": 2,
+  "HOLD_TECHNICAL_INTEGRITY": 60,
+  "HOLD_FRACTURE_COUNT_CONFLICT": 4,
+  "HOLD_OTHER_GOVERNANCE_REVIEW": 30,
+  "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN_NOT_CLEARANCE": 3900
+}
+
+Group class categories:
+{
+  "NON_FRACTURED_ONLY_GROUP": 3315,
+  "FRACTURED_ONLY_GROUP": 700,
+  "MIXED_LABEL_GROUP_REQUIRES_REVIEW": 2
+}
+
+Groups crossing historical original splits: 51
+Groups crossing historical clean splits: 51
+Groups with test-boundary review: 30
+Groups with member-level governance review: 117
+Groups with historical clean exclusions: 58
+Groups with unassigned records: 12
+
+Potential groups pending split design (not clearance):
+3900
+{
+  "NON_FRACTURED_ONLY_GROUP": 3217,
+  "FRACTURED_ONLY_GROUP": 683
+}
+
+Potential group image class counts:
+{
+  "0": 3217,
+  "1": 683
+}
+
+Hold reasons across groups:
+{
+  "CROSSES_HISTORICAL_CLEAN_SPLITS": 51,
+  "CROSSES_HISTORICAL_ORIGINAL_SPLITS": 51,
+  "HISTORICAL_TEST_BOUNDARY_REVIEW": 30,
+  "IDENTITY_CONFIRMATION_PENDING": 10,
+  "IMAGE_LEVEL_GOVERNANCE_REVIEW_REQUIRED": 117,
+  "ORIGINAL_SPLIT_UNASSIGNED": 12,
+  "METADATA_CONFLICT": 7,
+  "FRACTURE_COUNT_CONFLICT": 6,
+  "SOURCE_LABEL_CONFLICT": 2,
+  "HISTORICAL_CLEAN_SPLIT_EXCLUSION": 58,
+  "TECHNICAL_INTEGRITY_NOT_PASS": 60,
+  "NO_FLAGGED_HOLD_FOUND_NOT_CLEARANCE": 3900
+}
+
+Interpretation:
+- V2 incorporates image-level governance review states, historical clean exclusions, original-split unassigned records, integrity exceptions and group-level risk flags.
+- The previous feasibility report did not explicitly include all member-level holds and must not be used to estimate eligible group counts.
+- GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT means all members must remain together if a new split is later approved; it is not itself a clearance.
+- POTENTIAL_GROUP_PENDING_SPLIT_DESIGN_NOT_CLEARANCE is not training authorization.
+- Singleton groups do not establish patient or examination independence.
+- No source labels, files, annotations or historical splits were changed.
+
+Outputs:
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\experiment_group_feasibility_v2.csv
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\experiment_group_class_balance_v2.csv
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\experiment_group_feasibility_v2_summary.json
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\experiment_group_feasibility_v2_summary.txt

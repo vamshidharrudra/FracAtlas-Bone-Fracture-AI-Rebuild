@@ -1,0 +1,26 @@
+{
+    "protocol_id": "bounded_epochwise_ema_gradnorm_v2_stage35c",
+    "task_weight_bounds": [
+        0.2,
+        1.8
+    ],
+    "task_weight_sum": 2.0,
+    "task_weight_learning_rate": 0.005,
+    "gradnorm_alpha": 1.5,
+    "ema_beta": 0.9,
+    "task_weight_update_frequency": "once_per_epoch",
+    "initial_loss_reference": "complete_epoch_1_mean",
+    "shared_layer": "encoder.features[12]",
+    "model_learning_rate": 0.0001,
+    "model_weight_decay": 0.0001,
+    "batch_size": 8,
+    "validation_batch_size": 16,
+    "maximum_epochs": 12,
+    "early_stopping_patience": 4,
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "baseline_checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5"
+}

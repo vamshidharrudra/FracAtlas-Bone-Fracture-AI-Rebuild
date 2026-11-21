@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETED",
+  "run_name": "resnet18_frozen_full_v1",
+  "run_type": "FULL_TRAINING_EXPERIMENT",
+  "model": "resnet18",
+  "best_epoch": 13,
+  "best_validation_metrics": {
+    "sample_count": 586,
+    "positive_count": 103,
+    "negative_count": 483,
+    "roc_auc": 0.8716758125791473,
+    "average_precision": 0.6378635408769805,
+    "accuracy": 0.7440273037542662,
+    "balanced_accuracy": 0.7759753964903817,
+    "precision_at_0_5": 0.391705069124424,
+    "sensitivity_at_0_5": 0.8252427184466019,
+    "specificity_at_0_5": 0.7267080745341615,
+    "f1_at_0_5": 0.53125,
+    "true_negative": 351,
+    "false_positive": 132,
+    "false_negative": 18,
+    "true_positive": 85,
+    "loss": 0.7463854650995431,
+    "elapsed_seconds": 20.780996999994386
+  },
+  "epochs_completed": 15,
+  "early_stopping_triggered": false,
+  "total_elapsed_seconds": 2356.87451709999,
+  "history_file": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\resnet18_frozen_full_v1\\training_history.csv",
+  "best_checkpoint_file": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\resnet18_frozen_full_v1\\best_checkpoint.pt",
+  "test_data_loaded": false,
+  "test_evaluation_performed": false,
+  "threshold_tuning_performed": false,
+  "training_performed": true,
+  "training_performance_is_final_research_result": true,
+  "limitations": [
+    "This run uses the approved Experiment Split V1.",
+    "The test set was not loaded or evaluated.",
+    "Threshold 0.5 is used only for diagnostic training logs.",
+    "The final classification threshold must be selected using validation predictions only.",
+    "A partial CPU benchmark must not be reported as a complete experiment."
+  ]
+}

@@ -1,0 +1,16 @@
+﻿image_id,normalized_id,exclusion_type,original_split,clean_split,source_fractured,segmentation_manifest_entries,manifest_split,coco_image_present,coco_annotation_count,coco_width,coco_height,physical_image_file_count,physical_image_found,physical_image_paths,source_fracture_count,source_hand,source_leg,source_hip,source_shoulder,source_mixed,source_hardware,source_multiscan,source_frontal,source_lateral,source_oblique
+IMG0000005.jpg,IMG0000005,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0000005.jpg,0,0,1,0,0,0,0,1,0,1,1
+IMG0002291.jpg,IMG0002291,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0002291.jpg,0,0,1,0,0,0,0,1,0,1,1
+IMG0002292.jpg,IMG0002292,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0002292.jpg,0,0,1,0,0,0,0,1,1,1,0
+IMG0002293.jpg,IMG0002293,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0002293.jpg,0,0,1,0,0,0,0,1,0,1,1
+IMG0002294.jpg,IMG0002294,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0002294.jpg,0,1,0,0,0,0,0,1,1,1,0
+IMG0002295.jpg,IMG0002295,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0002295.jpg,0,0,1,0,0,0,0,1,1,1,0
+IMG0002296.jpg,IMG0002296,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0002296.jpg,0,0,1,0,0,0,0,1,1,1,0
+IMG0002297.jpg,IMG0002297,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0002297.jpg,0,0,1,0,0,0,0,1,0,1,1
+IMG0002299.jpg,IMG0002299,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,1,0,,True,2,1760,2140,1,True,dataset\FracAtlas\images\Fractured\IMG0002299.jpg,2,1,0,0,0,0,0,1,1,1,0
+IMG0002300.jpg,IMG0002300,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,1,0,,True,2,1760,2140,1,True,dataset\FracAtlas\images\Fractured\IMG0002300.jpg,2,1,0,0,0,0,0,1,1,1,0
+IMG0002379.jpg,IMG0002379,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,1,0,,True,2,1760,2140,1,True,dataset\FracAtlas\images\Fractured\IMG0002379.jpg,2,1,0,0,0,0,0,1,1,1,0
+IMG0002615.jpg,IMG0002615,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,1,0,,True,1,373,454,1,True,dataset\FracAtlas\images\Fractured\IMG0002615.jpg,1,1,0,0,0,0,0,0,0,1,0
+IMG0004341.jpg,IMG0004341,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0004341.jpg,0,1,0,0,0,0,0,0,0,0,1
+IMG0004346.jpg,IMG0004346,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0004346.jpg,0,1,0,0,0,0,0,0,1,0,0
+IMG0004347.jpg,IMG0004347,ABSENT_FROM_BOTH_SPLIT_FAMILIES,NONE,NONE,0,0,,False,0,,,1,True,dataset\FracAtlas\images\Non_fractured\IMG0004347.jpg,0,0,1,0,0,0,0,0,0,1,0

@@ -1,0 +1,46 @@
+{
+    "created_utc": "2026-11-09T01:49:49.579971+00:00",
+    "conflict_count": 2,
+    "expected_documented_conflicts": [
+        "img0003375.jpg",
+        "img0003376.jpg"
+    ],
+    "found_conflicts": [
+        "IMG0003375.jpg",
+        "IMG0003376.jpg"
+    ],
+    "all_expected_ids_found": true,
+    "all_copies_byte_identical": true,
+    "training_approved": false,
+    "evaluation_approved": false,
+    "findings": [
+        {
+            "image_id": "IMG0003375.jpg",
+            "csv_record_count": 1,
+            "csv_fractured_label": "1",
+            "fractured_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\images\\Fractured\\IMG0003375.jpg",
+            "non_fractured_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\images\\Non_fractured\\IMG0003375.jpg",
+            "fractured_size_bytes": 15257,
+            "non_fractured_size_bytes": 15257,
+            "fractured_sha256": "95018780604ca10ce8ab9c5a471cbd645ffe0056ce5a033361e473020cf5d63b",
+            "non_fractured_sha256": "95018780604ca10ce8ab9c5a471cbd645ffe0056ce5a033361e473020cf5d63b",
+            "byte_identical": true,
+            "previously_documented_id": true,
+            "disposition": "HOLD_EXCLUDE_PENDING_ADJUDICATION"
+        },
+        {
+            "image_id": "IMG0003376.jpg",
+            "csv_record_count": 1,
+            "csv_fractured_label": "1",
+            "fractured_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\images\\Fractured\\IMG0003376.jpg",
+            "non_fractured_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\images\\Non_fractured\\IMG0003376.jpg",
+            "fractured_size_bytes": 12745,
+            "non_fractured_size_bytes": 12745,
+            "fractured_sha256": "50ff49c0d12411f8722b1ffbc8a870eac9ff40ba5bbe60fd0b9248cdb700e217",
+            "non_fractured_sha256": "50ff49c0d12411f8722b1ffbc8a870eac9ff40ba5bbe60fd0b9248cdb700e217",
+            "byte_identical": true,
+            "previously_documented_id": true,
+            "disposition": "HOLD_EXCLUDE_PENDING_ADJUDICATION"
+        }
+    ]
+}

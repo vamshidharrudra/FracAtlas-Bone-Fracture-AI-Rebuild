@@ -1,0 +1,25 @@
+{
+    "protocol_id": "windowed_bounded_ema_gradnorm_v1",
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "window_batches": 25,
+    "batch_size": 8,
+    "validation_batch_size": 16,
+    "max_epochs": 12,
+    "patience": 4,
+    "model_learning_rate": 0.0001,
+    "model_weight_decay": 0.0001,
+    "task_weight_learning_rate": 0.005,
+    "task_weight_bounds": [
+        0.2,
+        1.8
+    ],
+    "task_weight_sum": 2.0,
+    "ema_beta": 0.9,
+    "gradnorm_alpha": 1.5,
+    "shared_layer": "encoder.features[12]",
+    "baseline_checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5"
+}

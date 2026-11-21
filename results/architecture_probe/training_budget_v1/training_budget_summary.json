@@ -1,0 +1,111 @@
+{
+    "stage": "33D",
+    "status": "COMPLETED",
+    "device": "CPU",
+    "cpu_threads": 8,
+    "batch_sizes": [
+        2,
+        4,
+        8
+    ],
+    "repeats_per_batch": 2,
+    "epochs_used_for_projection": 12,
+    "training_optimizer_updates": 0,
+    "dataset": "FracAtlas frozen training split",
+    "balanced_probe_batches": true,
+    "positive_class_weight": 4.7112970711297075,
+    "segmentation_loss_policy": "0.5 * BCE + 0.5 * soft Dice",
+    "total_multitask_loss_policy": "classification loss + 0.5 * segmentation loss",
+    "classification_control": [
+        {
+            "batch_size": 2,
+            "status": "PASS",
+            "median_step_seconds": 0.094,
+            "steps_per_epoch": 1365,
+            "estimated_epoch_minutes": 2.14,
+            "estimated_12_epoch_minutes": 25.67,
+            "parameter_count": 1518881,
+            "classification_loss": 0.37006875872612,
+            "segmentation_loss": null,
+            "segmentation_bce": null,
+            "segmentation_dice_loss": null,
+            "gradient_norm": 14.38368390953295
+        },
+        {
+            "batch_size": 4,
+            "status": "PASS",
+            "median_step_seconds": 0.2129,
+            "steps_per_epoch": 683,
+            "estimated_epoch_minutes": 2.42,
+            "estimated_12_epoch_minutes": 29.08,
+            "parameter_count": 1518881,
+            "classification_loss": 0.5286111235618591,
+            "segmentation_loss": null,
+            "segmentation_bce": null,
+            "segmentation_dice_loss": null,
+            "gradient_norm": 32.04583221545705
+        },
+        {
+            "batch_size": 8,
+            "status": "PASS",
+            "median_step_seconds": 0.3305,
+            "steps_per_epoch": 342,
+            "estimated_epoch_minutes": 1.88,
+            "estimated_12_epoch_minutes": 22.6,
+            "parameter_count": 1518881,
+            "classification_loss": 0.4635244607925415,
+            "segmentation_loss": null,
+            "segmentation_bce": null,
+            "segmentation_dice_loss": null,
+            "gradient_norm": 10.742308863452513
+        }
+    ],
+    "multitask_model": [
+        {
+            "batch_size": 2,
+            "status": "PASS",
+            "median_step_seconds": 0.1488,
+            "steps_per_epoch": 1365,
+            "estimated_epoch_minutes": 3.39,
+            "estimated_12_epoch_minutes": 40.62,
+            "parameter_count": 2075362,
+            "classification_loss": 0.22325453162193298,
+            "segmentation_loss": 0.8581759929656982,
+            "segmentation_bce": 0.7197098135948181,
+            "segmentation_dice_loss": 0.9966421723365784,
+            "gradient_norm": 9.5038449896288
+        },
+        {
+            "batch_size": 4,
+            "status": "PASS",
+            "median_step_seconds": 0.2858,
+            "steps_per_epoch": 683,
+            "estimated_epoch_minutes": 3.25,
+            "estimated_12_epoch_minutes": 39.04,
+            "parameter_count": 2075362,
+            "classification_loss": 0.9033703804016113,
+            "segmentation_loss": 0.8569060564041138,
+            "segmentation_bce": 0.7164505124092102,
+            "segmentation_dice_loss": 0.9973615407943726,
+            "gradient_norm": 41.993212298915346
+        },
+        {
+            "batch_size": 8,
+            "status": "PASS",
+            "median_step_seconds": 0.622,
+            "steps_per_epoch": 342,
+            "estimated_epoch_minutes": 3.55,
+            "estimated_12_epoch_minutes": 42.54,
+            "parameter_count": 2075362,
+            "classification_loss": 0.6669363975524902,
+            "segmentation_loss": 0.8572711944580078,
+            "segmentation_bce": 0.7166702151298523,
+            "segmentation_dice_loss": 0.9978722333908081,
+            "gradient_norm": 26.504462352874643
+        }
+    ],
+    "checkpoint_modified": false,
+    "training_performed": false,
+    "validation_data_used": false,
+    "test_data_used": false
+}

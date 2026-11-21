@@ -1,0 +1,43 @@
+{
+  "status": "COMPLETED",
+  "run_name": "mobilenet_finetuned_full_v1",
+  "run_type": "FULL_TRAINING_EXPERIMENT",
+  "model": "mobilenet_v3_small",
+  "best_epoch": 7,
+  "best_validation_metrics": {
+    "sample_count": 586,
+    "positive_count": 103,
+    "negative_count": 483,
+    "roc_auc": 0.9069328026694004,
+    "average_precision": 0.7402556801108089,
+    "accuracy": 0.7013651877133106,
+    "balanced_accuracy": 0.7959255462421355,
+    "precision_at_0_5": 0.36466165413533835,
+    "sensitivity_at_0_5": 0.941747572815534,
+    "specificity_at_0_5": 0.650103519668737,
+    "f1_at_0_5": 0.5257452574525745,
+    "true_negative": 314,
+    "false_positive": 169,
+    "false_negative": 6,
+    "true_positive": 97,
+    "loss": 0.8487324063688415,
+    "elapsed_seconds": 12.844933000043966
+  },
+  "epochs_completed": 11,
+  "early_stopping_triggered": true,
+  "total_elapsed_seconds": 1286.5933580999845,
+  "history_file": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_finetuned_full_v1\\training_history.csv",
+  "best_checkpoint_file": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_finetuned_full_v1\\best_checkpoint.pt",
+  "test_data_loaded": false,
+  "test_evaluation_performed": false,
+  "threshold_tuning_performed": false,
+  "training_performed": true,
+  "training_performance_is_final_research_result": true,
+  "limitations": [
+    "This run uses the approved Experiment Split V1.",
+    "The test set was not loaded or evaluated.",
+    "Threshold 0.5 is used only for diagnostic training logs.",
+    "The final classification threshold must be selected using validation predictions only.",
+    "A partial CPU benchmark must not be reported as a complete experiment."
+  ]
+}

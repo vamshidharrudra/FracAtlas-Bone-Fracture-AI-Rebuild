@@ -1,0 +1,14 @@
+﻿finding_id,topic,severity,evidence,interpretation_or_limit
+F-01,Split contamination,HIGH,29 duplicate/candidate groups cross the test boundary: 22 train-test and 7 validation-test.,Image-level evaluation independence is compromised for affected cases.
+F-02,Exact image duplication,HIGH,18 test-involved groups have exact decoded-pixel matches.,"Exact pixel equivalence establishes image duplication, not patient or exam identity."
+F-03,Visual correspondence candidates,HIGH,"8 high-confidence, 2 probable and 1 uncertain test-involved visual candidates.",Preliminary AI visual screening only; not independent identity or clinical confirmation.
+F-04,Checkpoint exposure,HIGH,14 exact train-side counterpart images occur in the primary checkpoint lineage; 371 sampler presentations reconstructed across five later stages.,"Replay counts are conditional on compatible PyTorch behavior, not original historical sampler logs."
+F-05,Label conflicts,CRITICAL,2 integrated components have source fracture-label conflicts.,Hold label adjudication; no automatic relabeling.
+F-06,Fracture-count conflicts,HIGH,6 components flagged; 4 standalone and 2 overlap with label-conflict components.,Resolve count discrepancies before corrected group-based evaluation.
+F-07,Metadata discrepancies,HIGH,7 integrated components have metadata holds.,Preserve source metadata pending review.
+F-08,Unassigned source records,REVIEW,15 source images are absent from the original split union; four are fractured and have COCO annotations.,Their exclusion from model splits is not proof of annotation failure.
+F-09,Strict image decoding,REVIEW,59 source images fail strict decoding; 58 are original-to-clean exclusions and one is outside the original split union.,Do not repair or replace without a separate authorized procedure.
+F-10,Physical image matching,REVIEW,2 source records do not have exactly one physical image match in the Stage 6.204 inventory.,Inspect the specific exception register; do not assume missing or duplicate files are interchangeable.
+F-11,Checkpoint hash inventory,REVIEW,6 of 7 historical checkpoint hashes were found and matched; 1 was not located.,Not found is not equivalent to a hash mismatch or proof of deletion.
+F-12,Patient-level leakage,UNRESOLVED,"No patient/study/exam identifiers were found in inspected source, split or COCO metadata.",Patient-level leakage cannot be assessed from the available identifiers.
+F-13,Metric inflation,UNQUANTIFIED,No test predictions were used to estimate metric inflation.,Do not quantify or speculate about the size of metric bias.

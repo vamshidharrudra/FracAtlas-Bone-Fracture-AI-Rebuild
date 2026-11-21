@@ -1,0 +1,167 @@
+{
+  "inspection_status": "COMPLETED",
+  "source_modified": false,
+  "dataset_root": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas",
+  "split_directory": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split",
+  "splits": {
+    "train": {
+      "split": "train",
+      "source_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\train.csv",
+      "file_size_bytes": 9194,
+      "sha256": "c2f9f79a1eeb07c67661168c2176566c66f5ee0e4702b9db9f629fca68a9205b",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "row_count": 574,
+      "columns": [
+        "image_id"
+      ],
+      "blank_cells_by_column": {
+        "image_id": 0
+      },
+      "candidate_id_columns": {
+        "image_id": {
+          "nonblank_values": 574,
+          "unique_normalized_values": 574,
+          "duplicate_normalized_values": 0,
+          "sample_values": [
+            "img0000019",
+            "img0000025",
+            "img0000044",
+            "img0000057",
+            "img0000058",
+            "img0000059",
+            "img0000092",
+            "img0000100",
+            "img0000142",
+            "img0000143"
+          ]
+        }
+      },
+      "rows_with_extra_values": 0,
+      "missing_column_value_count": 0,
+      "first_5_rows": [
+        {
+          "image_id": "IMG0000019.jpg"
+        },
+        {
+          "image_id": "IMG0000025.jpg"
+        },
+        {
+          "image_id": "IMG0000044.jpg"
+        },
+        {
+          "image_id": "IMG0000057.jpg"
+        },
+        {
+          "image_id": "IMG0000058.jpg"
+        }
+      ]
+    },
+    "valid": {
+      "split": "valid",
+      "source_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\valid.csv",
+      "file_size_bytes": 1322,
+      "sha256": "ef9fd5aefea8b74ebe6a624d7c4bd5e1392a0a506e244de982cf14b212bd44a2",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "row_count": 82,
+      "columns": [
+        "image_id"
+      ],
+      "blank_cells_by_column": {
+        "image_id": 0
+      },
+      "candidate_id_columns": {
+        "image_id": {
+          "nonblank_values": 82,
+          "unique_normalized_values": 82,
+          "duplicate_normalized_values": 0,
+          "sample_values": [
+            "img0003733",
+            "img0003734",
+            "img0003766",
+            "img0003767",
+            "img0003770",
+            "img0003771",
+            "img0003774",
+            "img0003785",
+            "img0003786",
+            "img0003797"
+          ]
+        }
+      },
+      "rows_with_extra_values": 0,
+      "missing_column_value_count": 0,
+      "first_5_rows": [
+        {
+          "image_id": "IMG0003733.jpg"
+        },
+        {
+          "image_id": "IMG0003734.jpg"
+        },
+        {
+          "image_id": "IMG0003766.jpg"
+        },
+        {
+          "image_id": "IMG0003767.jpg"
+        },
+        {
+          "image_id": "IMG0003770.jpg"
+        }
+      ]
+    },
+    "test": {
+      "split": "test",
+      "source_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas\\Utilities\\Fracture Split\\test.csv",
+      "file_size_bytes": 1018,
+      "sha256": "965bc065f4397511cc471c63c9fe8adde901572fff9c2782b4180952935e08e0",
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "row_count": 63,
+      "columns": [
+        "image_id"
+      ],
+      "blank_cells_by_column": {
+        "image_id": 0
+      },
+      "candidate_id_columns": {
+        "image_id": {
+          "nonblank_values": 63,
+          "unique_normalized_values": 63,
+          "duplicate_normalized_values": 0,
+          "sample_values": [
+            "img0003297",
+            "img0003298",
+            "img0003301",
+            "img0003308",
+            "img0003309",
+            "img0003310",
+            "img0003311",
+            "img0003312",
+            "img0003313",
+            "img0003331"
+          ]
+        }
+      },
+      "rows_with_extra_values": 0,
+      "missing_column_value_count": 0,
+      "first_5_rows": [
+        {
+          "image_id": "IMG0003297.jpg"
+        },
+        {
+          "image_id": "IMG0003298.jpg"
+        },
+        {
+          "image_id": "IMG0003301.jpg"
+        },
+        {
+          "image_id": "IMG0003308.jpg"
+        },
+        {
+          "image_id": "IMG0003309.jpg"
+        }
+      ]
+    }
+  }
+}

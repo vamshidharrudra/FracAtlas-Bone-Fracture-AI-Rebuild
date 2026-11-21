@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETED",
+  "created_utc": "2026-11-09T14:59:07.951703+00:00",
+  "source_directory": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\test_evaluation\\final_test_v1",
+  "source_files": [
+    "test_predictions.csv",
+    "test_roc_curve.csv",
+    "test_precision_recall_curve.csv",
+    "test_confusion_matrix.csv",
+    "test_evaluation_summary.json"
+  ],
+  "test_inference_performed": false,
+  "test_images_loaded": false,
+  "threshold_tuning_performed": false,
+  "model_selection_performed": false,
+  "model_training_performed": false,
+  "fixed_threshold": 0.4665113687515259,
+  "sample_count": 584,
+  "true_negative": 410,
+  "false_positive": 72,
+  "false_negative": 33,
+  "true_positive": 69,
+  "outputs": [
+    "test_roc_curve.png",
+    "test_precision_recall_curve.png",
+    "test_confusion_matrix.png",
+    "test_score_distribution.png",
+    "test_error_analysis_summary.json",
+    "test_error_cases.csv"
+  ]
+}

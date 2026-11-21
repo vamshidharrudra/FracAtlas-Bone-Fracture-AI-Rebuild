@@ -1,0 +1,45 @@
+EXPERIMENT GROUP FEASIBILITY ANALYSIS
+====================================================================
+Status: COMPLETED
+New splits assigned: NO
+Training performed: NO
+Training authorized: NO
+Patient/exam independence established: NO
+
+Manifest images: 4083
+Unique image IDs: 4083
+Analysis groups: 4017
+Grouped images: 4083
+Group basis counts: {'INTEGRATED_IMAGE_SIMILARITY_COMPONENT': 58, 'SINGLE_IMAGE_NO_INTEGRATED_COMPONENT': 3959}
+Source label distribution: {'0': 3364, '1': 719}
+Image decode distribution: {'PASS': 4022, 'NOT_CHECKED': 2, 'FAIL': 59}
+
+Group feasibility statuses:
+{
+  "HOLD_OR_REVIEW_METADATA_AND_IDENTITY": 19,
+  "POTENTIAL_GROUP_PENDING_SPLIT_DESIGN": 3904,
+  "GROUP_LOCK_REQUIRED_FOR_NEW_SPLIT": 32,
+  "HOLD_LABEL_CONFLICT_REVIEW": 2,
+  "HOLD_TECHNICAL_INTEGRITY_REVIEW": 60
+}
+
+Groups crossing original historical splits: 51
+Groups crossing clean historical splits: 51
+Groups with label conflict: 2
+Groups with fracture-count conflict: 6
+Groups with metadata conflict: 7
+Groups with test-boundary review: 30
+Groups with identity confirmation pending: 10
+
+Interpretation:
+- Integrated components are used as conservative image-similarity groups, not confirmed patient or examination groups.
+- Images without an integrated component are represented as single-image groups; this does not establish patient independence.
+- Historical split membership is evidence for review only and is not reused as a new experiment split.
+- The 719-row fractured-only subset is not treated as a complete binary-classification split.
+- No group has been assigned to a new train, validation or test partition.
+- A group with no flagged risk is not thereby cleared for training.
+
+Outputs:
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\manifests\experiment_group_feasibility.csv
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\experiment_group_feasibility_summary.json
+<USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI_Rebuild\data\audit\experiment_group_feasibility_summary.txt

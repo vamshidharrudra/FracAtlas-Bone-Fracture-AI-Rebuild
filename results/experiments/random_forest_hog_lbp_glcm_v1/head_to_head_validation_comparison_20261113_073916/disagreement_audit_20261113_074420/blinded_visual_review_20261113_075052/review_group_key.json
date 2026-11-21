@@ -1,0 +1,30 @@
+[
+  {
+    "group_code": "A",
+    "description": "Non-fractured: GradNorm negative, RF positive",
+    "available_cases": 115,
+    "selected_cases": 8,
+    "sampling": "Evenly spaced by rf_probability"
+  },
+  {
+    "group_code": "B",
+    "description": "Non-fractured: GradNorm positive, RF negative",
+    "available_cases": 8,
+    "selected_cases": 8,
+    "sampling": "All cases"
+  },
+  {
+    "group_code": "C",
+    "description": "Fractured: GradNorm negative, RF positive",
+    "available_cases": 12,
+    "selected_cases": 8,
+    "sampling": "Evenly spaced by gradnorm_probability"
+  },
+  {
+    "group_code": "D",
+    "description": "Fractured: GradNorm positive, RF negative",
+    "available_cases": 9,
+    "selected_cases": 8,
+    "sampling": "Evenly spaced by rf_probability"
+  }
+]

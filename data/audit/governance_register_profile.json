@@ -1,0 +1,2763 @@
+{
+  "purpose": "Read-only legacy governance register profiling",
+  "register_count": 9,
+  "registers": {
+    "integrated_membership": {
+      "file": "stage_6_196_integrated_group_register/integrated_image_membership.csv",
+      "row_count": 124,
+      "columns": [
+        "integrated_component",
+        "image_id",
+        "candidate_group_membership",
+        "exact_group_membership",
+        "fractured",
+        "fracture_count",
+        "original_split",
+        "clean_split",
+        "current_exact_hash_result"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "integrated_component": {
+          "blank_count": 0,
+          "unique_value_count": 58,
+          "value_counts": [
+            {
+              "value": "ICOMP_007",
+              "count": 5
+            },
+            {
+              "value": "ICOMP_001",
+              "count": 3
+            },
+            {
+              "value": "ICOMP_004",
+              "count": 3
+            },
+            {
+              "value": "ICOMP_005",
+              "count": 3
+            },
+            {
+              "value": "ICOMP_008",
+              "count": 3
+            },
+            {
+              "value": "ICOMP_009",
+              "count": 3
+            },
+            {
+              "value": "ICOMP_002",
+              "count": 2
+            },
+            {
+              "value": "ICOMP_003",
+              "count": 2
+            },
+            {
+              "value": "ICOMP_006",
+              "count": 2
+            },
+            {
+              "value": "ICOMP_010",
+              "count": 2
+            },
+            {
+              "value": "ICOMP_011",
+              "count": 2
+            },
+            {
+              "value": "ICOMP_012",
+              "count": 2
+            },
+            {
+              "value": "ICOMP_013",
+              "count": 2
+            },
+            {
+              "value": "ICOMP_014",
+              "count": 2
+            },
+            {
+              "value": "ICOMP_015",
+              "count": 2
+            }
+          ]
+        },
+        "image_id": {
+          "blank_count": 0,
+          "unique_value_count": 124,
+          "value_counts": [
+            {
+              "value": "IMG0000001",
+              "count": 1
+            },
+            {
+              "value": "IMG0001508",
+              "count": 1
+            },
+            {
+              "value": "IMG0002295",
+              "count": 1
+            },
+            {
+              "value": "IMG0000006",
+              "count": 1
+            },
+            {
+              "value": "IMG0002294",
+              "count": 1
+            },
+            {
+              "value": "IMG0000000",
+              "count": 1
+            },
+            {
+              "value": "IMG0002292",
+              "count": 1
+            },
+            {
+              "value": "IMG0000261",
+              "count": 1
+            },
+            {
+              "value": "IMG0002299",
+              "count": 1
+            },
+            {
+              "value": "IMG0002300",
+              "count": 1
+            },
+            {
+              "value": "IMG0002298",
+              "count": 1
+            },
+            {
+              "value": "IMG0002379",
+              "count": 1
+            },
+            {
+              "value": "IMG0002467",
+              "count": 1
+            },
+            {
+              "value": "IMG0000002",
+              "count": 1
+            },
+            {
+              "value": "IMG0002296",
+              "count": 1
+            }
+          ]
+        },
+        "candidate_group_membership": {
+          "blank_count": 0,
+          "unique_value_count": 52,
+          "value_counts": [
+            {
+              "value": "NONE",
+              "count": 22
+            },
+            {
+              "value": "DUPGROUP_0016",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0001",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0017",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0013",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0018",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0002",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0003",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0004",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0005",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0006",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0007",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0008",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0009",
+              "count": 2
+            },
+            {
+              "value": "DUPGROUP_0010",
+              "count": 2
+            }
+          ]
+        },
+        "exact_group_membership": {
+          "blank_count": 0,
+          "unique_value_count": 13,
+          "value_counts": [
+            {
+              "value": "NONE",
+              "count": 97
+            },
+            {
+              "value": "DUP_0008",
+              "count": 4
+            },
+            {
+              "value": "DUP_0004",
+              "count": 3
+            },
+            {
+              "value": "DUP_0001",
+              "count": 2
+            },
+            {
+              "value": "DUP_0002",
+              "count": 2
+            },
+            {
+              "value": "DUP_0003",
+              "count": 2
+            },
+            {
+              "value": "DUP_0006",
+              "count": 2
+            },
+            {
+              "value": "DUP_0007",
+              "count": 2
+            },
+            {
+              "value": "DUP_0010",
+              "count": 2
+            },
+            {
+              "value": "DUP_0011",
+              "count": 2
+            },
+            {
+              "value": "DUP_0012",
+              "count": 2
+            },
+            {
+              "value": "DUP_0013",
+              "count": 2
+            },
+            {
+              "value": "DUP_0014",
+              "count": 2
+            }
+          ]
+        },
+        "fractured": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 90
+            },
+            {
+              "value": "1",
+              "count": 34
+            }
+          ]
+        },
+        "original_split": {
+          "blank_count": 0,
+          "unique_value_count": 4,
+          "value_counts": [
+            {
+              "value": "train",
+              "count": 49
+            },
+            {
+              "value": "test",
+              "count": 30
+            },
+            {
+              "value": "valid",
+              "count": 30
+            },
+            {
+              "value": "NONE",
+              "count": 15
+            }
+          ]
+        },
+        "clean_split": {
+          "blank_count": 0,
+          "unique_value_count": 4,
+          "value_counts": [
+            {
+              "value": "train",
+              "count": 49
+            },
+            {
+              "value": "test",
+              "count": 30
+            },
+            {
+              "value": "valid",
+              "count": 29
+            },
+            {
+              "value": "NONE",
+              "count": 16
+            }
+          ]
+        },
+        "current_exact_hash_result": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "NOT_APPLICABLE",
+              "count": 97
+            },
+            {
+              "value": "True",
+              "count": 27
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "integrated_component": "ICOMP_001",
+          "image_id": "IMG0000001",
+          "candidate_group_membership": "DUPGROUP_0016",
+          "exact_group_membership": "DUP_0001",
+          "fractured": "0",
+          "original_split": "test",
+          "clean_split": "test",
+          "current_exact_hash_result": "True"
+        },
+        {
+          "integrated_component": "ICOMP_001",
+          "image_id": "IMG0001508",
+          "candidate_group_membership": "DUPGROUP_0016",
+          "exact_group_membership": "NONE",
+          "fractured": "0",
+          "original_split": "train",
+          "clean_split": "train",
+          "current_exact_hash_result": "NOT_APPLICABLE"
+        },
+        {
+          "integrated_component": "ICOMP_001",
+          "image_id": "IMG0002295",
+          "candidate_group_membership": "NONE",
+          "exact_group_membership": "DUP_0001",
+          "fractured": "0",
+          "original_split": "NONE",
+          "clean_split": "NONE",
+          "current_exact_hash_result": "True"
+        }
+      ]
+    },
+    "integrated_components": {
+      "file": "stage_6_196_integrated_group_register/integrated_component_register.csv",
+      "row_count": 58,
+      "columns": [
+        "integrated_component",
+        "candidate_group_count",
+        "exact_hash_group_count",
+        "candidate_group_ids",
+        "exact_hash_group_ids",
+        "image_count",
+        "image_ids",
+        "train_image_ids",
+        "validation_image_ids",
+        "test_image_ids",
+        "original_split_coverage",
+        "clean_split_coverage",
+        "fractured_values",
+        "fracture_count_values",
+        "label_consistency",
+        "count_consistency",
+        "metadata_conflict_columns",
+        "missing_source_ids",
+        "exact_hashes_verified",
+        "review_status",
+        "visual_matches_remain_preliminary",
+        "split_assignment_made"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "integrated_component": {
+          "blank_count": 0,
+          "unique_value_count": 58,
+          "value_counts": [
+            {
+              "value": "ICOMP_001",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_002",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_003",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_004",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_005",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_006",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_007",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_008",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_009",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_010",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_011",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_012",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_013",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_014",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_015",
+              "count": 1
+            }
+          ]
+        },
+        "candidate_group_count": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "1",
+              "count": 51
+            },
+            {
+              "value": "0",
+              "count": 7
+            }
+          ]
+        },
+        "exact_hash_group_count": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 46
+            },
+            {
+              "value": "1",
+              "count": 12
+            }
+          ]
+        },
+        "image_count": {
+          "blank_count": 0,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "2",
+              "count": 52
+            },
+            {
+              "value": "3",
+              "count": 5
+            },
+            {
+              "value": "5",
+              "count": 1
+            }
+          ]
+        },
+        "image_ids": {
+          "blank_count": 0,
+          "unique_value_count": 58,
+          "value_counts": [
+            {
+              "value": "IMG0000001|IMG0001508|IMG0002295",
+              "count": 1
+            },
+            {
+              "value": "IMG0000006|IMG0002294",
+              "count": 1
+            },
+            {
+              "value": "IMG0000000|IMG0002292",
+              "count": 1
+            },
+            {
+              "value": "IMG0000261|IMG0002299|IMG0002300",
+              "count": 1
+            },
+            {
+              "value": "IMG0002298|IMG0002379|IMG0002467",
+              "count": 1
+            },
+            {
+              "value": "IMG0000002|IMG0002296",
+              "count": 1
+            },
+            {
+              "value": "IMG0000003|IMG0000005|IMG0001378|IMG0002291|IMG0002293",
+              "count": 1
+            },
+            {
+              "value": "IMG0003034|IMG0004314|IMG0004341",
+              "count": 1
+            },
+            {
+              "value": "IMG0000004|IMG0001414|IMG0002297",
+              "count": 1
+            },
+            {
+              "value": "IMG0004308|IMG0004347",
+              "count": 1
+            },
+            {
+              "value": "IMG0004310|IMG0004346",
+              "count": 1
+            },
+            {
+              "value": "IMG0001763|IMG0002615",
+              "count": 1
+            },
+            {
+              "value": "IMG0002337|IMG0002340",
+              "count": 1
+            },
+            {
+              "value": "IMG0002646|IMG0004072",
+              "count": 1
+            },
+            {
+              "value": "IMG0002653|IMG0004068",
+              "count": 1
+            }
+          ]
+        },
+        "fractured_values": {
+          "blank_count": 0,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 41
+            },
+            {
+              "value": "1",
+              "count": 15
+            },
+            {
+              "value": "0|1",
+              "count": 2
+            }
+          ]
+        },
+        "label_consistency": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "True",
+              "count": 56
+            },
+            {
+              "value": "False",
+              "count": 2
+            }
+          ]
+        },
+        "count_consistency": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "True",
+              "count": 52
+            },
+            {
+              "value": "False",
+              "count": 6
+            }
+          ]
+        },
+        "metadata_conflict_columns": {
+          "blank_count": 0,
+          "unique_value_count": 6,
+          "value_counts": [
+            {
+              "value": "NONE",
+              "count": 51
+            },
+            {
+              "value": "frontal|oblique",
+              "count": 3
+            },
+            {
+              "value": "frontal",
+              "count": 1
+            },
+            {
+              "value": "lateral|oblique",
+              "count": 1
+            },
+            {
+              "value": "leg|mixed",
+              "count": 1
+            },
+            {
+              "value": "frontal|lateral",
+              "count": 1
+            }
+          ]
+        },
+        "review_status": {
+          "blank_count": 0,
+          "unique_value_count": 4,
+          "value_counts": [
+            {
+              "value": "CROSS_SPLIT_REVIEW_REQUIRED",
+              "count": 40
+            },
+            {
+              "value": "METADATA_REVIEW_REQUIRED",
+              "count": 6
+            },
+            {
+              "value": "NO_CROSS_SPLIT_FLAG_FROM_CURRENT_MEMBERSHIP",
+              "count": 6
+            },
+            {
+              "value": "CRITICAL_LABEL_OR_COUNT_REVIEW",
+              "count": 6
+            }
+          ]
+        },
+        "visual_matches_remain_preliminary": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "True",
+              "count": 58
+            }
+          ]
+        },
+        "split_assignment_made": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "False",
+              "count": 58
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "integrated_component": "ICOMP_001",
+          "candidate_group_count": "1",
+          "exact_hash_group_count": "1",
+          "image_count": "3",
+          "image_ids": "IMG0000001|IMG0001508|IMG0002295",
+          "fractured_values": "0",
+          "label_consistency": "True",
+          "count_consistency": "True",
+          "metadata_conflict_columns": "NONE",
+          "review_status": "CROSS_SPLIT_REVIEW_REQUIRED",
+          "visual_matches_remain_preliminary": "True",
+          "split_assignment_made": "False"
+        },
+        {
+          "integrated_component": "ICOMP_002",
+          "candidate_group_count": "0",
+          "exact_hash_group_count": "1",
+          "image_count": "2",
+          "image_ids": "IMG0000006|IMG0002294",
+          "fractured_values": "0",
+          "label_consistency": "True",
+          "count_consistency": "True",
+          "metadata_conflict_columns": "frontal|oblique",
+          "review_status": "METADATA_REVIEW_REQUIRED",
+          "visual_matches_remain_preliminary": "True",
+          "split_assignment_made": "False"
+        },
+        {
+          "integrated_component": "ICOMP_003",
+          "candidate_group_count": "0",
+          "exact_hash_group_count": "1",
+          "image_count": "2",
+          "image_ids": "IMG0000000|IMG0002292",
+          "fractured_values": "0",
+          "label_consistency": "True",
+          "count_consistency": "True",
+          "metadata_conflict_columns": "NONE",
+          "review_status": "NO_CROSS_SPLIT_FLAG_FROM_CURRENT_MEMBERSHIP",
+          "visual_matches_remain_preliminary": "True",
+          "split_assignment_made": "False"
+        }
+      ]
+    },
+    "risk_register": {
+      "file": "stage_6_202_integrated_risk_reconciliation/master_integrated_risk_register.csv",
+      "row_count": 58,
+      "columns": [
+        "integrated_component",
+        "candidate_group_ids",
+        "image_ids",
+        "original_split_coverage",
+        "fracture_label_conflict",
+        "fracture_count_conflict",
+        "metadata_conflict",
+        "test_split_involved",
+        "visual_review_present",
+        "identity_confirmation_pending",
+        "risk_count",
+        "risk_categories",
+        "reconciled_priority",
+        "existing_priority",
+        "existing_disposition",
+        "existing_future_action",
+        "dataset_action_authorized"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "integrated_component": {
+          "blank_count": 0,
+          "unique_value_count": 58,
+          "value_counts": [
+            {
+              "value": "ICOMP_008",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_022",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_005",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_001",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_007",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_026",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_028",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_031",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_018",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_027",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_029",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_030",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_033",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_035",
+              "count": 1
+            },
+            {
+              "value": "ICOMP_057",
+              "count": 1
+            }
+          ]
+        },
+        "fracture_label_conflict": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "False",
+              "count": 56
+            },
+            {
+              "value": "True",
+              "count": 2
+            }
+          ]
+        },
+        "fracture_count_conflict": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "False",
+              "count": 52
+            },
+            {
+              "value": "True",
+              "count": 6
+            }
+          ]
+        },
+        "metadata_conflict": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "False",
+              "count": 51
+            },
+            {
+              "value": "True",
+              "count": 7
+            }
+          ]
+        },
+        "test_split_involved": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "True",
+              "count": 30
+            },
+            {
+              "value": "False",
+              "count": 28
+            }
+          ]
+        },
+        "visual_review_present": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "False",
+              "count": 48
+            },
+            {
+              "value": "True",
+              "count": 10
+            }
+          ]
+        },
+        "identity_confirmation_pending": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "False",
+              "count": 48
+            },
+            {
+              "value": "True",
+              "count": 10
+            }
+          ]
+        },
+        "risk_categories": {
+          "blank_count": 0,
+          "unique_value_count": 11,
+          "value_counts": [
+            {
+              "value": "TEST_BOUNDARY_REVIEW",
+              "count": 19
+            },
+            {
+              "value": "NO_FLAGGED_RISK",
+              "count": 18
+            },
+            {
+              "value": "TEST_BOUNDARY_REVIEW|VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING",
+              "count": 5
+            },
+            {
+              "value": "VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING",
+              "count": 4
+            },
+            {
+              "value": "METADATA_CONFLICT|TEST_BOUNDARY_REVIEW",
+              "count": 3
+            },
+            {
+              "value": "FRACTURE_COUNT_CONFLICT",
+              "count": 3
+            },
+            {
+              "value": "METADATA_CONFLICT",
+              "count": 2
+            },
+            {
+              "value": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|METADATA_CONFLICT",
+              "count": 1
+            },
+            {
+              "value": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW",
+              "count": 1
+            },
+            {
+              "value": "METADATA_CONFLICT|TEST_BOUNDARY_REVIEW|VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING",
+              "count": 1
+            },
+            {
+              "value": "FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW",
+              "count": 1
+            }
+          ]
+        },
+        "reconciled_priority": {
+          "blank_count": 0,
+          "unique_value_count": 4,
+          "value_counts": [
+            {
+              "value": "HIGH",
+              "count": 35
+            },
+            {
+              "value": "LOW",
+              "count": 18
+            },
+            {
+              "value": "MODERATE",
+              "count": 3
+            },
+            {
+              "value": "CRITICAL",
+              "count": 2
+            }
+          ]
+        },
+        "existing_disposition": {
+          "blank_count": 0,
+          "unique_value_count": 6,
+          "value_counts": [
+            {
+              "value": "TEST_BOUNDARY_REVIEW",
+              "count": 23
+            },
+            {
+              "value": "KEEP_TOGETHER_IN_FUTURE_SPLIT",
+              "count": 17
+            },
+            {
+              "value": "HOLD_METADATA_REVIEW",
+              "count": 6
+            },
+            {
+              "value": "RETAIN_CURRENT_SINGLE_SPLIT",
+              "count": 6
+            },
+            {
+              "value": "HOLD_FRACTURE_COUNT_RECONCILIATION",
+              "count": 4
+            },
+            {
+              "value": "HOLD_LABEL_ADJUDICATION",
+              "count": 2
+            }
+          ]
+        },
+        "existing_future_action": {
+          "blank_count": 0,
+          "unique_value_count": 6,
+          "value_counts": [
+            {
+              "value": "Prevent linked candidate members from being distributed across train, validation and test in a future split. Preserve th ...[truncated]",
+              "count": 23
+            },
+            {
+              "value": "Keep the provisional component together in a future group-aware split proposal.",
+              "count": 17
+            },
+            {
+              "value": "Preserve source metadata and investigate conflicting fields. Do not automatically relabel.",
+              "count": 6
+            },
+            {
+              "value": "No cross-split correction is indicated by current membership. Retain existing assignment pending full review.",
+              "count": 6
+            },
+            {
+              "value": "Review the fracture-count discrepancy before finalizing the component's future split treatment.",
+              "count": 4
+            },
+            {
+              "value": "Do not resolve labels or assign this component to a corrected split until the source-label conflict is reviewed.",
+              "count": 2
+            }
+          ]
+        },
+        "dataset_action_authorized": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "False",
+              "count": 58
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "integrated_component": "ICOMP_008",
+          "fracture_label_conflict": "True",
+          "fracture_count_conflict": "True",
+          "metadata_conflict": "True",
+          "test_split_involved": "False",
+          "visual_review_present": "False",
+          "identity_confirmation_pending": "False",
+          "risk_categories": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|METADATA_CONFLICT",
+          "reconciled_priority": "CRITICAL",
+          "existing_disposition": "HOLD_LABEL_ADJUDICATION",
+          "existing_future_action": "Do not resolve labels or assign this component to a corrected split until the source-label conflict is reviewed.",
+          "dataset_action_authorized": "False"
+        },
+        {
+          "integrated_component": "ICOMP_022",
+          "fracture_label_conflict": "True",
+          "fracture_count_conflict": "True",
+          "metadata_conflict": "False",
+          "test_split_involved": "True",
+          "visual_review_present": "False",
+          "identity_confirmation_pending": "False",
+          "risk_categories": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW",
+          "reconciled_priority": "CRITICAL",
+          "existing_disposition": "HOLD_LABEL_ADJUDICATION",
+          "existing_future_action": "Do not resolve labels or assign this component to a corrected split until the source-label conflict is reviewed.",
+          "dataset_action_authorized": "False"
+        },
+        {
+          "integrated_component": "ICOMP_005",
+          "fracture_label_conflict": "False",
+          "fracture_count_conflict": "False",
+          "metadata_conflict": "True",
+          "test_split_involved": "True",
+          "visual_review_present": "True",
+          "identity_confirmation_pending": "True",
+          "risk_categories": "METADATA_CONFLICT|TEST_BOUNDARY_REVIEW|VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING",
+          "reconciled_priority": "HIGH",
+          "existing_disposition": "HOLD_METADATA_REVIEW",
+          "existing_future_action": "Preserve source metadata and investigate conflicting fields. Do not automatically relabel.",
+          "dataset_action_authorized": "False"
+        }
+      ]
+    },
+    "image_integrity": {
+      "file": "stage_6_204_final_integrity_verification/image_integrity_inventory.csv",
+      "row_count": 4083,
+      "columns": [
+        "image_id",
+        "physical_matches",
+        "file",
+        "decode_status",
+        "decode_error",
+        "sha256"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "image_id": {
+          "blank_count": 0,
+          "unique_value_count": 4083,
+          "value_counts": [
+            {
+              "value": "IMG0000000.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000001.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000002.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000003.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000004.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000005.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000006.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000007.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000008.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000009.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000010.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000011.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000012.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000013.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0000014.jpg",
+              "count": 1
+            }
+          ]
+        },
+        "physical_matches": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "1",
+              "count": 4081
+            },
+            {
+              "value": "2",
+              "count": 2
+            }
+          ]
+        },
+        "decode_status": {
+          "blank_count": 0,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "PASS",
+              "count": 4022
+            },
+            {
+              "value": "FAIL",
+              "count": 59
+            },
+            {
+              "value": "NOT_CHECKED",
+              "count": 2
+            }
+          ]
+        },
+        "decode_error": {
+          "blank_count": 4022,
+          "unique_value_count": 36,
+          "value_counts": [
+            {
+              "value": "",
+              "count": 4022
+            },
+            {
+              "value": "image file is truncated (5 bytes not processed)",
+              "count": 4
+            },
+            {
+              "value": "image file is truncated (8 bytes not processed)",
+              "count": 4
+            },
+            {
+              "value": "image file is truncated (22 bytes not processed)",
+              "count": 3
+            },
+            {
+              "value": "image file is truncated (14 bytes not processed)",
+              "count": 3
+            },
+            {
+              "value": "image file is truncated (0 bytes not processed)",
+              "count": 3
+            },
+            {
+              "value": "image file is truncated (24 bytes not processed)",
+              "count": 3
+            },
+            {
+              "value": "image file is truncated (17 bytes not processed)",
+              "count": 3
+            },
+            {
+              "value": "image file is truncated (40 bytes not processed)",
+              "count": 3
+            },
+            {
+              "value": "image file is truncated (10 bytes not processed)",
+              "count": 3
+            },
+            {
+              "value": "Missing or multiple physical matches",
+              "count": 2
+            },
+            {
+              "value": "image file is truncated (20 bytes not processed)",
+              "count": 2
+            },
+            {
+              "value": "image file is truncated (3 bytes not processed)",
+              "count": 2
+            },
+            {
+              "value": "image file is truncated (6 bytes not processed)",
+              "count": 2
+            },
+            {
+              "value": "image file is truncated (1 bytes not processed)",
+              "count": 2
+            }
+          ]
+        },
+        "sha256": {
+          "blank_count": 2,
+          "unique_value_count": 4067,
+          "value_counts": [
+            {
+              "value": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+              "count": 4
+            },
+            {
+              "value": "36e2dac594a5cdf991ba137d4e217ba7b9bcd38cd25ab8ca8f51c760f8726e79",
+              "count": 3
+            },
+            {
+              "value": "336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b",
+              "count": 2
+            },
+            {
+              "value": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2",
+              "count": 2
+            },
+            {
+              "value": "760b8dd14fd52f5693432ffde907f7222307f8e34f2ce7e16184c3e8aa088606",
+              "count": 2
+            },
+            {
+              "value": "bbab6c638a104aaae1d6cab2cb135a3d4b4be1245ba0e55af585e7e8c6724222",
+              "count": 2
+            },
+            {
+              "value": "2b86b8befc22c0f61caa2c5bfff974269e8970bae378e2af445b3526632d7153",
+              "count": 2
+            },
+            {
+              "value": "e62067d2c3697ffde37c6380423a88383e245202b4a9111b6f6cc70d9168a88c",
+              "count": 2
+            },
+            {
+              "value": "5c9aefedc114e5503d938ca16770aac6a7b438db3baef9b03f5408411f631753",
+              "count": 2
+            },
+            {
+              "value": "",
+              "count": 2
+            },
+            {
+              "value": "bd5323bd67721ecbe7302ffa720a214bca34c35ff71e6e13286873731b205c55",
+              "count": 2
+            },
+            {
+              "value": "dff4b72d2e6e75cbd614bb5b2f388ef353f0d41b01fa0aff5d34029a4c5f7f63",
+              "count": 2
+            },
+            {
+              "value": "9a09eb47c5b0aa331d40a3038bcdeb0536f13abe32526cd9f162d004d4564c48",
+              "count": 2
+            },
+            {
+              "value": "0638ec2d2b207a5dc8142140927479bf7f40957baa7d340d7dd59b03e912ee3f",
+              "count": 1
+            },
+            {
+              "value": "6580b6b3d92c9e23c05718bb2d09da5326dd6614e8307a8fd61eba3c444000cc",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "image_id": "IMG0000000.jpg",
+          "physical_matches": "1",
+          "decode_status": "PASS",
+          "decode_error": "",
+          "sha256": "336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b"
+        },
+        {
+          "image_id": "IMG0000001.jpg",
+          "physical_matches": "1",
+          "decode_status": "PASS",
+          "decode_error": "",
+          "sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2"
+        },
+        {
+          "image_id": "IMG0000002.jpg",
+          "physical_matches": "1",
+          "decode_status": "PASS",
+          "decode_error": "",
+          "sha256": "760b8dd14fd52f5693432ffde907f7222307f8e34f2ce7e16184c3e8aa088606"
+        }
+      ]
+    },
+    "integrity_exceptions": {
+      "file": "stage_6_205_final_evaluator_audit_report/integrity_exceptions.csv",
+      "row_count": 62,
+      "columns": [
+        "exception_type",
+        "stage",
+        "image_id",
+        "physical_matches",
+        "decode_status",
+        "decode_error",
+        "fractured",
+        "fracture_count",
+        "file",
+        "expected_sha256",
+        "disposition"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "exception_type": {
+          "blank_count": 0,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "STRICT_DECODE_FAILURE",
+              "count": 59
+            },
+            {
+              "value": "NO_UNIQUE_PHYSICAL_IMAGE_MATCH",
+              "count": 2
+            },
+            {
+              "value": "HISTORICAL_CHECKPOINT_HASH_NOT_FOUND",
+              "count": 1
+            }
+          ]
+        },
+        "stage": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "6.204",
+              "count": 61
+            },
+            {
+              "value": "6.8",
+              "count": 1
+            }
+          ]
+        },
+        "image_id": {
+          "blank_count": 1,
+          "unique_value_count": 62,
+          "value_counts": [
+            {
+              "value": "IMG0003375.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0003376.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004028.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004029.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004036.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004070.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004073.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004076.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004079.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004084.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004092.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004098.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004100.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004109.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004119.jpg",
+              "count": 1
+            }
+          ]
+        },
+        "physical_matches": {
+          "blank_count": 1,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "1",
+              "count": 59
+            },
+            {
+              "value": "2",
+              "count": 2
+            },
+            {
+              "value": "",
+              "count": 1
+            }
+          ]
+        },
+        "decode_status": {
+          "blank_count": 1,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "FAIL",
+              "count": 59
+            },
+            {
+              "value": "NOT_CHECKED",
+              "count": 2
+            },
+            {
+              "value": "",
+              "count": 1
+            }
+          ]
+        },
+        "fractured": {
+          "blank_count": 1,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 59
+            },
+            {
+              "value": "1",
+              "count": 2
+            },
+            {
+              "value": "",
+              "count": 1
+            }
+          ]
+        },
+        "disposition": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "RECORDED_ONLY_NOT_REPAIRED",
+              "count": 61
+            },
+            {
+              "value": "Expected historical hash was not located in the current project search. This is not a confirmed hash mismatch or proof o ...[truncated]",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "exception_type": "NO_UNIQUE_PHYSICAL_IMAGE_MATCH",
+          "stage": "6.204",
+          "image_id": "IMG0003375.jpg",
+          "physical_matches": "2",
+          "decode_status": "NOT_CHECKED",
+          "fractured": "1",
+          "disposition": "RECORDED_ONLY_NOT_REPAIRED"
+        },
+        {
+          "exception_type": "NO_UNIQUE_PHYSICAL_IMAGE_MATCH",
+          "stage": "6.204",
+          "image_id": "IMG0003376.jpg",
+          "physical_matches": "2",
+          "decode_status": "NOT_CHECKED",
+          "fractured": "1",
+          "disposition": "RECORDED_ONLY_NOT_REPAIRED"
+        },
+        {
+          "exception_type": "STRICT_DECODE_FAILURE",
+          "stage": "6.204",
+          "image_id": "IMG0004028.jpg",
+          "physical_matches": "1",
+          "decode_status": "FAIL",
+          "fractured": "0",
+          "disposition": "RECORDED_ONLY_NOT_REPAIRED"
+        }
+      ]
+    },
+    "clean_exclusions": {
+      "file": "stage_6_183_exclusion_provenance/58_clean_excluded_record_details.csv",
+      "row_count": 58,
+      "columns": [
+        "image_id",
+        "normalized_id",
+        "exclusion_type",
+        "original_split",
+        "clean_split",
+        "source_fractured",
+        "segmentation_manifest_entries",
+        "manifest_split",
+        "coco_image_present",
+        "coco_annotation_count",
+        "coco_width",
+        "coco_height",
+        "physical_image_file_count",
+        "physical_image_found",
+        "physical_image_paths",
+        "source_fracture_count",
+        "source_hand",
+        "source_leg",
+        "source_hip",
+        "source_shoulder",
+        "source_mixed",
+        "source_hardware",
+        "source_multiscan",
+        "source_frontal",
+        "source_lateral",
+        "source_oblique"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "image_id": {
+          "blank_count": 0,
+          "unique_value_count": 58,
+          "value_counts": [
+            {
+              "value": "IMG0004028.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004029.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004036.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004070.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004073.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004076.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004079.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004084.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004092.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004098.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004100.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004109.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004119.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004120.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004121.jpg",
+              "count": 1
+            }
+          ]
+        },
+        "exclusion_type": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+              "count": 58
+            }
+          ]
+        },
+        "original_split": {
+          "blank_count": 0,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "train",
+              "count": 37
+            },
+            {
+              "value": "valid",
+              "count": 11
+            },
+            {
+              "value": "test",
+              "count": 10
+            }
+          ]
+        },
+        "clean_split": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "NONE",
+              "count": 58
+            }
+          ]
+        },
+        "source_fractured": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 58
+            }
+          ]
+        },
+        "physical_image_file_count": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "1",
+              "count": 58
+            }
+          ]
+        },
+        "physical_image_found": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "True",
+              "count": 58
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "image_id": "IMG0004028.jpg",
+          "exclusion_type": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+          "original_split": "test",
+          "clean_split": "NONE",
+          "source_fractured": "0",
+          "physical_image_file_count": "1",
+          "physical_image_found": "True"
+        },
+        {
+          "image_id": "IMG0004029.jpg",
+          "exclusion_type": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+          "original_split": "train",
+          "clean_split": "NONE",
+          "source_fractured": "0",
+          "physical_image_file_count": "1",
+          "physical_image_found": "True"
+        },
+        {
+          "image_id": "IMG0004036.jpg",
+          "exclusion_type": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+          "original_split": "train",
+          "clean_split": "NONE",
+          "source_fractured": "0",
+          "physical_image_file_count": "1",
+          "physical_image_found": "True"
+        }
+      ]
+    },
+    "unassigned_records": {
+      "file": "stage_6_186_unassigned_split_provenance/15_unassigned_source_metadata_and_current_status.csv",
+      "row_count": 15,
+      "columns": [
+        "source_csv_row",
+        "image_id",
+        "hand",
+        "leg",
+        "hip",
+        "shoulder",
+        "mixed",
+        "hardware",
+        "multiscan",
+        "fractured",
+        "fracture_count",
+        "frontal",
+        "lateral",
+        "oblique",
+        "__normalized_id",
+        "normalized_id",
+        "source_label",
+        "physical_path_count",
+        "pillow_status",
+        "pillow_error",
+        "opencv_status",
+        "opencv_error",
+        "file_sha256",
+        "file_size_bytes",
+        "coco_present",
+        "coco_annotation_count",
+        "coco_width",
+        "coco_height",
+        "coco_annotation_details",
+        "pillow_format",
+        "pillow_width",
+        "pillow_height",
+        "opencv_width",
+        "opencv_height",
+        "opencv_channels"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "image_id": {
+          "blank_count": 0,
+          "unique_value_count": 15,
+          "value_counts": [
+            {
+              "value": "IMG0000005.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002291.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002292.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002293.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002294.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002295.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002296.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002297.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002299.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002300.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002379.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0002615.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004341.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004346.jpg",
+              "count": 1
+            },
+            {
+              "value": "IMG0004347.jpg",
+              "count": 1
+            }
+          ]
+        },
+        "fractured": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 11
+            },
+            {
+              "value": "1",
+              "count": 4
+            }
+          ]
+        },
+        "fracture_count": {
+          "blank_count": 0,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 11
+            },
+            {
+              "value": "2",
+              "count": 3
+            },
+            {
+              "value": "1",
+              "count": 1
+            }
+          ]
+        },
+        "pillow_status": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "PASS",
+              "count": 14
+            },
+            {
+              "value": "FAIL",
+              "count": 1
+            }
+          ]
+        },
+        "opencv_status": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "PASS",
+              "count": 14
+            },
+            {
+              "value": "FAIL",
+              "count": 1
+            }
+          ]
+        },
+        "file_sha256": {
+          "blank_count": 0,
+          "unique_value_count": 12,
+          "value_counts": [
+            {
+              "value": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+              "count": 3
+            },
+            {
+              "value": "36e2dac594a5cdf991ba137d4e217ba7b9bcd38cd25ab8ca8f51c760f8726e79",
+              "count": 2
+            },
+            {
+              "value": "336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b",
+              "count": 1
+            },
+            {
+              "value": "2b86b8befc22c0f61caa2c5bfff974269e8970bae378e2af445b3526632d7153",
+              "count": 1
+            },
+            {
+              "value": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2",
+              "count": 1
+            },
+            {
+              "value": "760b8dd14fd52f5693432ffde907f7222307f8e34f2ce7e16184c3e8aa088606",
+              "count": 1
+            },
+            {
+              "value": "bbab6c638a104aaae1d6cab2cb135a3d4b4be1245ba0e55af585e7e8c6724222",
+              "count": 1
+            },
+            {
+              "value": "5c9aefedc114e5503d938ca16770aac6a7b438db3baef9b03f5408411f631753",
+              "count": 1
+            },
+            {
+              "value": "e62067d2c3697ffde37c6380423a88383e245202b4a9111b6f6cc70d9168a88c",
+              "count": 1
+            },
+            {
+              "value": "9a09eb47c5b0aa331d40a3038bcdeb0536f13abe32526cd9f162d004d4564c48",
+              "count": 1
+            },
+            {
+              "value": "dff4b72d2e6e75cbd614bb5b2f388ef353f0d41b01fa0aff5d34029a4c5f7f63",
+              "count": 1
+            },
+            {
+              "value": "bd5323bd67721ecbe7302ffa720a214bca34c35ff71e6e13286873731b205c55",
+              "count": 1
+            }
+          ]
+        },
+        "coco_present": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "False",
+              "count": 11
+            },
+            {
+              "value": "True",
+              "count": 4
+            }
+          ]
+        },
+        "coco_annotation_count": {
+          "blank_count": 0,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 11
+            },
+            {
+              "value": "2",
+              "count": 3
+            },
+            {
+              "value": "1",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "image_id": "IMG0000005.jpg",
+          "fractured": "0",
+          "fracture_count": "0",
+          "pillow_status": "PASS",
+          "opencv_status": "PASS",
+          "file_sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+          "coco_present": "False",
+          "coco_annotation_count": "0"
+        },
+        {
+          "image_id": "IMG0002291.jpg",
+          "fractured": "0",
+          "fracture_count": "0",
+          "pillow_status": "PASS",
+          "opencv_status": "PASS",
+          "file_sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+          "coco_present": "False",
+          "coco_annotation_count": "0"
+        },
+        {
+          "image_id": "IMG0002292.jpg",
+          "fractured": "0",
+          "fracture_count": "0",
+          "pillow_status": "PASS",
+          "opencv_status": "PASS",
+          "file_sha256": "336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b",
+          "coco_present": "False",
+          "coco_annotation_count": "0"
+        }
+      ]
+    },
+    "duplicate_groups": {
+      "file": "stage_6_188_duplicate_group_split_closure/duplicate_group_split_membership.csv",
+      "row_count": 12,
+      "columns": [
+        "duplicate_group",
+        "sha256",
+        "group_size",
+        "removed_from_manifest_count",
+        "selected_representative",
+        "source_label",
+        "group_members",
+        "original_split_members",
+        "clean_split_members",
+        "representative_original_split",
+        "representative_clean_split",
+        "stage3_inventory_splits_present",
+        "all_members_same_original_split",
+        "all_members_same_clean_split"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "duplicate_group": {
+          "blank_count": 0,
+          "unique_value_count": 12,
+          "value_counts": [
+            {
+              "value": "DUP_0001",
+              "count": 1
+            },
+            {
+              "value": "DUP_0002",
+              "count": 1
+            },
+            {
+              "value": "DUP_0003",
+              "count": 1
+            },
+            {
+              "value": "DUP_0004",
+              "count": 1
+            },
+            {
+              "value": "DUP_0006",
+              "count": 1
+            },
+            {
+              "value": "DUP_0007",
+              "count": 1
+            },
+            {
+              "value": "DUP_0008",
+              "count": 1
+            },
+            {
+              "value": "DUP_0010",
+              "count": 1
+            },
+            {
+              "value": "DUP_0011",
+              "count": 1
+            },
+            {
+              "value": "DUP_0012",
+              "count": 1
+            },
+            {
+              "value": "DUP_0013",
+              "count": 1
+            },
+            {
+              "value": "DUP_0014",
+              "count": 1
+            }
+          ]
+        },
+        "group_size": {
+          "blank_count": 0,
+          "unique_value_count": 3,
+          "value_counts": [
+            {
+              "value": "2",
+              "count": 10
+            },
+            {
+              "value": "3",
+              "count": 1
+            },
+            {
+              "value": "4",
+              "count": 1
+            }
+          ]
+        },
+        "selected_representative": {
+          "blank_count": 0,
+          "unique_value_count": 12,
+          "value_counts": [
+            {
+              "value": "IMG0000001",
+              "count": 1
+            },
+            {
+              "value": "IMG0000006",
+              "count": 1
+            },
+            {
+              "value": "IMG0000000",
+              "count": 1
+            },
+            {
+              "value": "IMG0000261",
+              "count": 1
+            },
+            {
+              "value": "IMG0002298",
+              "count": 1
+            },
+            {
+              "value": "IMG0000002",
+              "count": 1
+            },
+            {
+              "value": "IMG0000003",
+              "count": 1
+            },
+            {
+              "value": "IMG0004314",
+              "count": 1
+            },
+            {
+              "value": "IMG0000004",
+              "count": 1
+            },
+            {
+              "value": "IMG0004308",
+              "count": 1
+            },
+            {
+              "value": "IMG0004310",
+              "count": 1
+            },
+            {
+              "value": "IMG0001763",
+              "count": 1
+            }
+          ]
+        },
+        "source_label": {
+          "blank_count": 0,
+          "unique_value_count": 2,
+          "value_counts": [
+            {
+              "value": "0",
+              "count": 9
+            },
+            {
+              "value": "1",
+              "count": 3
+            }
+          ]
+        },
+        "group_members": {
+          "blank_count": 0,
+          "unique_value_count": 12,
+          "value_counts": [
+            {
+              "value": "IMG0000001|IMG0002295",
+              "count": 1
+            },
+            {
+              "value": "IMG0000006|IMG0002294",
+              "count": 1
+            },
+            {
+              "value": "IMG0000000|IMG0002292",
+              "count": 1
+            },
+            {
+              "value": "IMG0000261|IMG0002299|IMG0002300",
+              "count": 1
+            },
+            {
+              "value": "IMG0002298|IMG0002379",
+              "count": 1
+            },
+            {
+              "value": "IMG0000002|IMG0002296",
+              "count": 1
+            },
+            {
+              "value": "IMG0000003|IMG0000005|IMG0002291|IMG0002293",
+              "count": 1
+            },
+            {
+              "value": "IMG0004314|IMG0004341",
+              "count": 1
+            },
+            {
+              "value": "IMG0000004|IMG0002297",
+              "count": 1
+            },
+            {
+              "value": "IMG0004308|IMG0004347",
+              "count": 1
+            },
+            {
+              "value": "IMG0004310|IMG0004346",
+              "count": 1
+            },
+            {
+              "value": "IMG0001763|IMG0002615",
+              "count": 1
+            }
+          ]
+        },
+        "original_split_members": {
+          "blank_count": 0,
+          "unique_value_count": 12,
+          "value_counts": [
+            {
+              "value": "IMG0000001",
+              "count": 1
+            },
+            {
+              "value": "IMG0000006",
+              "count": 1
+            },
+            {
+              "value": "IMG0000000",
+              "count": 1
+            },
+            {
+              "value": "IMG0000261",
+              "count": 1
+            },
+            {
+              "value": "IMG0002298",
+              "count": 1
+            },
+            {
+              "value": "IMG0000002",
+              "count": 1
+            },
+            {
+              "value": "IMG0000003",
+              "count": 1
+            },
+            {
+              "value": "IMG0004314",
+              "count": 1
+            },
+            {
+              "value": "IMG0000004",
+              "count": 1
+            },
+            {
+              "value": "IMG0004308",
+              "count": 1
+            },
+            {
+              "value": "IMG0004310",
+              "count": 1
+            },
+            {
+              "value": "IMG0001763",
+              "count": 1
+            }
+          ]
+        },
+        "clean_split_members": {
+          "blank_count": 1,
+          "unique_value_count": 12,
+          "value_counts": [
+            {
+              "value": "IMG0000001",
+              "count": 1
+            },
+            {
+              "value": "IMG0000006",
+              "count": 1
+            },
+            {
+              "value": "IMG0000000",
+              "count": 1
+            },
+            {
+              "value": "IMG0000261",
+              "count": 1
+            },
+            {
+              "value": "IMG0002298",
+              "count": 1
+            },
+            {
+              "value": "IMG0000002",
+              "count": 1
+            },
+            {
+              "value": "IMG0000003",
+              "count": 1
+            },
+            {
+              "value": "IMG0004314",
+              "count": 1
+            },
+            {
+              "value": "IMG0000004",
+              "count": 1
+            },
+            {
+              "value": "",
+              "count": 1
+            },
+            {
+              "value": "IMG0004310",
+              "count": 1
+            },
+            {
+              "value": "IMG0001763",
+              "count": 1
+            }
+          ]
+        },
+        "all_members_same_original_split": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "True",
+              "count": 12
+            }
+          ]
+        },
+        "all_members_same_clean_split": {
+          "blank_count": 0,
+          "unique_value_count": 1,
+          "value_counts": [
+            {
+              "value": "True",
+              "count": 12
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "duplicate_group": "DUP_0001",
+          "group_size": "2",
+          "selected_representative": "IMG0000001",
+          "source_label": "0",
+          "group_members": "IMG0000001|IMG0002295",
+          "original_split_members": "IMG0000001",
+          "clean_split_members": "IMG0000001",
+          "all_members_same_original_split": "True",
+          "all_members_same_clean_split": "True"
+        },
+        {
+          "duplicate_group": "DUP_0002",
+          "group_size": "2",
+          "selected_representative": "IMG0000006",
+          "source_label": "0",
+          "group_members": "IMG0000006|IMG0002294",
+          "original_split_members": "IMG0000006",
+          "clean_split_members": "IMG0000006",
+          "all_members_same_original_split": "True",
+          "all_members_same_clean_split": "True"
+        },
+        {
+          "duplicate_group": "DUP_0003",
+          "group_size": "2",
+          "selected_representative": "IMG0000000",
+          "source_label": "0",
+          "group_members": "IMG0000000|IMG0002292",
+          "original_split_members": "IMG0000000",
+          "clean_split_members": "IMG0000000",
+          "all_members_same_original_split": "True",
+          "all_members_same_clean_split": "True"
+        }
+      ]
+    },
+    "final_findings": {
+      "file": "stage_6_205_final_evaluator_audit_report/final_findings_register.csv",
+      "row_count": 13,
+      "columns": [
+        "finding_id",
+        "topic",
+        "severity",
+        "evidence",
+        "interpretation_or_limit"
+      ],
+      "expected_fields_verified": true,
+      "field_profiles": {
+        "finding_id": {
+          "blank_count": 0,
+          "unique_value_count": 13,
+          "value_counts": [
+            {
+              "value": "F-01",
+              "count": 1
+            },
+            {
+              "value": "F-02",
+              "count": 1
+            },
+            {
+              "value": "F-03",
+              "count": 1
+            },
+            {
+              "value": "F-04",
+              "count": 1
+            },
+            {
+              "value": "F-05",
+              "count": 1
+            },
+            {
+              "value": "F-06",
+              "count": 1
+            },
+            {
+              "value": "F-07",
+              "count": 1
+            },
+            {
+              "value": "F-08",
+              "count": 1
+            },
+            {
+              "value": "F-09",
+              "count": 1
+            },
+            {
+              "value": "F-10",
+              "count": 1
+            },
+            {
+              "value": "F-11",
+              "count": 1
+            },
+            {
+              "value": "F-12",
+              "count": 1
+            },
+            {
+              "value": "F-13",
+              "count": 1
+            }
+          ]
+        },
+        "topic": {
+          "blank_count": 0,
+          "unique_value_count": 13,
+          "value_counts": [
+            {
+              "value": "Split contamination",
+              "count": 1
+            },
+            {
+              "value": "Exact image duplication",
+              "count": 1
+            },
+            {
+              "value": "Visual correspondence candidates",
+              "count": 1
+            },
+            {
+              "value": "Checkpoint exposure",
+              "count": 1
+            },
+            {
+              "value": "Label conflicts",
+              "count": 1
+            },
+            {
+              "value": "Fracture-count conflicts",
+              "count": 1
+            },
+            {
+              "value": "Metadata discrepancies",
+              "count": 1
+            },
+            {
+              "value": "Unassigned source records",
+              "count": 1
+            },
+            {
+              "value": "Strict image decoding",
+              "count": 1
+            },
+            {
+              "value": "Physical image matching",
+              "count": 1
+            },
+            {
+              "value": "Checkpoint hash inventory",
+              "count": 1
+            },
+            {
+              "value": "Patient-level leakage",
+              "count": 1
+            },
+            {
+              "value": "Metric inflation",
+              "count": 1
+            }
+          ]
+        },
+        "severity": {
+          "blank_count": 0,
+          "unique_value_count": 5,
+          "value_counts": [
+            {
+              "value": "HIGH",
+              "count": 6
+            },
+            {
+              "value": "REVIEW",
+              "count": 4
+            },
+            {
+              "value": "CRITICAL",
+              "count": 1
+            },
+            {
+              "value": "UNRESOLVED",
+              "count": 1
+            },
+            {
+              "value": "UNQUANTIFIED",
+              "count": 1
+            }
+          ]
+        },
+        "evidence": {
+          "blank_count": 0,
+          "unique_value_count": 13,
+          "value_counts": [
+            {
+              "value": "29 duplicate/candidate groups cross the test boundary: 22 train-test and 7 validation-test.",
+              "count": 1
+            },
+            {
+              "value": "18 test-involved groups have exact decoded-pixel matches.",
+              "count": 1
+            },
+            {
+              "value": "8 high-confidence, 2 probable and 1 uncertain test-involved visual candidates.",
+              "count": 1
+            },
+            {
+              "value": "14 exact train-side counterpart images occur in the primary checkpoint lineage; 371 sampler presentations reconstructed  ...[truncated]",
+              "count": 1
+            },
+            {
+              "value": "2 integrated components have source fracture-label conflicts.",
+              "count": 1
+            },
+            {
+              "value": "6 components flagged; 4 standalone and 2 overlap with label-conflict components.",
+              "count": 1
+            },
+            {
+              "value": "7 integrated components have metadata holds.",
+              "count": 1
+            },
+            {
+              "value": "15 source images are absent from the original split union; four are fractured and have COCO annotations.",
+              "count": 1
+            },
+            {
+              "value": "59 source images fail strict decoding; 58 are original-to-clean exclusions and one is outside the original split union.",
+              "count": 1
+            },
+            {
+              "value": "2 source records do not have exactly one physical image match in the Stage 6.204 inventory.",
+              "count": 1
+            },
+            {
+              "value": "6 of 7 historical checkpoint hashes were found and matched; 1 was not located.",
+              "count": 1
+            },
+            {
+              "value": "No patient/study/exam identifiers were found in inspected source, split or COCO metadata.",
+              "count": 1
+            },
+            {
+              "value": "No test predictions were used to estimate metric inflation.",
+              "count": 1
+            }
+          ]
+        },
+        "interpretation_or_limit": {
+          "blank_count": 0,
+          "unique_value_count": 13,
+          "value_counts": [
+            {
+              "value": "Image-level evaluation independence is compromised for affected cases.",
+              "count": 1
+            },
+            {
+              "value": "Exact pixel equivalence establishes image duplication, not patient or exam identity.",
+              "count": 1
+            },
+            {
+              "value": "Preliminary AI visual screening only; not independent identity or clinical confirmation.",
+              "count": 1
+            },
+            {
+              "value": "Replay counts are conditional on compatible PyTorch behavior, not original historical sampler logs.",
+              "count": 1
+            },
+            {
+              "value": "Hold label adjudication; no automatic relabeling.",
+              "count": 1
+            },
+            {
+              "value": "Resolve count discrepancies before corrected group-based evaluation.",
+              "count": 1
+            },
+            {
+              "value": "Preserve source metadata pending review.",
+              "count": 1
+            },
+            {
+              "value": "Their exclusion from model splits is not proof of annotation failure.",
+              "count": 1
+            },
+            {
+              "value": "Do not repair or replace without a separate authorized procedure.",
+              "count": 1
+            },
+            {
+              "value": "Inspect the specific exception register; do not assume missing or duplicate files are interchangeable.",
+              "count": 1
+            },
+            {
+              "value": "Not found is not equivalent to a hash mismatch or proof of deletion.",
+              "count": 1
+            },
+            {
+              "value": "Patient-level leakage cannot be assessed from the available identifiers.",
+              "count": 1
+            },
+            {
+              "value": "Do not quantify or speculate about the size of metric bias.",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "sample_records": [
+        {
+          "finding_id": "F-01",
+          "topic": "Split contamination",
+          "severity": "HIGH",
+          "evidence": "29 duplicate/candidate groups cross the test boundary: 22 train-test and 7 validation-test.",
+          "interpretation_or_limit": "Image-level evaluation independence is compromised for affected cases."
+        },
+        {
+          "finding_id": "F-02",
+          "topic": "Exact image duplication",
+          "severity": "HIGH",
+          "evidence": "18 test-involved groups have exact decoded-pixel matches.",
+          "interpretation_or_limit": "Exact pixel equivalence establishes image duplication, not patient or exam identity."
+        },
+        {
+          "finding_id": "F-03",
+          "topic": "Visual correspondence candidates",
+          "severity": "HIGH",
+          "evidence": "8 high-confidence, 2 probable and 1 uncertain test-involved visual candidates.",
+          "interpretation_or_limit": "Preliminary AI visual screening only; not independent identity or clinical confirmation."
+        }
+      ]
+    }
+  },
+  "training_approved": false,
+  "evaluation_approved": false
+}

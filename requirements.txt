@@ -1,0 +1,17 @@
+# FracAtlas Bone Fracture AI - recorded Windows CPU environment
+# Install the CPU PyTorch builds separately using the command in README.md.
+torch==2.13.0
+torchvision==0.28.0
+
+# Core application and model/data utilities
+streamlit==1.59.1
+numpy==2.5.1
+pandas==3.0.3
+Pillow==12.3.0
+matplotlib==3.11.1
+scikit-learn==1.9.0
+
+# Document generation / project deliverables
+python-docx==1.2.0
+python-pptx==1.0.2
+groq

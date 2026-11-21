@@ -1,0 +1,43 @@
+{
+  "analysis": "blinded_gradnorm_rf_visual_review_sample",
+  "scope": "validation_only",
+  "selected_cases": 32,
+  "groups": [
+    {
+      "group_code": "A",
+      "description": "Non-fractured: GradNorm negative, RF positive",
+      "available_cases": 115,
+      "selected_cases": 8,
+      "sampling": "Evenly spaced by rf_probability"
+    },
+    {
+      "group_code": "B",
+      "description": "Non-fractured: GradNorm positive, RF negative",
+      "available_cases": 8,
+      "selected_cases": 8,
+      "sampling": "All cases"
+    },
+    {
+      "group_code": "C",
+      "description": "Fractured: GradNorm negative, RF positive",
+      "available_cases": 12,
+      "selected_cases": 8,
+      "sampling": "Evenly spaced by gradnorm_probability"
+    },
+    {
+      "group_code": "D",
+      "description": "Fractured: GradNorm positive, RF negative",
+      "available_cases": 9,
+      "selected_cases": 8,
+      "sampling": "Evenly spaced by rf_probability"
+    }
+  ],
+  "sample_selection": "Eight per disagreement group. All cases selected for groups with eight or fewer. Larger groups sampled evenly across the relevant model-probability range.",
+  "source_images_sha256_verified": true,
+  "source_images_modified": false,
+  "manifests_modified": false,
+  "labels_modified": false,
+  "models_modified": false,
+  "test_manifest_opened": false,
+  "test_images_loaded": false
+}

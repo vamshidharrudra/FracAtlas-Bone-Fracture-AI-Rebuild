@@ -1,0 +1,53 @@
+{
+    "run_name": "multitask_seed_2026",
+    "model_type": "multitask",
+    "seed": 2026,
+    "status": "COMPLETED",
+    "best_epoch": 11,
+    "epochs_completed": 12,
+    "early_stopping_used": false,
+    "training_seconds": 3746.253,
+    "trainable_parameters": 2075362,
+    "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_v2\\multitask_seed_2026\\best_checkpoint.pt",
+    "checkpoint_source_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5",
+    "best_validation_classification": {
+        "n": 586,
+        "positive_count": 103,
+        "negative_count": 483,
+        "auroc": 0.9315162113811333,
+        "average_precision": 0.8243515148150431,
+        "accuracy_at_0_5": 0.8890784982935154,
+        "balanced_accuracy_at_0_5": 0.8486904259382098,
+        "precision_at_0_5": 0.6532258064516129,
+        "sensitivity_at_0_5": 0.7864077669902912,
+        "specificity_at_0_5": 0.9109730848861284,
+        "f1_at_0_5": 0.7136563876651982,
+        "true_negative": 440,
+        "false_positive": 43,
+        "false_negative": 22,
+        "true_positive": 81,
+        "classification_loss": 0.8682417814642089
+    },
+    "best_validation_segmentation": {
+        "positive_images_evaluated": 103,
+        "mean_dice_positive_images": 0.291071797482338,
+        "median_dice_positive_images": 0.2666666667888889,
+        "mean_iou_positive_images": 0.20380952446206596,
+        "pixel_precision_positive_images": 0.31976638072640995,
+        "pixel_recall_positive_images": 0.46744930629669157,
+        "pixel_f1_positive_images": 0.37975506665221637,
+        "negative_images_evaluated": 483,
+        "mean_negative_predicted_foreground_fraction": 0.00028148902979066023,
+        "median_negative_predicted_foreground_fraction": 0.0,
+        "segmentation_loss": 0.21022418095593567
+    },
+    "augmentation_totals": {
+        "attempts": 32760,
+        "rejections": 0,
+        "fallbacks": 0
+    },
+    "classification_threshold": 0.5,
+    "segmentation_threshold": 0.5,
+    "test_data_used": false,
+    "test_evaluation_performed": false
+}

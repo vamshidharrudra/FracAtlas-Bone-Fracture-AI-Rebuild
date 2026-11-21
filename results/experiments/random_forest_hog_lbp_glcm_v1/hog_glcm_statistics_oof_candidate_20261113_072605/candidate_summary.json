@@ -1,0 +1,180 @@
+{
+  "experiment": "rf_hog_glcm_statistics_oof_candidate",
+  "status": "COMPLETED",
+  "created_utc": "2026-11-13T01:56:42.990279+00:00",
+  "scikit_learn_version": "1.9.0",
+  "train_count": 2730,
+  "validation_count": 586,
+  "train_class_counts": {
+    "0": 2252,
+    "1": 478
+  },
+  "validation_class_counts": {
+    "0": 483,
+    "1": 103
+  },
+  "feature_group_counts": {
+    "HOG": 1764,
+    "GLCM": 30,
+    "Pixel_statistics": 96,
+    "LBP_excluded": 10
+  },
+  "selected_feature_count": 1890,
+  "fold_count": 5,
+  "fold_seed": 42,
+  "random_forest_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 500,
+    "n_jobs": 8,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "oof_threshold_selection": {
+    "criterion": "maximum F2",
+    "locked_threshold": 0.1909313192158529,
+    "best_f2_point": {
+      "threshold": 0.1909313192158529,
+      "roc_auc": 0.8261039002058608,
+      "average_precision": 0.5404731429976929,
+      "accuracy": 0.7304029304029304,
+      "balanced_accuracy": 0.7616056764047949,
+      "precision": 0.375,
+      "sensitivity": 0.8096234309623431,
+      "specificity": 0.7135879218472468,
+      "f1": 0.5125827814569537,
+      "f2": 0.6572690217391305,
+      "tn": 1607,
+      "fp": 645,
+      "fn": 91,
+      "tp": 387,
+      "predicted_positive": 1032
+    },
+    "best_f1_point": {
+      "threshold": 0.2523665188469087,
+      "roc_auc": 0.8261039002058608,
+      "average_precision": 0.5404731429976929,
+      "accuracy": 0.8153846153846154,
+      "balanced_accuracy": 0.7389554240953649,
+      "precision": 0.4790322580645161,
+      "sensitivity": 0.6213389121338913,
+      "specificity": 0.8565719360568383,
+      "f1": 0.5409836065573771,
+      "f2": 0.5864928909952607,
+      "tn": 1929,
+      "fp": 323,
+      "fn": 181,
+      "tp": 297,
+      "predicted_positive": 620
+    },
+    "sensitivity_at_least_0_80": {
+      "threshold": 0.19440055735236136,
+      "roc_auc": 0.8261039002058608,
+      "average_precision": 0.5404731429976929,
+      "accuracy": 0.7377289377289378,
+      "balanced_accuracy": 0.7627501727892269,
+      "precision": 0.38147410358565736,
+      "sensitivity": 0.801255230125523,
+      "specificity": 0.7242451154529307,
+      "f1": 0.5168690958164642,
+      "f2": 0.656721536351166,
+      "tn": 1631,
+      "fp": 621,
+      "fn": 95,
+      "tp": 383,
+      "predicted_positive": 1004
+    },
+    "threshold_selected_using_validation": false
+  },
+  "training_oof_roc_auc": 0.8261039002058608,
+  "training_oof_average_precision": 0.5404731429976929,
+  "validation_metrics_at_0_50": {
+    "threshold": 0.5,
+    "roc_auc": 0.839614866630485,
+    "average_precision": 0.6049500983258819,
+    "accuracy": 0.8464163822525598,
+    "balanced_accuracy": 0.5745643128505096,
+    "precision": 0.8421052631578947,
+    "sensitivity": 0.1553398058252427,
+    "specificity": 0.9937888198757764,
+    "f1": 0.26229508196721313,
+    "f2": 0.18561484918793503,
+    "tn": 480,
+    "fp": 3,
+    "fn": 87,
+    "tp": 16,
+    "predicted_positive": 19
+  },
+  "validation_metrics_at_oof_f2_threshold": {
+    "threshold": 0.1909313192158529,
+    "roc_auc": 0.839614866630485,
+    "average_precision": 0.6049500983258819,
+    "accuracy": 0.7064846416382252,
+    "balanced_accuracy": 0.7493818971235602,
+    "precision": 0.35443037974683544,
+    "sensitivity": 0.8155339805825242,
+    "specificity": 0.6832298136645962,
+    "f1": 0.49411764705882355,
+    "f2": 0.6471494607087828,
+    "tn": 330,
+    "fp": 153,
+    "fn": 19,
+    "tp": 84,
+    "predicted_positive": 237
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "fit_count": 2184,
+      "oof_count": 546,
+      "oof_positive_count": 95
+    },
+    {
+      "fold": 2,
+      "fit_count": 2184,
+      "oof_count": 546,
+      "oof_positive_count": 95
+    },
+    {
+      "fold": 3,
+      "fit_count": 2184,
+      "oof_count": 546,
+      "oof_positive_count": 96
+    },
+    {
+      "fold": 4,
+      "fit_count": 2184,
+      "oof_count": 546,
+      "oof_positive_count": 96
+    },
+    {
+      "fold": 5,
+      "fit_count": 2184,
+      "oof_count": 546,
+      "oof_positive_count": 96
+    }
+  ],
+  "train_manifest_sha256": "588aab54538a6ff54dc676c85417e7f37b7e92bcb413b97b8d007e2867e23603",
+  "valid_manifest_sha256": "158011e9c1903a45ab9fb6decf8134201a15bec30646235be4b75fad090f39d1",
+  "feature_cache_reused": true,
+  "source_images_reopened": false,
+  "test_manifest_opened": false,
+  "test_images_loaded": false,
+  "existing_baseline_model_modified": false,
+  "existing_checkpoints_modified": false,
+  "source_data_modified": false,
+  "interpretation_warning": "The candidate feature configuration was selected after earlier validation comparisons. Therefore these validation results are model-selection results, not an independent final test estimate. The test split remains untouched."
+}

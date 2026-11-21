@@ -1,0 +1,1 @@
+"""FracAtlas AI assistant components."""

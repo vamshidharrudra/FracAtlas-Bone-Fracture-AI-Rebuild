@@ -1,0 +1,29 @@
+{
+    "protocol_id": "windowed_bounded_ema_gradnorm_v1",
+    "run_name": "windowed_gradnorm_seed_42",
+    "seed": 42,
+    "window_batches": 25,
+    "batch_size": 8,
+    "validation_batch_size": 16,
+    "max_epochs": 12,
+    "early_stopping_patience": 4,
+    "model_optimizer": "AdamW",
+    "model_learning_rate": 0.0001,
+    "model_weight_decay": 0.0001,
+    "model_gradient_clip": 1.0,
+    "task_weight_optimizer": "Adam",
+    "task_weight_learning_rate": 0.005,
+    "task_weight_bounds": [
+        0.2,
+        1.8
+    ],
+    "task_weight_sum": 2.0,
+    "ema_beta": 0.9,
+    "gradnorm_alpha": 1.5,
+    "task_weight_update_frequency": "Every 25 training batches",
+    "initial_loss_reference": "Mean task losses in first window",
+    "shared_layer": "encoder.features[12]",
+    "baseline_checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5",
+    "matched_reference": "fracture_evidence_study_v2/multitask_seed_42",
+    "test_data_used": false
+}

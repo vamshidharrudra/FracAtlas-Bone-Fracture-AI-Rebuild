@@ -1,0 +1,51 @@
+{
+  "experiment": "random_forest_hog_lbp_glcm_v1",
+  "analysis": "group_wise_permutation_importance",
+  "scope": "validation_only",
+  "validation_count": 586,
+  "feature_count": 1900,
+  "baseline_validation_auroc": 0.8319564212345976,
+  "baseline_validation_average_precision": 0.5874207424984044,
+  "permutations_per_group": 20,
+  "random_seed": 20261113,
+  "group_results": [
+    {
+      "group": "HOG",
+      "feature_count": 1764,
+      "mean_auroc_drop": 0.2526141228969426,
+      "std_auroc_drop": 0.03083287201694059,
+      "mean_average_precision_drop": 0.35245408792508376,
+      "std_average_precision_drop": 0.029496993688694465
+    },
+    {
+      "group": "GLCM",
+      "feature_count": 30,
+      "mean_auroc_drop": 0.015869665721923953,
+      "std_auroc_drop": 0.006266216351660418,
+      "mean_average_precision_drop": 0.05088611878111663,
+      "std_average_precision_drop": 0.018252975272182708
+    },
+    {
+      "group": "Pixel / regional / gradient statistics",
+      "feature_count": 96,
+      "mean_auroc_drop": 0.009389133449918485,
+      "std_auroc_drop": 0.005214850012761958,
+      "mean_average_precision_drop": 0.030680346321427916,
+      "std_average_precision_drop": 0.011436525693511083
+    },
+    {
+      "group": "LBP",
+      "feature_count": 10,
+      "mean_auroc_drop": 0.0003125690968661665,
+      "std_auroc_drop": 0.0009056210143171134,
+      "mean_average_precision_drop": -0.0002903196891518023,
+      "std_average_precision_drop": 0.0011261278006371024
+    }
+  ],
+  "test_manifest_opened": false,
+  "test_images_loaded": false,
+  "model_retrained": false,
+  "existing_model_modified": false,
+  "source_data_modified": false,
+  "interpretation_note": "Positive metric drop means the trained model relied on that feature group for validation performance. Negative drop means permutation improved the metric. This is model-reliance analysis, not proof of causal or clinical importance."
+}

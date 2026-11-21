@@ -1,0 +1,75 @@
+{
+    "run_name": "windowed_gradnorm_seed_123",
+    "protocol_id": "windowed_bounded_ema_gradnorm_v1_retry1",
+    "model_type": "windowed_gradnorm_multitask",
+    "seed": 123,
+    "status": "COMPLETED",
+    "best_epoch": 5,
+    "epochs_completed": 9,
+    "early_stopping_used": true,
+    "training_seconds": 4124.31,
+    "trainable_parameters": 2075362,
+    "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_gradnorm_windowed_v1_retry1\\windowed_gradnorm_seed_123\\best_checkpoint.pt",
+    "checkpoint_sha256": "649a772477952e9c7dc2ac4ad23eca8477257b6dadfce7ff01cfdf1b642ee56e",
+    "checkpoint_source_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5",
+    "best_validation_classification": {
+        "n": 586,
+        "positive_count": 103,
+        "negative_count": 483,
+        "auroc": 0.9245210959014252,
+        "average_precision": 0.8016510581984468,
+        "accuracy_at_0_5": 0.8976109215017065,
+        "balanced_accuracy_at_0_5": 0.8194938591730487,
+        "precision_at_0_5": 0.7128712871287128,
+        "sensitivity_at_0_5": 0.6990291262135923,
+        "specificity_at_0_5": 0.9399585921325052,
+        "f1_at_0_5": 0.7058823529411765,
+        "true_negative": 454,
+        "false_positive": 29,
+        "false_negative": 31,
+        "true_positive": 72,
+        "classification_loss": 0.798038901500531
+    },
+    "best_validation_segmentation": {
+        "positive_images_evaluated": 103,
+        "mean_dice_positive_images": 0.2572579378994166,
+        "median_dice_positive_images": 0.2597402597642941,
+        "mean_iou_positive_images": 0.16528184501981752,
+        "pixel_precision_positive_images": 0.19252601702932828,
+        "pixel_recall_positive_images": 0.651547491995731,
+        "pixel_f1_positive_images": 0.29722492697176245,
+        "negative_images_evaluated": 483,
+        "mean_negative_predicted_foreground_fraction": 0.002734015556705774,
+        "median_negative_predicted_foreground_fraction": 0.0,
+        "segmentation_loss": 0.45974087023490934
+    },
+    "best_task_weights": {
+        "classification": 0.8724648952484131,
+        "segmentation": 1.127535104751587
+    },
+    "final_task_weights": {
+        "classification": 0.7828043103218079,
+        "segmentation": 1.217195749282837
+    },
+    "task_weight_update_count": 126,
+    "classification_weight_update_range": [
+        0.7828043103218079,
+        0.9980000257492065
+    ],
+    "segmentation_weight_update_range": [
+        1.0019999742507935,
+        1.217195749282837
+    ],
+    "window_batches": 25,
+    "window_gradient_estimator": "Sample-weighted mean of per-batch unweighted shared-layer norms",
+    "initial_loss_reference": "First completed window",
+    "augmentation_totals": {
+        "attempts": 24570,
+        "rejections": 0,
+        "fallbacks": 0
+    },
+    "classification_threshold": 0.5,
+    "segmentation_threshold": 0.5,
+    "test_data_used": false,
+    "test_evaluation_performed": false
+}

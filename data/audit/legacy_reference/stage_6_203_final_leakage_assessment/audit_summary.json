@@ -1,0 +1,41 @@
+{
+  "stage": "6.203",
+  "test_involved_duplicate_groups": 29,
+  "train_test_groups": 22,
+  "validation_test_groups": 7,
+  "exact_pixel_test_involved_groups": 18,
+  "high_confidence_visual_candidates": 8,
+  "probable_visual_candidates": 2,
+  "uncertain_visual_candidates": 1,
+  "exact_train_side_counterpart_images": 14,
+  "primary_lineage": [
+    "6.8",
+    "6.12",
+    "6.33",
+    "6.75",
+    "6.109",
+    "6.129"
+  ],
+  "sampler_replay_stages": [
+    "6.12",
+    "6.33",
+    "6.75",
+    "6.109",
+    "6.129"
+  ],
+  "reconstructed_sampler_presentations": 371,
+  "stage_6_8_exact_counterpart_membership": 2,
+  "stage_6_8_exact_sample_exposure": "UNKNOWN",
+  "stage_6_74_separate_branch_included_in_total": false,
+  "test_split_loaded_in_stage_6_129_script": false,
+  "patient_or_exam_identity_established": false,
+  "patient_level_leakage_assessed": false,
+  "metric_inflation_quantified": false,
+  "test_predictions_used": false,
+  "retraining_performed": false,
+  "source_modified": false,
+  "splits_modified": false,
+  "labels_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

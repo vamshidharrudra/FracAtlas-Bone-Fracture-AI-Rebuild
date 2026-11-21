@@ -1,0 +1,22 @@
+{
+    "stage": "31D",
+    "version": "localization_mask_integrity_v1",
+    "status": "PASS",
+    "combined_mask_records": 3316,
+    "instance_mask_records": 748,
+    "expected_development_images": 3316,
+    "verified_images": 3316,
+    "verified_source_sha256": 3316,
+    "verified_combined_mask_sha256": 3316,
+    "binary_combined_masks": 3316,
+    "exact_instance_union_matches": 3316,
+    "expected_exact_union_matches": 3316,
+    "issues_total": 0,
+    "issue_distribution": {},
+    "test_data_used": false,
+    "test_annotations_processed": false,
+    "original_dataset_modified": false,
+    "frozen_splits_modified": false,
+    "training_performed": false,
+    "output_directory": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\audit\\localization_mask_integrity_v1"
+}

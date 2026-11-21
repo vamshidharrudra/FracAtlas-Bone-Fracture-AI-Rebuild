@@ -1,0 +1,164 @@
+{
+  "status": "COMPLETED",
+  "experiment": "rf_patch_localizer_v3_full_validation",
+  "validation_images": 586,
+  "positive_images": 103,
+  "negative_images": 483,
+  "evaluated_pixels": 17735616,
+  "positive_pixels": 15089,
+  "negative_pixels": 17720527,
+  "pixel_roc_auc": 0.9668990019111809,
+  "pixel_average_precision": 0.059512848756293264,
+  "threshold_metrics": [
+    {
+      "threshold": 0.25,
+      "precision": 0.004366520035496004,
+      "recall": 0.973092981642256,
+      "f1": 0.008694027718689613,
+      "dice": 0.008694027718689613,
+      "iou": 0.004365992890951574,
+      "specificity": 0.811069445056572,
+      "tp": 14683,
+      "fp": 3347949,
+      "fn": 406,
+      "tn": 14372578
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.011784409545950562,
+      "recall": 0.8230499039035059,
+      "f1": 0.02323612479290212,
+      "dice": 0.02323612479290212,
+      "iou": 0.011754628402680498,
+      "specificity": 0.9412302467076741,
+      "tp": 12419,
+      "fp": 1041431,
+      "fn": 2670,
+      "tn": 16679096
+    },
+    {
+      "threshold": 0.75,
+      "precision": 0.05177999450901437,
+      "recall": 0.3749751474584134,
+      "f1": 0.09099462041348033,
+      "dice": 0.09099462041348033,
+      "iou": 0.04766598427982915,
+      "specificity": 0.9941529955627166,
+      "tp": 5658,
+      "fp": 103612,
+      "fn": 9431,
+      "tn": 17616915
+    },
+    {
+      "threshold": 0.9,
+      "precision": 0.1799752781211372,
+      "recall": 0.04824706740009278,
+      "f1": 0.07609490958503189,
+      "dice": 0.07609490958503189,
+      "iou": 0.03955231989568619,
+      "specificity": 0.9998128159506768,
+      "tp": 728,
+      "fp": 3317,
+      "fn": 14361,
+      "tn": 17717210
+    }
+  ],
+  "topk_positive_image_metrics": {
+    "0.01": {
+      "positive_images": 103,
+      "mean_precision": 0.17392343209921138,
+      "mean_recall": 0.3800347105233039,
+      "mean_dice": 0.21669338644509287,
+      "pooled_precision": 0.1747844550250933,
+      "pooled_recall": 0.3600636225064617,
+      "pooled_dice": 0.23533233708011175
+    },
+    "0.02": {
+      "positive_images": 103,
+      "mean_precision": 0.12427373641101334,
+      "mean_recall": 0.5258973574867981,
+      "mean_dice": 0.186135204441993,
+      "pooled_precision": 0.12470197822024615,
+      "pooled_recall": 0.5130227317913711,
+      "pooled_dice": 0.20063500291582972
+    },
+    "0.05": {
+      "positive_images": 103,
+      "mean_precision": 0.0712873627372938,
+      "mean_recall": 0.7368264416476844,
+      "mean_dice": 0.12422350778383057,
+      "pooled_precision": 0.07140324753598525,
+      "pooled_recall": 0.7341109417456425,
+      "pooled_dice": 0.13014768948784528
+    }
+  },
+  "mean_probability_gap_positive_images": 0.5577642896294015,
+  "positive_images_with_higher_inside_probability": 103,
+  "v2_full_validation_comparison": {
+    "pixel_roc_auc": {
+      "V2": 0.9608285767869773,
+      "V3": 0.9668990019111809
+    },
+    "pixel_average_precision": {
+      "V2": 0.03432588319950445,
+      "V3": 0.059512848756293264
+    },
+    "dice_at_0_50": {
+      "V2": 0.014517972638912604,
+      "V3": 0.02323612479290212
+    },
+    "iou_at_0_50": {
+      "V2": 0.0073120644955968215,
+      "V3": 0.011754628402680498
+    },
+    "topk_mean_dice": {
+      "0.01": {
+        "V2": 0.18390311824676814,
+        "V3": 0.21669338644509287
+      },
+      "0.02": {
+        "V2": 0.16558492527466565,
+        "V3": 0.186135204441993
+      },
+      "0.05": {
+        "V2": 0.12025960885209225,
+        "V3": 0.12422350778383057
+      }
+    },
+    "topk_mean_precision": {
+      "0.01": {
+        "V2": 0.14568883277365652,
+        "V3": 0.17392343209921138
+      },
+      "0.02": {
+        "V2": 0.10937071025008444,
+        "V3": 0.12427373641101334
+      },
+      "0.05": {
+        "V2": 0.06884151405231845,
+        "V3": 0.0712873627372938
+      }
+    },
+    "topk_mean_recall": {
+      "0.01": {
+        "V2": 0.3353863330614621,
+        "V3": 0.3800347105233039
+      },
+      "0.02": {
+        "V2": 0.48585040309707217,
+        "V3": 0.5258973574867981
+      },
+      "0.05": {
+        "V2": 0.7250150108053338,
+        "V3": 0.7368264416476844
+      }
+    }
+  },
+  "model_sha256": "322339e3353c6203886e2c928d870f83682465bc32e4c8ef1387d837e7573dc6",
+  "model_retrained": false,
+  "test_data_accessed": false,
+  "v2_model_modified": false,
+  "image_level_rf_modified": false,
+  "probability_maps": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\rf_patch_localizer_v3_hard_negative_20261113_211429_340453\\full_validation_20261113_211939_505687\\v3_validation_probability_maps.npz",
+  "created_utc": "2026-11-13T15:53:27.372985+00:00"
+}

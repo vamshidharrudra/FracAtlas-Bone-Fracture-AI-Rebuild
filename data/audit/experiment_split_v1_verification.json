@@ -1,0 +1,107 @@
+{
+  "status": "VERIFIED",
+  "policy_id": "FRACATLAS_COHORT_V1",
+  "source_images": 4083,
+  "candidate_images": 3900,
+  "candidate_labels": {
+    "0": 3217,
+    "1": 683
+  },
+  "held_images": 183,
+  "held_labels": {
+    "0": 147,
+    "1": 36
+  },
+  "split_counts": {
+    "train": 2730,
+    "valid": 586,
+    "test": 584
+  },
+  "split_label_counts": {
+    "train": {
+      "0": 2252,
+      "1": 478
+    },
+    "valid": {
+      "0": 483,
+      "1": 103
+    },
+    "test": {
+      "0": 482,
+      "1": 102
+    }
+  },
+  "split_overlap": {
+    "train_valid": 0,
+    "train_test": 0,
+    "valid_test": 0
+  },
+  "deterministic_reproduction": {
+    "reproducible": true,
+    "seed": 42,
+    "ratios": {
+      "train": 0.7,
+      "valid": 0.15,
+      "test": 0.15
+    },
+    "assignment_method": "SHA256_RANK",
+    "allocation_method": "LARGEST_REMAINDER",
+    "class_allocations": {
+      "0": {
+        "total": 3217,
+        "train": 2252,
+        "valid": 483,
+        "test": 482
+      },
+      "1": {
+        "total": 683,
+        "train": 478,
+        "valid": 103,
+        "test": 102
+      }
+    }
+  },
+  "physical_candidate_hash_verification": {
+    "verified_count": 3900,
+    "class_hash_counts": {
+      "0": 3217,
+      "1": 683
+    },
+    "all_candidate_hashes_match": true
+  },
+  "source_input_provenance": {
+    "governance_manifest": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\governance_manifest.csv",
+      "expected_sha256": "0bd005676b200d494810da0724c11490296401956a7173d9ee7a67717c0e9412",
+      "actual_sha256": "0bd005676b200d494810da0724c11490296401956a7173d9ee7a67717c0e9412",
+      "matches": true
+    },
+    "group_feasibility_v2": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\experiment_group_feasibility_v2.csv",
+      "expected_sha256": "a43e9f455c2a85de500e7e5a2633250b24966c58df1326f9619921f428b94458",
+      "actual_sha256": "a43e9f455c2a85de500e7e5a2633250b24966c58df1326f9619921f428b94458",
+      "matches": true
+    }
+  },
+  "held_image_verification": {
+    "held_image_count": 183,
+    "held_images_in_model_splits": 0,
+    "all_held_split_fields_are_blank": true,
+    "candidate_membership_assignments_valid": true
+  },
+  "candidate_and_hold_union_validated": true,
+  "candidate_and_hold_overlap": false,
+  "split_union_equals_candidate": true,
+  "training_performed": false,
+  "training_authorized": false,
+  "source_images_modified": false,
+  "historical_splits_modified": false,
+  "legacy_audit_evidence_modified": false,
+  "patient_or_exam_independence_established": false,
+  "limitations": [
+    "Image-similarity group separation does not establish patient-level or examination-level independence.",
+    "No patient or examination identifiers have been established in the audited source metadata.",
+    "The 183 held images remain outside all experiment splits.",
+    "This verification does not establish clinical clearance or authorize model training."
+  ]
+}

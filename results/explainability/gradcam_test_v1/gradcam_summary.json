@@ -1,0 +1,74 @@
+{
+  "status": "COMPLETED",
+  "analysis_name": "gradcam_test_v1",
+  "created_utc": "2026-11-09T15:07:36.367900+00:00",
+  "model": {
+    "run_name": "mobilenet_frozen_full_v1",
+    "model_name": "mobilenet_v3_small",
+    "best_epoch": 10,
+    "target_layer": "model.features[-1]",
+    "checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5"
+  },
+  "threshold": 0.4665113687515259,
+  "source": {
+    "test_prediction_file": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\test_evaluation\\final_test_v1\\test_predictions.csv",
+    "test_csv": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\split_v1_test.csv",
+    "test_csv_sha256": "f10e6ae688aa067cac7af05b5fcbce30caab301337f4929bd43c29324d503c82"
+  },
+  "method": {
+    "name": "Grad-CAM",
+    "target_score": "Positive-class raw logit for the fracture class.",
+    "feature_layer": "Final spatial feature block: model.features[-1].",
+    "preprocessing": "Existing FracAtlasDataset preprocessing: RGB conversion, aspect-ratio-preserving resize, square padding to 224x224, ImageNet normalization.",
+    "augmentation": "None",
+    "heatmap_normalization": "Each heatmap independently normalized to [0, 1]."
+  },
+  "case_selection": {
+    "categories": [
+      "TN",
+      "FP",
+      "FN",
+      "TP"
+    ],
+    "examples_per_category": 2,
+    "selection_method": "One case nearest to the fixed threshold and one case farthest from the fixed threshold per category.",
+    "full_test_category_counts": {
+      "TN": 410,
+      "FP": 72,
+      "FN": 33,
+      "TP": 69
+    },
+    "selected_case_count": 8
+  },
+  "limitations": [
+    "Grad-CAM highlights spatial features associated with the model output; it does not establish clinical causation.",
+    "Heatmap intensity is not a probability or calibrated confidence score.",
+    "Visual explanations do not replace radiologist review.",
+    "Representative examples are not a statistical evaluation."
+  ],
+  "classification_metrics_recomputed": false,
+  "classification_threshold_changed": false,
+  "model_selection_changed": false,
+  "model_training_performed": false,
+  "outputs": [
+    "gradcam_contact_sheet.png",
+    "gradcam_case_manifest.csv",
+    "gradcam_summary.json",
+    "01_TN_img0001923_gradcam.png",
+    "02_TN_img0001651_gradcam.png",
+    "03_FP_img0000431_gradcam.png",
+    "04_FP_img0000020_gradcam.png",
+    "05_FN_img0001364_gradcam.png",
+    "06_FN_img0003341_gradcam.png",
+    "07_TP_img0002547_gradcam.png",
+    "08_TP_img0002405_gradcam.png",
+    "01_TN_img0001923_overlay.png",
+    "02_TN_img0001651_overlay.png",
+    "03_FP_img0000431_overlay.png",
+    "04_FP_img0000020_overlay.png",
+    "05_FN_img0001364_overlay.png",
+    "06_FN_img0003341_overlay.png",
+    "07_TP_img0002547_overlay.png",
+    "08_TP_img0002405_overlay.png"
+  ]
+}

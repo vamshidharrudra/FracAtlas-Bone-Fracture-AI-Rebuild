@@ -1,0 +1,7 @@
+﻿split,fractured,count
+train,0,2247
+train,1,471
+valid,0,470
+valid,1,99
+test,0,471
+test,1,98

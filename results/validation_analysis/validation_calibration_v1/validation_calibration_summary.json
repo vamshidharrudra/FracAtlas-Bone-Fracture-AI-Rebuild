@@ -1,0 +1,202 @@
+{
+  "status": "COMPLETED",
+  "analysis_name": "validation_calibration_v1",
+  "created_utc": "2026-11-09T14:46:31.992380+00:00",
+  "python_version": "3.14.6",
+  "pytorch_version": "2.13.0+cpu",
+  "device": "cpu",
+  "validation_csv": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\split_v1_valid.csv",
+  "validation_csv_sha256": "158011e9c1903a45ab9fb6decf8134201a15bec30646235be4b75fad090f39d1",
+  "validation_sample_count": 586,
+  "validation_positive_count": 103,
+  "validation_negative_count": 483,
+  "image_size": 224,
+  "batch_size": 8,
+  "models": [
+    {
+      "run_name": "mobilenet_frozen_full_v1",
+      "model_name": "mobilenet_v3_small",
+      "best_epoch": 10,
+      "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_frozen_full_v1\\best_checkpoint.pt",
+      "checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5",
+      "validation_sample_count": 586,
+      "validation_positive_count": 103,
+      "validation_negative_count": 483,
+      "validation_metrics_threshold_independent": {
+        "roc_auc": 0.9117168184285113,
+        "average_precision": 0.7231341807005411
+      },
+      "threshold_calibration": {
+        "metrics_at_threshold_0_5": {
+          "threshold": 0.5,
+          "accuracy": 0.8668941979522184,
+          "balanced_accuracy": 0.8390520412470602,
+          "precision": 0.5899280575539568,
+          "sensitivity": 0.7961165048543689,
+          "specificity": 0.8819875776397516,
+          "f1": 0.6776859504132231,
+          "youden_j": 0.6781040824941205,
+          "true_negative": 426,
+          "false_positive": 57,
+          "false_negative": 21,
+          "true_positive": 82
+        },
+        "selected_threshold": 0.4665113687515259,
+        "metrics_at_selected_threshold": {
+          "run_name": "mobilenet_frozen_full_v1",
+          "threshold": 0.4665113687515259,
+          "accuracy": 0.863481228668942,
+          "balanced_accuracy": 0.8484391646063237,
+          "precision": 0.5782312925170068,
+          "sensitivity": 0.8252427184466019,
+          "specificity": 0.8716356107660456,
+          "f1": 0.6799999999999999,
+          "youden_j": 0.6968783292126475,
+          "true_negative": 421,
+          "false_positive": 62,
+          "false_negative": 18,
+          "true_positive": 85
+        },
+        "threshold_candidates_tested": 587,
+        "selection_criterion": "Maximum validation balanced accuracy (equivalent to maximum Youden's J).",
+        "tie_breaking": "Closest threshold to 0.5; if still tied, choose the higher threshold."
+      }
+    },
+    {
+      "run_name": "resnet18_frozen_full_v1",
+      "model_name": "resnet18",
+      "best_epoch": 13,
+      "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\resnet18_frozen_full_v1\\best_checkpoint.pt",
+      "checkpoint_sha256": "f80b7312eeee7b5c4c57e100899ce3f1cc3d056be01be3e2baea7fa51372769d",
+      "validation_sample_count": 586,
+      "validation_positive_count": 103,
+      "validation_negative_count": 483,
+      "validation_metrics_threshold_independent": {
+        "roc_auc": 0.8716758125791473,
+        "average_precision": 0.6378635408769805
+      },
+      "threshold_calibration": {
+        "metrics_at_threshold_0_5": {
+          "threshold": 0.5,
+          "accuracy": 0.7440273037542662,
+          "balanced_accuracy": 0.7759753964903817,
+          "precision": 0.391705069124424,
+          "sensitivity": 0.8252427184466019,
+          "specificity": 0.7267080745341615,
+          "f1": 0.53125,
+          "youden_j": 0.5519507929807634,
+          "true_negative": 351,
+          "false_positive": 132,
+          "false_negative": 18,
+          "true_positive": 85
+        },
+        "selected_threshold": 0.4888932406902313,
+        "metrics_at_selected_threshold": {
+          "run_name": "resnet18_frozen_full_v1",
+          "threshold": 0.4888932406902313,
+          "accuracy": 0.7491467576791809,
+          "balanced_accuracy": 0.7943576755311664,
+          "precision": 0.4009009009009009,
+          "sensitivity": 0.8640776699029126,
+          "specificity": 0.7246376811594203,
+          "f1": 0.5476923076923077,
+          "youden_j": 0.5887153510623329,
+          "true_negative": 350,
+          "false_positive": 133,
+          "false_negative": 14,
+          "true_positive": 89
+        },
+        "threshold_candidates_tested": 587,
+        "selection_criterion": "Maximum validation balanced accuracy (equivalent to maximum Youden's J).",
+        "tie_breaking": "Closest threshold to 0.5; if still tied, choose the higher threshold."
+      }
+    },
+    {
+      "run_name": "mobilenet_finetuned_full_v1",
+      "model_name": "mobilenet_v3_small",
+      "best_epoch": 7,
+      "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_finetuned_full_v1\\best_checkpoint.pt",
+      "checkpoint_sha256": "412686f5c403b3687025b423c0655743ceec3ab93a820809f3e6fa3068b86a30",
+      "validation_sample_count": 586,
+      "validation_positive_count": 103,
+      "validation_negative_count": 483,
+      "validation_metrics_threshold_independent": {
+        "roc_auc": 0.9069328026694004,
+        "average_precision": 0.7402556801108089
+      },
+      "threshold_calibration": {
+        "metrics_at_threshold_0_5": {
+          "threshold": 0.5,
+          "accuracy": 0.7013651877133106,
+          "balanced_accuracy": 0.7959255462421355,
+          "precision": 0.36466165413533835,
+          "sensitivity": 0.941747572815534,
+          "specificity": 0.650103519668737,
+          "f1": 0.5257452574525746,
+          "youden_j": 0.591851092484271,
+          "true_negative": 314,
+          "false_positive": 169,
+          "false_negative": 6,
+          "true_positive": 97
+        },
+        "selected_threshold": 0.8294894099235535,
+        "metrics_at_selected_threshold": {
+          "run_name": "mobilenet_finetuned_full_v1",
+          "threshold": 0.8294894099235535,
+          "accuracy": 0.8395904436860068,
+          "balanced_accuracy": 0.8492230999618082,
+          "precision": 0.5266272189349113,
+          "sensitivity": 0.8640776699029126,
+          "specificity": 0.8343685300207039,
+          "f1": 0.6544117647058825,
+          "youden_j": 0.6984461999236165,
+          "true_negative": 403,
+          "false_positive": 80,
+          "false_negative": 14,
+          "true_positive": 89
+        },
+        "threshold_candidates_tested": 588,
+        "selection_criterion": "Maximum validation balanced accuracy (equivalent to maximum Youden's J).",
+        "tie_breaking": "Closest threshold to 0.5; if still tied, choose the higher threshold."
+      }
+    }
+  ],
+  "ranking_by_validation_roc_auc_then_ap": [
+    {
+      "rank": 1,
+      "run_name": "mobilenet_frozen_full_v1",
+      "model_name": "mobilenet_v3_small",
+      "validation_roc_auc": 0.9117168184285113,
+      "validation_average_precision": 0.7231341807005411
+    },
+    {
+      "rank": 2,
+      "run_name": "mobilenet_finetuned_full_v1",
+      "model_name": "mobilenet_v3_small",
+      "validation_roc_auc": 0.9069328026694004,
+      "validation_average_precision": 0.7402556801108089
+    },
+    {
+      "rank": 3,
+      "run_name": "resnet18_frozen_full_v1",
+      "model_name": "resnet18",
+      "validation_roc_auc": 0.8716758125791473,
+      "validation_average_precision": 0.6378635408769805
+    }
+  ],
+  "selection_policy": {
+    "primary_model_ranking_metric": "Validation ROC-AUC",
+    "secondary_model_ranking_metric": "Validation Average Precision",
+    "threshold_criterion": "Maximize validation balanced accuracy (equivalent to maximizing Youden's J).",
+    "threshold_tie_break": "Choose threshold closest to 0.5; if still tied, choose the higher threshold.",
+    "important_limitation": "Threshold metrics are calculated on the same validation set used to select the threshold. They are calibration results and may be optimistic. They are not independent estimates of generalization."
+  },
+  "test_data_loaded": false,
+  "test_evaluation_performed": false,
+  "output_files": [
+    "validation_predictions.csv",
+    "validation_model_comparison.csv",
+    "threshold_sweep.csv",
+    "validation_calibration_summary.json"
+  ]
+}

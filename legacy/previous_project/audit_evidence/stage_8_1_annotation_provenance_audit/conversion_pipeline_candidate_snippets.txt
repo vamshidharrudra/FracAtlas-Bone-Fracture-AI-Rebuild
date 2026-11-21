@@ -1,0 +1,7499 @@
+FILE: app\app.py
+SECTION: FILE_CONTENT
+LINE: 137
+TEXT: def create_overlay(image, heatmap):
+
+FILE: app\app.py
+SECTION: FILE_CONTENT
+LINE: 138
+TEXT:     image_array = np.asarray(image.convert("RGB")).astype(np.float32) / 255.0
+
+FILE: app\app.py
+SECTION: FILE_CONTENT
+LINE: 139
+TEXT:     heat_rgb = plt.get_cmap("jet")(heatmap)[..., :3]
+
+FILE: app\app.py
+SECTION: FILE_CONTENT
+LINE: 189
+TEXT:                 Image.open(io.BytesIO(uploaded.getvalue()))
+
+FILE: app\app.py
+SECTION: FILE_CONTENT
+LINE: 190
+TEXT:             ).convert("RGB")
+
+FILE: app\app.py
+SECTION: FILE_CONTENT
+LINE: 191
+TEXT: 
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 12
+TEXT: ROOT = Path(__file__).resolve().parents[1]
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 13
+TEXT: CHECKPOINT = ROOT / "experiments" / "stage_6_6_unet_segmentation" / "best_validation_checkpoint.pt"
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 14
+TEXT: MANIFESTS = [
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 116
+TEXT: st.set_page_config(
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 117
+TEXT:     page_title="FracAtlas Pixel Segmentation",
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 118
+TEXT:     page_icon="🦴",
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 120
+TEXT: )
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 121
+TEXT: st.title("FracAtlas | Pixel-Level Segmentation")
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 122
+TEXT: st.write(
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 123
+TEXT:     "The dataset label and the segmentation model output are shown separately."
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 124
+TEXT: )
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 126
+TEXT:     "Research prototype only. The best validation Dice was approximately 0.156. "
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 127
+TEXT:     "The segmentation can be wrong and must not be used for medical decisions."
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 128
+TEXT: )
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 166
+TEXT:         with Image.open(io.BytesIO(raw_bytes)) as src:
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 167
+TEXT:             original = ImageOps.exif_transpose(src).convert("RGB")
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 168
+TEXT: 
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 177
+TEXT:                 "This is the existing FracAtlas label for an exact file-hash match. "
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 178
+TEXT:                 "It is not the segmentation model's prediction."
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 179
+TEXT:             )
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 213
+TEXT: 
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 214
+TEXT:         st.subheader("Segmentation results")
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 215
+TEXT:         c1, c2, c3 = st.columns(3)
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 225
+TEXT:             "Selected pixel area is not the probability of fracture. "
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 226
+TEXT:             "The segmentation model can select pixels on non-fractured images."
+
+FILE: app\streamlit_app.py
+SECTION: FILE_CONTENT
+LINE: 227
+TEXT:         )
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 10
+TEXT: from PIL import Image, ImageFile
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 11
+TEXT: from torchvision.models.segmentation import deeplabv3_mobilenet_v3_large
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 12
+TEXT: 
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 22
+TEXT:     / "experiments"
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 23
+TEXT:     / "stage_6_33_controlled_segmentation_run2"
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 24
+TEXT:     / "best_validation_checkpoint.pt"
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 79
+TEXT:         <div class="hero-subtitle">
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 80
+TEXT:             Research dashboard · Image segmentation · Model inference
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 81
+TEXT:         </div>
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 174
+TEXT: def prepare_image(image):
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 175
+TEXT:     image = image.convert("RGB")
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 176
+TEXT:     original_size = image.size
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 220
+TEXT: def make_overlay(image, mask, opacity):
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 221
+TEXT:     base = np.asarray(image.convert("RGB"), dtype=np.float32)
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 222
+TEXT: 
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 272
+TEXT: Backbone: MobileNetV3-Large
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 273
+TEXT: Checkpoint: stage_6_33_controlled_segmentation_run2
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 274
+TEXT: Input resolution: 256 x 256
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 277
+TEXT: INFERENCE SETTINGS
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 278
+TEXT: Segmentation threshold: {threshold:.2f}
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 279
+TEXT: Overlay opacity: {opacity:.2f}
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 287
+TEXT: The highlighted area is the proportion of image pixels selected
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 288
+TEXT: by the current segmentation threshold. It is not a measure of
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 289
+TEXT: fracture severity, diagnostic confidence, or clinical risk.
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 311
+TEXT:     threshold = st.slider(
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 312
+TEXT:         "Segmentation threshold",
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 313
+TEXT:         min_value=0.05,
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 359
+TEXT: if uploaded_file is None:
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 360
+TEXT:     st.info("Upload an X-ray to display image information and segmentation results.")
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 361
+TEXT: 
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 406
+TEXT: try:
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 407
+TEXT:     with st.spinner("Loading model and generating segmentation..."):
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 408
+TEXT:         model = load_model()
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 461
+TEXT: st.divider()
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 462
+TEXT: st.subheader("3. Segmentation summary")
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 463
+TEXT: 
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 496
+TEXT: st.divider()
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 497
+TEXT: st.subheader("4. Inspect segmentation")
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 498
+TEXT: 
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 515
+TEXT:     st.caption(
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 516
+TEXT:         "Red pixels are selected by the current segmentation threshold."
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 517
+TEXT:     )
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 519
+TEXT: with tab_mask:
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 520
+TEXT:     st.markdown("**Binary segmentation mask**")
+
+FILE: app.py
+SECTION: FILE_CONTENT
+LINE: 521
+TEXT:     st.image(mask_image, use_container_width=True)
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 6
+TEXT: from PIL import Image, ImageFile
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 7
+TEXT: from torchvision.models.segmentation import deeplabv3_mobilenet_v3_large
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 8
+TEXT: 
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 9
+TEXT: ROOT = Path(__file__).resolve().parent
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 10
+TEXT: CHECKPOINT = ROOT / "experiments" / "stage_6_33_controlled_segmentation_run2" / "best_validation_checkpoint.pt"
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 11
+TEXT: MEAN = torch.tensor([0.485, 0.456, 0.406]).view(1, 3, 1, 1)
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 15
+TEXT: st.set_page_config(page_title="FracAtlas Research Demo", layout="wide")
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 16
+TEXT: st.title("Fracture Segmentation â€” Research Demo")
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 17
+TEXT: st.warning("Experimental research prototype only. Not clinically validated. Do not use for diagnosis or treatment decisions.")
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 39
+TEXT: def preprocess(image):
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 40
+TEXT:     image = image.convert("RGB").resize((256, 256), Image.Resampling.BILINEAR)
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 41
+TEXT:     arr = np.asarray(image, dtype=np.float32) / 255.0
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 45
+TEXT: def make_overlay(image, probability, threshold, opacity=0.45):
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 46
+TEXT:     image = image.convert("RGB")
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 47
+TEXT:     w, h = image.size
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 72
+TEXT:         with Image.open(io.BytesIO(uploaded_bytes)) as opened_image:
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 73
+TEXT:             image = opened_image.convert("RGB")
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 74
+TEXT:         with st.spinner("Running segmentation..."):
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 75
+TEXT:             model = load_model()
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 100
+TEXT:             data=_image_bytes(overlay, "PNG"),
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 101
+TEXT:             file_name="segmentation_overlay.png",
+
+FILE: app_ui_backup.py
+SECTION: FILE_CONTENT
+LINE: 102
+TEXT:             mime="image/png",
+
+FILE: dataset\FracAtlas\Annotations\YOLO\labels.txt
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: fractured
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 5
+TEXT: # os.makedirs("data", exist_ok=True)
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 6
+TEXT: # !wget "https://github.com/pylabelalpha/notebook/blob/main/BCCD_coco.zip?raw=true" -O data/BCCD_coco.zip
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 7
+TEXT: # with zipfile.ZipFile("data/BCCD_coco.zip", 'r') as zip_ref:
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 8
+TEXT: #    zip_ref.extractall("data")
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 9
+TEXT: 
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 10
+TEXT: #Specify path to the coco.json file
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 11
+TEXT: path_to_annotations = "/content/data/COCO mask annotaion -Fractured-.json"
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 12
+TEXT: #Specify the path to the images (if they are in a different folder than the annotations)
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 13
+TEXT: path_to_images = ""
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 15
+TEXT: #Import the dataset into the pylable schema 
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 16
+TEXT: dataset = importer.ImportCoco(path_to_annotations, path_to_images=path_to_images, name="BCCD_coco")
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_4
+LINE: 17
+TEXT: dataset.df.head(5)
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_6
+LINE: 4
+TEXT: print(f"Class counts:\n{dataset.analyze.class_counts}")
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_6
+LINE: 5
+TEXT: print(f"Path to annotations:\n{dataset.path_to_annotations}")
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_10
+LINE: 1
+TEXT: dataset.path_to_annotations = "data/yolo"
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_10
+LINE: 2
+TEXT: dataset.export.ExportToYoloV5()[0]
+
+FILE: dataset\FracAtlas\Utilities\coco2yolo.ipynb
+SECTION: NOTEBOOK_CELL_11
+LINE: 1
+TEXT: !zip -r /content/YOLO.zip /content/training
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 1
+TEXT: import os
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 2
+TEXT: import xml.etree.ElementTree as ET
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 3
+TEXT: 
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 4
+TEXT: # Define the path of YOLO folder and PASCAL VOC folder
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 5
+TEXT: yolo_path = 'YOLO'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 6
+TEXT: pascal_path = 'PASCAL VOC'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 7
+TEXT: 
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 8
+TEXT: # Read the classes from the classes.txt file
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 9
+TEXT: with open(os.path.join(yolo_path, 'classes.txt'), 'r') as f:
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 10
+TEXT:     classes = f.read().splitlines()
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 11
+TEXT: 
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 12
+TEXT: # Create the PASCAL VOC folder structure
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 13
+TEXT: if not os.path.exists(pascal_path):
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 14
+TEXT:     os.makedirs(os.path.join(pascal_path, 'Annotations'))
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 15
+TEXT: 
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 16
+TEXT: # Convert each YOLO annotation file to PASCAL VOC format
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 17
+TEXT: for file_name in os.listdir(os.path.join(yolo_path, 'Annotations')):
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 18
+TEXT:     # Read the YOLO annotation file
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 19
+TEXT:     with open(os.path.join(yolo_path, 'Annotations', file_name), 'r') as f:
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 20
+TEXT:         lines = f.read().splitlines()
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 21
+TEXT: 
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 22
+TEXT:     # Create the PASCAL VOC annotation file
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 23
+TEXT:     annotation = ET.Element('annotation')
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 24
+TEXT:     ET.SubElement(annotation, 'folder').text = 'JPEGImages'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 25
+TEXT:     ET.SubElement(annotation, 'filename').text = file_name[:-4] + '.jpg'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 26
+TEXT:     ET.SubElement(annotation, 'source').text = 'unknown'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 27
+TEXT:     size = ET.SubElement(annotation, 'size')
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 28
+TEXT:     ET.SubElement(size, 'width').text = '0'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 30
+TEXT:     ET.SubElement(size, 'depth').text = '3'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 31
+TEXT:     ET.SubElement(annotation, 'segmented').text = '0'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 32
+TEXT: 
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 33
+TEXT:     # Add object annotation for each object in the YOLO annotation file
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 34
+TEXT:     for line in lines:
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 36
+TEXT:         class_name = classes[int(class_id)]
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 37
+TEXT:         object_annotation = ET.SubElement(annotation, 'object')
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 38
+TEXT:         ET.SubElement(object_annotation, 'name').text = class_name
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 39
+TEXT:         ET.SubElement(object_annotation, 'pose').text = 'Unspecified'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 40
+TEXT:         ET.SubElement(object_annotation, 'truncated').text = '0'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 41
+TEXT:         ET.SubElement(object_annotation, 'difficult').text = '0'
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 42
+TEXT:         bndbox = ET.SubElement(object_annotation, 'bndbox')
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 43
+TEXT:         xmin = x_center - width/2
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 46
+TEXT:         ymax = y_center + height/2
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 47
+TEXT:         ET.SubElement(bndbox, 'xmin').text = str(int(xmin))
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 48
+TEXT:         ET.SubElement(bndbox, 'ymin').text = str(int(ymin))
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 49
+TEXT:         ET.SubElement(bndbox, 'xmax').text = str(int(xmax))
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 50
+TEXT:         ET.SubElement(bndbox, 'ymax').text = str(int(ymax))
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 51
+TEXT: 
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 52
+TEXT:     # Save the PASCAL VOC annotation file
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 53
+TEXT:     tree = ET.ElementTree(annotation)
+
+FILE: dataset\FracAtlas\Utilities\yolo2voc.ipynb
+SECTION: NOTEBOOK_CELL_0
+LINE: 54
+TEXT:     tree.write(os.path.join(pascal_path, 'Annotations', file_name[:-4] + '.xml'))
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: from __future__ import annotations
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 14
+TEXT: from PIL import Image
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 15
+TEXT: from torchvision.models.segmentation import deeplabv3_mobilenet_v3_large
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 16
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 70
+TEXT:     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 71
+TEXT:         config = json.load(f)
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 72
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 94
+TEXT:     if state["classifier.4.weight"].shape[0] != 1:
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 95
+TEXT:         raise ValueError("Expected one segmentation output channel.")
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 96
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 116
+TEXT:     with Image.open(image_path) as source:
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 117
+TEXT:         original = source.convert("RGB")
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 118
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 148
+TEXT:         if not isinstance(output, dict) or "out" not in output:
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 149
+TEXT:             raise RuntimeError("Model did not return segmentation logits.")
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 150
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 219
+TEXT:     parser = argparse.ArgumentParser(
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 220
+TEXT:         description="FracAtlas Stage 6.109 fracture segmentation inference"
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 221
+TEXT:     )
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 265
+TEXT:     print("=" * 68)
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 266
+TEXT:     print("FRACATLAS FRACTURE SEGMENTATION INFERENCE")
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 267
+TEXT:     print("=" * 68)
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 362
+TEXT:     ) as f:
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 363
+TEXT:         json.dump(manifest, f, indent=2)
+
+FILE: deployment\stage_6_117_inference_package\inference.py
+SECTION: FILE_CONTENT
+LINE: 364
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 5
+TEXT: - Architecture: DeepLabV3 MobileNetV3-Large
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 6
+TEXT: - Task: fracture-region segmentation
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 7
+TEXT: - Input: RGB image
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 40
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 41
+TEXT: - masks/: binary segmentation masks
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 42
+TEXT: - overlays/: red-highlighted segmentation overlays
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 43
+TEXT: - predictions.csv: per-image prediction statistics and output paths
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 48
+TEXT: 
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 49
+TEXT: This is a research segmentation model, not a clinically validated
+
+FILE: deployment\stage_6_117_inference_package\README.md
+SECTION: FILE_CONTENT
+LINE: 50
+TEXT: diagnostic device. A predicted region is not proof of a fracture.
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 17
+TEXT: from PIL import Image
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 18
+TEXT: from torchvision.models.segmentation import deeplabv3_mobilenet_v3_large
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 19
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 22
+TEXT: # FRACATLAS AI — STAGE 6.121
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 23
+TEXT: # LOCAL FRACTURE REGION SEGMENTATION APPLICATION
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 24
+TEXT: # ============================================================
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 127
+TEXT:     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 128
+TEXT:         config = json.load(f)
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 129
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 160
+TEXT:     if "classifier.4.weight" not in state:
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 161
+TEXT:         raise KeyError("Expected segmentation classifier is missing.")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 162
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 163
+TEXT:     if state["classifier.4.weight"].shape[0] != 1:
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 164
+TEXT:         raise ValueError("Expected one segmentation output channel.")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 165
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 189
+TEXT: def preprocess_image(image: Image.Image, config):
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 190
+TEXT:     original = image.convert("RGB")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 191
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 237
+TEXT:         if not isinstance(output, dict) or "out" not in output:
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 238
+TEXT:             raise RuntimeError("Invalid segmentation model output.")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 239
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 288
+TEXT:     image = np.asarray(
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 289
+TEXT:         original.convert("RGB")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 290
+TEXT:     ).copy()
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 333
+TEXT:             with Image.open(uploaded_file) as source:
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 334
+TEXT:                 original = source.convert("RGB")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 335
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 452
+TEXT:             "failures.json",
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 453
+TEXT:             json.dumps(failures, indent=2),
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 454
+TEXT:         )
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 464
+TEXT: st.title("🦴 FracAtlas AI")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 465
+TEXT: st.subheader("Bone fracture-region segmentation")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 466
+TEXT: 
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 468
+TEXT:     "Upload X-ray images to generate model-predicted "
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 469
+TEXT:     "segmentation masks and visual overlays."
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 470
+TEXT: )
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 516
+TEXT:     if st.button(
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 517
+TEXT:         "Run fracture segmentation",
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 518
+TEXT:         type="primary",
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 580
+TEXT:                 with right:
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 581
+TEXT:                     st.markdown("**Predicted segmentation overlay**")
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 582
+TEXT:                     st.image(
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 631
+TEXT:                 data=zip_data,
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 632
+TEXT:                 file_name="fracatlas_segmentation_results.zip",
+
+FILE: deployment\stage_6_121_app\app.py
+SECTION: FILE_CONTENT
+LINE: 633
+TEXT:                 mime="application/zip",
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 8
+TEXT: The project prioritizes reliable classification, with localization and
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 9
+TEXT: segmentation explored when the annotations are verified and suitable.
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 10
+TEXT: 
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 12
+TEXT: - Fracture versus non-fracture classification
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 13
+TEXT: - Fracture localization using bounding-box annotations
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 14
+TEXT: - Segmentation if mask annotations pass visual validation
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 15
+TEXT: - Explainability using Grad-CAM
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 49
+TEXT: - dataset/FracAtlas/
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 50
+TEXT:   - Annotations/
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 51
+TEXT:   - images/
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 56
+TEXT:   - detection/
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 57
+TEXT:   - segmentation/
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 58
+TEXT: - recovery_stage_4/
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 62
+TEXT: - scripts/
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 63
+TEXT:   - Dataset audit, annotation validation, split generation,
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 64
+TEXT:     integrity checks, and diagnostic scripts
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 90
+TEXT: - Original class counts:
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 91
+TEXT:   - Non-fractured: 3,364
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 92
+TEXT:   - Fractured: 719
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 93
+TEXT: - Unique image SHA-256 hashes: 4,068
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 94
+TEXT: - Redundant exact-copy image files: 17
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 95
+TEXT: - Pascal VOC XML files: 4,083
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 96
+TEXT: - Parsed annotation objects: 924
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 97
+TEXT: - COCO annotation images: 719
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 98
+TEXT: - COCO annotations: 924
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 99
+TEXT: 
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 100
+TEXT: Annotation parsing succeeded, but annotation geometry and segmentation
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 101
+TEXT: mask quality still require visual validation before selecting the
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 102
+TEXT: final detection or segmentation approach.
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 103
+TEXT: 
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 134
+TEXT: 
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 135
+TEXT: All 58 excluded manifest records were labelled non-fractured.
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 136
+TEXT: 
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 170
+TEXT: - stage_1_0_dataset_audit.py
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 171
+TEXT: - stage_2_0_annotation_validation.py
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 172
+TEXT: - stage_3_0_split_and_leakage_audit.py
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 206
+TEXT: 
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 207
+TEXT: Segmentation, if annotation masks are verified:
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 208
+TEXT: - Dice score
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 225
+TEXT: - Initial dataset audit
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 226
+TEXT: - Annotation parsing checks
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 227
+TEXT: - Classification split generation
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 235
+TEXT: - Patient-level leakage assessment, if suitable identifiers exist
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 236
+TEXT: - Visual validation of bounding boxes and segmentation masks
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 237
+TEXT: - Classification model training
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 239
+TEXT: - Final test-set evaluation
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 240
+TEXT: - Detection or segmentation model training
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 241
+TEXT: - Grad-CAM analysis
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 251
+TEXT: 4. Check patient-level grouping and duplicate leakage risks.
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 252
+TEXT: 5. Visually validate localization annotations.
+
+FILE: README.md
+SECTION: FILE_CONTENT
+LINE: 253
+TEXT: 6. Establish a documented training protocol before training.
+
+FILE: run_pipeline.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: run_pipeline.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: run_pipeline.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: run_pipeline.py
+SECTION: FILE_CONTENT
+LINE: 73
+TEXT:     with path.open("r", encoding="utf-8-sig") as file:
+
+FILE: run_pipeline.py
+SECTION: FILE_CONTENT
+LINE: 74
+TEXT:         value = json.load(file)
+
+FILE: run_pipeline.py
+SECTION: FILE_CONTENT
+LINE: 75
+TEXT: 
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: 
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 98
+TEXT: 
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 99
+TEXT:             record["preview"] = json.dumps(
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 100
+TEXT:                 rows, ensure_ascii=False, indent=2
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 109
+TEXT:             try:
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 110
+TEXT:                 data = json.loads(raw)
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 111
+TEXT: 
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 117
+TEXT: 
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 118
+TEXT:                 record["preview"] = json.dumps(
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 119
+TEXT:                     data, ensure_ascii=False, indent=2
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 355
+TEXT:         "train", "valid", "val", "test", "label",
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 356
+TEXT:         "annot", "bbox", "box", "mask", "segment",
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 357
+TEXT:         "fracture", "normal", "metadata", "readme", "split"
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 396
+TEXT:     (output_dir / "stage_1_0_summary.json").write_text(
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 397
+TEXT:         json.dumps(summary, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 398
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 427
+TEXT: 
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 428
+TEXT:     (output_dir / "stage_1_0_annotation_inventory.json").write_text(
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 429
+TEXT:         json.dumps(metadata_records, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 430
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 433
+TEXT:     (output_dir / "stage_1_0_exact_duplicates.json").write_text(
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 434
+TEXT:         json.dumps(duplicates, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 435
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 467
+TEXT:         "",
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 468
+TEXT:         "## Candidate annotation and split files",
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 469
+TEXT:     ])
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 478
+TEXT:         "",
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 479
+TEXT:         "Stage 2 must validate annotation formats and image pairings.",
+
+FILE: scripts\stage_1_0_dataset_audit.py
+SECTION: FILE_CONTENT
+LINE: 480
+TEXT:         "Stage 3 must investigate split integrity and leakage.",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 4
+TEXT: import json
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 5
+TEXT: import xml.etree.ElementTree as ET
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 6
+TEXT: from collections import Counter
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 9
+TEXT: # ============================================================
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 10
+TEXT: # STAGE 2.0 — FRACATLAS ANNOTATION VALIDATION
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 11
+TEXT: # ============================================================
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 20
+TEXT: IMAGE_DIR = DATASET_ROOT / "images"
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 21
+TEXT: YOLO_DIR = DATASET_ROOT / "Annotations" / "YOLO"
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 22
+TEXT: VOC_DIR = DATASET_ROOT / "Annotations" / "PASCAL VOC"
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 23
+TEXT: COCO_PATH = DATASET_ROOT / "Annotations" / "COCO JSON" / "COCO_fracture_masks.json"
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 24
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 25
+TEXT: EXPECTED_COLUMNS = {"image_id", "fractured"}
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 26
+TEXT: BINARY_COLUMNS = {
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 27
+TEXT:     "hand", "leg", "hip", "shoulder", "mixed",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 28
+TEXT:     "hardware", "multiscan", "fractured",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 29
+TEXT:     "frontal", "lateral", "oblique",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 101
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 102
+TEXT:             if "fracture_count" in headers:
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 103
+TEXT:                 value = (row.get("fracture_count") or "").strip()
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 104
+TEXT:                 try:
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 109
+TEXT:                     issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 110
+TEXT:                         "issue": "Invalid fracture_count",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 111
+TEXT:                         "line": line_number,
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 174
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 175
+TEXT: def validate_yolo(records, image_index):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 176
+TEXT:     issues = []
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 181
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 182
+TEXT:     if not YOLO_DIR.exists():
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 183
+TEXT:         return [{
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 184
+TEXT:             "issue": "YOLO annotation directory missing",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 185
+TEXT:             "path": str(YOLO_DIR),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 186
+TEXT:         }], {
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 189
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 190
+TEXT:     for txt_path in sorted(YOLO_DIR.glob("*.txt")):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 191
+TEXT:         checked_files += 1
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 193
+TEXT:             issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 194
+TEXT:                 "issue": "YOLO file has no matching JPG basename",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 195
+TEXT:                 "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 201
+TEXT:             issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 202
+TEXT:                 "issue": "Cannot read YOLO file",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 203
+TEXT:                 "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 216
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 217
+TEXT:                     "issue": "YOLO row must contain 5 values",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 218
+TEXT:                     "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 228
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 229
+TEXT:                     "issue": "Non-numeric YOLO value",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 230
+TEXT:                     "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 237
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 238
+TEXT:                     "issue": "Negative YOLO class ID",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 239
+TEXT:                     "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 245
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 246
+TEXT:                     "issue": "YOLO coordinate outside [0,1]",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 247
+TEXT:                     "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 254
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 255
+TEXT:                     "issue": "YOLO box has zero or negative area",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 256
+TEXT:                     "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 262
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 263
+TEXT:                     "issue": "YOLO box exceeds horizontal image bounds",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 264
+TEXT:                     "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 270
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 271
+TEXT:                     "issue": "YOLO box exceeds vertical image bounds",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 272
+TEXT:                     "file": relative(txt_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 292
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 293
+TEXT: def validate_voc(image_index):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 294
+TEXT:     issues = []
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 298
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 299
+TEXT:     if not VOC_DIR.exists():
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 300
+TEXT:         return [{
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 301
+TEXT:             "issue": "Pascal VOC directory missing",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 302
+TEXT:             "path": str(VOC_DIR),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 303
+TEXT:         }], {
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 306
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 307
+TEXT:     for xml_path in sorted(VOC_DIR.glob("*.xml")):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 308
+TEXT:         xml_files += 1
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 322
+TEXT:             issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 323
+TEXT:                 "issue": "VOC filename has no matching image",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 324
+TEXT:                 "file": relative(xml_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 338
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 339
+TEXT:                     "issue": "Invalid VOC image dimensions",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 340
+TEXT:                     "file": relative(xml_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 344
+TEXT:             issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 345
+TEXT:                 "issue": "VOC size element missing",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 346
+TEXT:                 "file": relative(xml_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 351
+TEXT:             name = (obj.findtext("name") or "").strip()
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 352
+TEXT:             box = obj.find("bndbox")
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 353
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 355
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 356
+TEXT:                     "issue": "VOC object missing bndbox",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 357
+TEXT:                     "file": relative(xml_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 368
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 369
+TEXT:                     "issue": "Invalid VOC bounding box values",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 370
+TEXT:                     "file": relative(xml_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 376
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 377
+TEXT:                     "issue": "VOC box has zero or negative area",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 378
+TEXT:                     "file": relative(xml_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 388
+TEXT:                     issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 389
+TEXT:                         "issue": "VOC box exceeds image dimensions",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 390
+TEXT:                         "file": relative(xml_path),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 401
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 402
+TEXT: def validate_coco():
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 403
+TEXT:     issues = []
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 405
+TEXT:         "images": 0,
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 406
+TEXT:         "annotations": 0,
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 407
+TEXT:         "categories": 0,
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 408
+TEXT:         "annotations_with_segmentation": 0,
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 409
+TEXT:         "annotations_with_bbox": 0,
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 410
+TEXT:     }
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 411
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 412
+TEXT:     if not COCO_PATH.is_file():
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 413
+TEXT:         return [{
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 414
+TEXT:             "issue": "COCO JSON file missing",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 415
+TEXT:             "path": str(COCO_PATH),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 416
+TEXT:         }], summary
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 418
+TEXT:     try:
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 419
+TEXT:         data = json.loads(COCO_PATH.read_text(encoding="utf-8-sig"))
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 420
+TEXT:     except Exception as exc:
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 421
+TEXT:         return [{
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 422
+TEXT:             "issue": "Cannot parse COCO JSON",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 423
+TEXT:             "details": str(exc),
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 427
+TEXT:         return [{
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 428
+TEXT:             "issue": "COCO JSON root must be an object",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 429
+TEXT:         }], summary
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 431
+TEXT:     images = data.get("images", [])
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 432
+TEXT:     annotations = data.get("annotations", [])
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 433
+TEXT:     categories = data.get("categories", [])
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 436
+TEXT:         images = []
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 437
+TEXT:         issues.append({"issue": "COCO images must be a list"})
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 438
+TEXT:     if not isinstance(annotations, list):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 439
+TEXT:         annotations = []
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 440
+TEXT:         issues.append({"issue": "COCO annotations must be a list"})
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 441
+TEXT:     if not isinstance(categories, list):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 442
+TEXT:         categories = []
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 443
+TEXT:         issues.append({"issue": "COCO categories must be a list"})
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 444
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 445
+TEXT:     summary["images"] = len(images)
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 446
+TEXT:     summary["annotations"] = len(annotations)
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 447
+TEXT:     summary["categories"] = len(categories)
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 454
+TEXT:         if not isinstance(image, dict):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 455
+TEXT:             issues.append({"issue": "COCO image entry is not an object"})
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 456
+TEXT:             continue
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 465
+TEXT:                 issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 466
+TEXT:                     "issue": "COCO image filename missing from image folders",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 467
+TEXT:                     "filename": filename,
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 477
+TEXT:             issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 478
+TEXT:                 "issue": "COCO image has invalid dimensions",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 479
+TEXT:                 "image_id": image_id,
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 488
+TEXT: 
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 489
+TEXT:     for index, annotation in enumerate(annotations):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 490
+TEXT:         if not isinstance(annotation, dict):
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 491
+TEXT:             issues.append({
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 492
+TEXT:                 "issue": "COCO annotation entry is not an object",
+
+FILE: scripts\stage_2_0_annotation_validation.py
+SECTION: FILE_CONTENT
+LINE: 493
+TEXT:                 "index": index,
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 71
+TEXT: 
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 72
+TEXT:         if not {"image_id", "fractured"}.issubset(headers):
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 73
+TEXT:             issues.append({
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 80
+TEXT:             name = Path((row.get("image_id") or "").strip()).name.lower()
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 81
+TEXT:             label = (row.get("fractured") or "").strip()
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 82
+TEXT: 
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 120
+TEXT:         parts = [part.lower() for part in path.parts]
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 121
+TEXT:         if "fractured" in parts:
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 122
+TEXT:             folder_class = "fractured"
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 123
+TEXT:         elif "non_fractured" in parts:
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 124
+TEXT:             folder_class = "non_fractured"
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 125
+TEXT:         else:
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 264
+TEXT:             try:
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 265
+TEXT:                 data = json.loads(text)
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 266
+TEXT:                 if isinstance(data, dict):
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 325
+TEXT: 
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 326
+TEXT:         if image["folder_class"] == "fractured":
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 327
+TEXT:             expected_folder_label = "1"
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 328
+TEXT:         elif image["folder_class"] == "non_fractured":
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 329
+TEXT:             expected_folder_label = "0"
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 402
+TEXT:     (OUTPUT_DIR / "stage_3_0_summary.json").write_text(
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 403
+TEXT:         json.dumps(summary, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_3_0_split_and_leakage_audit.py
+SECTION: FILE_CONTENT
+LINE: 404
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 57
+TEXT:         reader = csv.DictReader(file)
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 58
+TEXT:         required = {"image_id", "fractured"}
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 59
+TEXT:         missing = required - set(reader.fieldnames or [])
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 71
+TEXT:                 "image_id": image_id,
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 72
+TEXT:                 "fractured": (row.get("fractured") or "").strip(),
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 73
+TEXT:                 "line": line,
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 220
+TEXT:             labels = sorted({
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 221
+TEXT:                 row["fractured"] for row in csv_rows
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 222
+TEXT:             })
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 282
+TEXT:             for row in main_records.get(image_id.lower(), []):
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 283
+TEXT:                 label_counts[row["fractured"]] += 1
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 284
+TEXT: 
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 347
+TEXT:     (OUTPUT_DIR / "stage_3_1_summary.json").write_text(
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 348
+TEXT:         json.dumps(summary, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_3_1_existing_split_audit.py
+SECTION: FILE_CONTENT
+LINE: 349
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 61
+TEXT: 
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 62
+TEXT:         required = {"image_id", "fractured"}
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 63
+TEXT:         if not required.issubset(headers):
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 72
+TEXT:             ).name
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 73
+TEXT:             label = (row.get("fractured") or "").strip()
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 74
+TEXT: 
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 97
+TEXT:     parts = {part.lower() for part in path.parts}
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 98
+TEXT:     if "fractured" in parts:
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 99
+TEXT:         return "fractured"
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 100
+TEXT:     if "non_fractured" in parts:
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 101
+TEXT:         return "non_fractured"
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 102
+TEXT:     return "unknown"
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 105
+TEXT: def expected_label_from_folder(class_name):
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 106
+TEXT:     if class_name == "fractured":
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 107
+TEXT:         return "1"
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 108
+TEXT:     if class_name == "non_fractured":
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 109
+TEXT:         return "0"
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 342
+TEXT:     (OUTPUT_DIR / "stage_3_2_summary.json").write_text(
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 343
+TEXT:         json.dumps(summary, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_3_2_classification_manifest.py
+SECTION: FILE_CONTENT
+LINE: 344
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 68
+TEXT:         reader = csv.DictReader(f)
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 69
+TEXT:         required = {"image_id", "fractured"}
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 70
+TEXT:         missing = required - set(reader.fieldnames or [])
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 78
+TEXT:             ).name
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 79
+TEXT:             label = (row.get("fractured") or "").strip()
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 80
+TEXT: 
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 85
+TEXT:                 raise ValueError(
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 86
+TEXT:                     f"Invalid fractured label {label!r} at line {line}"
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 87
+TEXT:                 )
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 107
+TEXT: 
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 108
+TEXT:     if "fractured" in parts:
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 109
+TEXT:         return "fractured"
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 110
+TEXT:     if "non_fractured" in parts:
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 111
+TEXT:         return "non_fractured"
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 112
+TEXT: 
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 118
+TEXT: 
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 119
+TEXT:     if name == "fractured":
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 120
+TEXT:         return 1
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 121
+TEXT:     if name == "non_fractured":
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 122
+TEXT:         return 0
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 161
+TEXT:             "label": label,
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 162
+TEXT:             "label_name": "fractured" if label == 1 else "non_fractured",
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 163
+TEXT:             "image_path": str(path.resolve()),
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 344
+TEXT:         "labels": {
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 345
+TEXT:             "non_fractured": sum(row["label"] == 0 for row in canonical_rows),
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 346
+TEXT:             "fractured": sum(row["label"] == 1 for row in canonical_rows),
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 347
+TEXT:         },
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 361
+TEXT:     (OUTPUT_DIR / "stage_3_3_summary.json").write_text(
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 362
+TEXT:         json.dumps(summary, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_3_3_create_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 363
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_3_4_validate_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 262
+TEXT:     REPORT_PATH.write_text(
+
+FILE: scripts\stage_3_4_validate_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 263
+TEXT:         json.dumps(results, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_3_4_validate_classification_splits.py
+SECTION: FILE_CONTENT
+LINE: 264
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 28
+TEXT:     candidates = [
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 29
+TEXT:         IMAGE_ROOT / "Fractured" / image_id,
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 30
+TEXT:         IMAGE_ROOT / "Non_fractured" / image_id,
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 31
+TEXT:     ]
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 48
+TEXT:     with Image.open(image_path) as image:
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 49
+TEXT:         image = ImageOps.exif_transpose(image).convert("L")
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 50
+TEXT:         image = image.resize((32, 32), Image.Resampling.LANCZOS)
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 106
+TEXT:                     "split": split,
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 107
+TEXT:                     "label": row.get("fractured", ""),
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 108
+TEXT:                 })
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 233
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 234
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 235
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 238
+TEXT:     print("\nAUDIT COMPLETE")
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 239
+TEXT:     print(json.dumps(summary, indent=2))
+
+FILE: scripts\stage_4_10_near_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 240
+TEXT:     print(f"\nHashes: {hash_csv}")
+
+FILE: scripts\stage_4_11_exhaustive_near_duplicate_comparison.py
+SECTION: FILE_CONTENT
+LINE: 182
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_4_11_exhaustive_near_duplicate_comparison.py
+SECTION: FILE_CONTENT
+LINE: 183
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_4_11_exhaustive_near_duplicate_comparison.py
+SECTION: FILE_CONTENT
+LINE: 184
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_4_11_exhaustive_near_duplicate_comparison.py
+SECTION: FILE_CONTENT
+LINE: 187
+TEXT:     print("\nEXHAUSTIVE COMPARISON COMPLETE")
+
+FILE: scripts\stage_4_11_exhaustive_near_duplicate_comparison.py
+SECTION: FILE_CONTENT
+LINE: 188
+TEXT:     print(json.dumps(summary, indent=2))
+
+FILE: scripts\stage_4_11_exhaustive_near_duplicate_comparison.py
+SECTION: FILE_CONTENT
+LINE: 189
+TEXT: 
+
+FILE: scripts\stage_4_12_near_duplicate_candidate_summary.py
+SECTION: FILE_CONTENT
+LINE: 158
+TEXT:     summary_file.write_text(
+
+FILE: scripts\stage_4_12_near_duplicate_candidate_summary.py
+SECTION: FILE_CONTENT
+LINE: 159
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_4_12_near_duplicate_candidate_summary.py
+SECTION: FILE_CONTENT
+LINE: 160
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_4_12_near_duplicate_candidate_summary.py
+SECTION: FILE_CONTENT
+LINE: 163
+TEXT:     print("\nSTAGE 4.12 COMPLETE")
+
+FILE: scripts\stage_4_12_near_duplicate_candidate_summary.py
+SECTION: FILE_CONTENT
+LINE: 164
+TEXT:     print(json.dumps(summary, indent=2))
+
+FILE: scripts\stage_4_12_near_duplicate_candidate_summary.py
+SECTION: FILE_CONTENT
+LINE: 165
+TEXT: 
+
+FILE: scripts\stage_4_13_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 32
+TEXT:         print("CSV columns:")
+
+FILE: scripts\stage_4_13_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 33
+TEXT:         print(json.dumps(reader.fieldnames, indent=2))
+
+FILE: scripts\stage_4_13_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 34
+TEXT: 
+
+FILE: scripts\stage_4_13_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 39
+TEXT:                 print(f"\nTarget row for {TARGET_IMAGE}:")
+
+FILE: scripts\stage_4_13_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 40
+TEXT:                 print(json.dumps(row, indent=2))
+
+FILE: scripts\stage_4_13_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 41
+TEXT:                 found = True
+
+FILE: scripts\stage_4_13b_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 377
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_4_13b_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 378
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_4_13b_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 379
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_4_13b_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 382
+TEXT:     print("\nSTAGE 4.13B COMPLETE")
+
+FILE: scripts\stage_4_13b_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 383
+TEXT:     print(json.dumps(summary, indent=2))
+
+FILE: scripts\stage_4_13b_review_exact_and_near_duplicates.py
+SECTION: FILE_CONTENT
+LINE: 384
+TEXT:     print(f"\nExact matches: {exact_path}")
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 96
+TEXT:     with Image.open(path) as image:
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 97
+TEXT:         image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 98
+TEXT:         image.thumbnail(
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 358
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 359
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 360
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 363
+TEXT:     print("\nSTAGE 4.14 COMPLETE")
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 364
+TEXT:     print(json.dumps(summary, indent=2))
+
+FILE: scripts\stage_4_14_create_visual_review_contact_sheet.py
+SECTION: FILE_CONTENT
+LINE: 365
+TEXT: 
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 154
+TEXT: 
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 155
+TEXT:         image = ImageOps.exif_transpose(source).convert("L")
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 156
+TEXT:         image.load()
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 489
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 490
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 491
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 494
+TEXT:     print("\nSTAGE 4.15 COMPLETE")
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 495
+TEXT:     print(json.dumps(summary, indent=2))
+
+FILE: scripts\stage_4_15_improved_duplicate_audit.py
+SECTION: FILE_CONTENT
+LINE: 496
+TEXT:     print(f"\nOutput directory: {OUTPUT_DIR}")
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 85
+TEXT:     with Image.open(path) as source:
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 86
+TEXT:         image = ImageOps.exif_transpose(source).convert("RGB")
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 87
+TEXT:         image.thumbnail(
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 337
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 338
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 339
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 342
+TEXT:     print("\nSTAGE 4.16 COMPLETE")
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 343
+TEXT:     print(json.dumps(summary, indent=2))
+
+FILE: scripts\stage_4_16_rank_duplicate_candidates.py
+SECTION: FILE_CONTENT
+LINE: 344
+TEXT:     print(f"\nPriority review CSV: {review_path}")
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 121
+TEXT:     with Image.open(path) as image:
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 122
+TEXT:         tensor = transform(image.convert("RGB"))
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 123
+TEXT: 
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 174
+TEXT:         "paper_basis": (
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 175
+TEXT:             "FracAtlas provides classification labels and annotations. "
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 176
+TEXT:             "The cited paper does not prescribe a truncated-JPEG recovery "
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 503
+TEXT:     REPORT_PATH.write_text(
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 504
+TEXT:         json.dumps(report, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_4_1_classification_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 505
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_4_2_corrupt_image_investigation.py
+SECTION: FILE_CONTENT
+LINE: 13
+TEXT: with open(REPORT, "r", encoding="utf-8") as f:
+
+FILE: scripts\stage_4_2_corrupt_image_investigation.py
+SECTION: FILE_CONTENT
+LINE: 14
+TEXT:     data = json.load(f)
+
+FILE: scripts\stage_4_2_corrupt_image_investigation.py
+SECTION: FILE_CONTENT
+LINE: 15
+TEXT: 
+
+FILE: scripts\stage_4_2_corrupt_image_investigation.py
+SECTION: FILE_CONTENT
+LINE: 97
+TEXT: with OUTPUT.open("w", encoding="utf-8") as f:
+
+FILE: scripts\stage_4_2_corrupt_image_investigation.py
+SECTION: FILE_CONTENT
+LINE: 98
+TEXT:     json.dump({
+
+FILE: scripts\stage_4_2_corrupt_image_investigation.py
+SECTION: FILE_CONTENT
+LINE: 99
+TEXT:         "images_examined": len(results),
+
+FILE: scripts\stage_4_3_jpeg_endings.py
+SECTION: FILE_CONTENT
+LINE: 31
+TEXT:     with INPUT.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_3_jpeg_endings.py
+SECTION: FILE_CONTENT
+LINE: 32
+TEXT:         report = json.load(file)
+
+FILE: scripts\stage_4_3_jpeg_endings.py
+SECTION: FILE_CONTENT
+LINE: 33
+TEXT: 
+
+FILE: scripts\stage_4_3_jpeg_endings.py
+SECTION: FILE_CONTENT
+LINE: 190
+TEXT:     with OUTPUT.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_3_jpeg_endings.py
+SECTION: FILE_CONTENT
+LINE: 191
+TEXT:         json.dump(output_data, file, indent=2)
+
+FILE: scripts\stage_4_3_jpeg_endings.py
+SECTION: FILE_CONTENT
+LINE: 192
+TEXT: 
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 10
+TEXT: DATASET = ROOT / "dataset" / "FracAtlas"
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 11
+TEXT: IMAGE_DIR = DATASET / "images" / "Non_fractured"
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 12
+TEXT: 
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 66
+TEXT:     with STAGE_42_REPORT.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 67
+TEXT:         stage42 = json.load(file)
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 68
+TEXT: 
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 160
+TEXT:     with OUTPUT.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 161
+TEXT:         json.dump(output_data, file, indent=2)
+
+FILE: scripts\stage_4_4_file_size_analysis.py
+SECTION: FILE_CONTENT
+LINE: 162
+TEXT: 
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 10
+TEXT:     ROOT / "dataset" / "FracAtlas"
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 11
+TEXT:     / "images" / "Non_fractured"
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 12
+TEXT: )
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 55
+TEXT:     with REPORT_44.open("r", encoding="utf-8") as f:
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 56
+TEXT:         report44 = json.load(f)
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 57
+TEXT: 
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 58
+TEXT:     with REPORT_42.open("r", encoding="utf-8") as f:
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 59
+TEXT:         report42 = json.load(f)
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 60
+TEXT: 
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 122
+TEXT:     print("=" * 68)
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 123
+TEXT:     print("Total strict failures in non-fractured folder:", len(failures))
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 124
+TEXT:     print("Previously listed failures:", len(previous_failure_names))
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 168
+TEXT:     with OUTPUT.open("w", encoding="utf-8") as f:
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 169
+TEXT:         json.dump({
+
+FILE: scripts\stage_4_5_find_unlisted_failures.py
+SECTION: FILE_CONTENT
+LINE: 170
+TEXT:             "total_strict_failures": len(failures),
+
+FILE: scripts\stage_4_6_duplicate_integrity_check.py
+SECTION: FILE_CONTENT
+LINE: 125
+TEXT:     with OUTPUT.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_6_duplicate_integrity_check.py
+SECTION: FILE_CONTENT
+LINE: 126
+TEXT:         json.dump(output_data, file, indent=2)
+
+FILE: scripts\stage_4_6_duplicate_integrity_check.py
+SECTION: FILE_CONTENT
+LINE: 127
+TEXT: 
+
+FILE: scripts\stage_4_8_verify_archive_images.py
+SECTION: FILE_CONTENT
+LINE: 65
+TEXT:     with REPORT_44.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_8_verify_archive_images.py
+SECTION: FILE_CONTENT
+LINE: 66
+TEXT:         report = json.load(file)
+
+FILE: scripts\stage_4_8_verify_archive_images.py
+SECTION: FILE_CONTENT
+LINE: 67
+TEXT: 
+
+FILE: scripts\stage_4_8_verify_archive_images.py
+SECTION: FILE_CONTENT
+LINE: 224
+TEXT:     with OUTPUT.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_8_verify_archive_images.py
+SECTION: FILE_CONTENT
+LINE: 225
+TEXT:         json.dump(output_data, file, indent=2)
+
+FILE: scripts\stage_4_8_verify_archive_images.py
+SECTION: FILE_CONTENT
+LINE: 226
+TEXT: 
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 67
+TEXT: 
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 68
+TEXT:     return json.loads(body.decode("utf-8"))
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 69
+TEXT: 
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 336
+TEXT:     with REPORT_44.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 337
+TEXT:         report = json.load(file)
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 338
+TEXT: 
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 493
+TEXT:     with OUTPUT.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 494
+TEXT:         json.dump(output_data, file, indent=2)
+
+FILE: scripts\stage_4_9_download_and_compare.py
+SECTION: FILE_CONTENT
+LINE: 495
+TEXT: 
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 74
+TEXT:             with Image.open(path) as image:
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 75
+TEXT:                 image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 76
+TEXT:                 image.load()
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 333
+TEXT:     with summary_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 334
+TEXT:         json.dump(summary, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 335
+TEXT: 
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 347
+TEXT:     print("\nExploratory candidate: best F1 on validation")
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 348
+TEXT:     print(json.dumps(best_f1, indent=2))
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 349
+TEXT: 
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 350
+TEXT:     print("\nExploratory candidate: best balanced accuracy")
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 351
+TEXT:     print(json.dumps(best_balanced, indent=2))
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 352
+TEXT: 
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 354
+TEXT:     print(
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 355
+TEXT:         json.dumps(sensitivity_target, indent=2)
+
+FILE: scripts\stage_5_10_validation_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 356
+TEXT:         if sensitivity_target is not None
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 80
+TEXT:             with Image.open(path) as image:
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 81
+TEXT:                 image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 82
+TEXT:                 image.load()
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 374
+TEXT:         "label_mapping": {
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 375
+TEXT:             "0": "non-fractured",
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 376
+TEXT:             "1": "fractured",
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 377
+TEXT:         },
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 386
+TEXT:     with metrics_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 387
+TEXT:         json.dump(best_metrics, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 388
+TEXT: 
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 423
+TEXT:     with config_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 424
+TEXT:         json.dump(config, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_11_resnet18_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 425
+TEXT: 
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 36
+TEXT:     with path.open("r", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 37
+TEXT:         return json.load(handle)
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 38
+TEXT: 
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 172
+TEXT:         with json_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 173
+TEXT:             json.dump(summary, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_12_compare_frozen_baselines.py
+SECTION: FILE_CONTENT
+LINE: 174
+TEXT:     else:
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 81
+TEXT:             with Image.open(path) as image:
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 82
+TEXT:                 image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 83
+TEXT:                 image.load()
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 437
+TEXT:             "label_mapping": {
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 438
+TEXT:                 "0": "non-fractured",
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 439
+TEXT:                 "1": "fractured",
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 440
+TEXT:             },
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 450
+TEXT:     with metrics_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 451
+TEXT:         json.dump(best_metrics, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 452
+TEXT: 
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 493
+TEXT:     with config_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 494
+TEXT:         json.dump(config, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_13_mobilenet_finetuning.py
+SECTION: FILE_CONTENT
+LINE: 495
+TEXT: 
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 55
+TEXT:         with Image.open(str(row["image_path"])) as image:
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 56
+TEXT:             image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 57
+TEXT:             image.load()
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 255
+TEXT:     ) as handle:
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 256
+TEXT:         json.dump(summary, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_14_finetuned_threshold_analysis.py
+SECTION: FILE_CONTENT
+LINE: 257
+TEXT: 
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 46
+TEXT:     with path.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 47
+TEXT:         data = json.load(file)
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 48
+TEXT: 
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 55
+TEXT: def finite_or_none(value):
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 56
+TEXT:     """Convert NumPy/Python scalar values to JSON-safe values."""
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 57
+TEXT:     if value is None:
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 191
+TEXT: 
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 192
+TEXT:     # Convert every value before JSON serialization. NaN/Infinity become null.
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 193
+TEXT:     json_records = []
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 200
+TEXT:     with json_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 201
+TEXT:         json.dump(
+
+FILE: scripts\stage_5_15_model_comparison.py
+SECTION: FILE_CONTENT
+LINE: 202
+TEXT:             json_records,
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 30
+TEXT:     with path.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 31
+TEXT:         return json.load(file)
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 32
+TEXT: 
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 130
+TEXT:     with json_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 131
+TEXT:         json.dump(
+
+FILE: scripts\stage_5_16_repair_comparison_metrics.py
+SECTION: FILE_CONTENT
+LINE: 132
+TEXT:             json_safe(comparison.to_dict(orient="records")),
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 131
+TEXT:             with Image.open(path) as image:
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 132
+TEXT:                 image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 133
+TEXT:                 image.load()
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 468
+TEXT:     with json_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 469
+TEXT:         json.dump(json_records, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 470
+TEXT: 
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 471
+TEXT:     with metadata_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 472
+TEXT:         json.dump(
+
+FILE: scripts\stage_5_17_robustness_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 473
+TEXT:             json_safe(run_metadata),
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 102
+TEXT:         with Image.open(path) as image:
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 103
+TEXT:             image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 104
+TEXT:             image.load()
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 228
+TEXT:                             "label": int(label),
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 229
+TEXT:                             "probability_fractured": float(probability),
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 230
+TEXT:                         })
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 262
+TEXT:     with output_json.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 263
+TEXT:         json.dump(metadata, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_18a_save_robustness_predictions.py
+SECTION: FILE_CONTENT
+LINE: 264
+TEXT: 
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 185
+TEXT:         "label",
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 186
+TEXT:         "probability_fractured",
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 187
+TEXT:     }
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 194
+TEXT:     ).astype(int)
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 195
+TEXT:     frame["probability_fractured"] = pd.to_numeric(
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 196
+TEXT:         frame["probability_fractured"], errors="raise"
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 197
+TEXT:     )
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 201
+TEXT: 
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 202
+TEXT:     if not np.isfinite(frame["probability_fractured"]).all():
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 203
+TEXT:         raise ValueError("Non-finite probabilities found.")
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 205
+TEXT:     if (
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 206
+TEXT:         (frame["probability_fractured"] < 0).any()
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 207
+TEXT:         or (frame["probability_fractured"] > 1).any()
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 208
+TEXT:     ):
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 294
+TEXT: 
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 295
+TEXT:             p = subset["probability_fractured"].to_numpy(
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 296
+TEXT:                 dtype=np.float64
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 446
+TEXT:     with metadata_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 447
+TEXT:         json.dump(metadata, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_18b_paired_bootstrap.py
+SECTION: FILE_CONTENT
+LINE: 448
+TEXT: 
+
+FILE: scripts\stage_5_19_robustness_report.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_19_robustness_report.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_19_robustness_report.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_19_robustness_report.py
+SECTION: FILE_CONTENT
+LINE: 305
+TEXT:     with json_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_19_robustness_report.py
+SECTION: FILE_CONTENT
+LINE: 306
+TEXT:         json.dump(summary, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_19_robustness_report.py
+SECTION: FILE_CONTENT
+LINE: 307
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 6
+TEXT: import traceback
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 7
+TEXT: import xml.etree.ElementTree as ET
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 8
+TEXT: from collections import Counter
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 15
+TEXT: # ============================================================
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 16
+TEXT: # Stage 5.1: Read-only annotation readiness audit
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 17
+TEXT: # Does not modify images, annotations, or existing data splits.
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 18
+TEXT: # ============================================================
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 101
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 102
+TEXT: def audit_coco_json(
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 103
+TEXT:     json_path: Path,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 106
+TEXT:     image_rows: list[dict] = []
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 107
+TEXT:     annotation_rows: list[dict] = []
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 108
+TEXT:     summary = {
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 111
+TEXT:         "images": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 112
+TEXT:         "annotations": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 113
+TEXT:         "categories": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 117
+TEXT:         "invalid_image_dimensions": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 118
+TEXT:         "annotations_missing_image": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 119
+TEXT:         "annotations_bad_bbox": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 120
+TEXT:         "annotations_bbox_out_of_bounds": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 121
+TEXT:         "annotations_empty_segmentation": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 122
+TEXT:         "annotations_invalid_polygon": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 123
+TEXT:         "annotations_polygon_out_of_bounds": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 124
+TEXT:         "annotations_uncompressed_rle_or_other": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 125
+TEXT:         "annotations_with_valid_polygon": 0,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 126
+TEXT:     }
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 129
+TEXT:         with json_path.open("r", encoding="utf-8-sig") as f:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 130
+TEXT:             data = json.load(f)
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 131
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 132
+TEXT:         images = data.get("images", [])
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 133
+TEXT:         annotations = data.get("annotations", [])
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 134
+TEXT:         categories = data.get("categories", [])
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 135
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 136
+TEXT:         if not isinstance(images, list) or not isinstance(annotations, list):
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 137
+TEXT:             raise ValueError("COCO images/annotations must be lists")
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 138
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 140
+TEXT:         summary["images"] = len(images)
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 141
+TEXT:         summary["annotations"] = len(annotations)
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 142
+TEXT:         summary["categories"] = len(categories)
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 180
+TEXT:             image_rows.append({
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 181
+TEXT:                 "annotation_file": str(json_path),
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 182
+TEXT:                 "image_id_in_json": image_id,
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 189
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 190
+TEXT:         for ann in annotations:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 191
+TEXT:             ann_id = ann.get("id")
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 195
+TEXT:             if info is None:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 196
+TEXT:                 summary["annotations_missing_image"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 197
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 198
+TEXT:             bbox = ann.get("bbox")
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 199
+TEXT:             bbox_status = "not_checked"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 200
+TEXT:             bbox_out_of_bounds = False
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 201
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 202
+TEXT:             if (
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 203
+TEXT:                 isinstance(bbox, list)
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 204
+TEXT:                 and len(bbox) == 4
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 205
+TEXT:                 and info is not None
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 209
+TEXT:                 try:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 210
+TEXT:                     x, y, w, h = [float(v) for v in bbox]
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 211
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 217
+TEXT:                     ):
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 218
+TEXT:                         bbox_status = "invalid_values"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 219
+TEXT:                         summary["annotations_bad_bbox"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 220
+TEXT:                     elif (
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 223
+TEXT:                     ):
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 224
+TEXT:                         bbox_status = "out_of_bounds"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 225
+TEXT:                         bbox_out_of_bounds = True
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 226
+TEXT:                         summary["annotations_bbox_out_of_bounds"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 227
+TEXT:                     else:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 228
+TEXT:                         bbox_status = "within_bounds"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 229
+TEXT:                 except (TypeError, ValueError):
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 230
+TEXT:                     bbox_status = "non_numeric_values"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 231
+TEXT:                     summary["annotations_bad_bbox"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 232
+TEXT:             elif bbox is None:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 233
+TEXT:                 bbox_status = "missing_bbox"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 234
+TEXT:                 summary["annotations_bad_bbox"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 235
+TEXT:             else:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 236
+TEXT:                 bbox_status = "could_not_check"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 237
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 238
+TEXT:             segmentation = ann.get("segmentation")
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 239
+TEXT:             segmentation_status = "unknown"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 240
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 241
+TEXT:             if (
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 242
+TEXT:                 segmentation is None
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 243
+TEXT:                 or segmentation == []
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 244
+TEXT:                 or segmentation == {}
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 245
+TEXT:             ):
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 246
+TEXT:                 segmentation_status = "empty"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 247
+TEXT:                 summary["annotations_empty_segmentation"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 248
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 249
+TEXT:             elif isinstance(segmentation, list):
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 250
+TEXT:                 valid_polygons = 0
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 253
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 254
+TEXT:                 for polygon in segmentation:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 255
+TEXT:                     if not isinstance(polygon, list) or len(polygon) < 6:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 290
+TEXT:                 if invalid_polygons:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 291
+TEXT:                     summary["annotations_invalid_polygon"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 292
+TEXT:                 if out_of_bounds_polygons:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 293
+TEXT:                     summary["annotations_polygon_out_of_bounds"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 294
+TEXT:                 if valid_polygons:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 295
+TEXT:                     summary["annotations_with_valid_polygon"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 296
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 297
+TEXT:                 if valid_polygons and not invalid_polygons and not out_of_bounds_polygons:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 298
+TEXT:                     segmentation_status = "polygon_valid_syntax"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 299
+TEXT:                 elif valid_polygons:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 300
+TEXT:                     segmentation_status = "polygon_mixed_or_out_of_bounds"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 301
+TEXT:                 else:
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 302
+TEXT:                     segmentation_status = "no_valid_polygon"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 303
+TEXT: 
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 304
+TEXT:             elif isinstance(segmentation, dict):
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 305
+TEXT:                 # COCO RLE may be valid, but this script does not decode it.
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 306
+TEXT:                 segmentation_status = "rle_or_dict_not_decoded"
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 307
+TEXT:                 summary["annotations_uncompressed_rle_or_other"] += 1
+
+FILE: scripts\stage_5_1_annotation_readiness_audit.py
+SECTION: FILE_CONTENT
+LINE: 308
+TEXT: 
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 46
+TEXT:     with path.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 47
+TEXT:         return json.load(file)
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 48
+TEXT: 
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 259
+TEXT:             "58 strict decode failures were excluded from clean manifests; "
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 260
+TEXT:             "all were labeled non-fractured, so exclusion may affect class distribution.",
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 261
+TEXT:             "External independent validation has not been completed.",
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 278
+TEXT:     with json_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 279
+TEXT:         json.dump(protocol, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_20_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 280
+TEXT: 
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 48
+TEXT:     with PROTOCOL_PATH.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 49
+TEXT:         protocol = json.load(file)
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 50
+TEXT: 
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 128
+TEXT:     with decision_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 129
+TEXT:         json.dump(decision, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_21_freeze_threshold.py
+SECTION: FILE_CONTENT
+LINE: 130
+TEXT: 
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 35
+TEXT:     with path.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 36
+TEXT:         return json.load(file)
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 37
+TEXT: 
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 148
+TEXT:     with json_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 149
+TEXT:         json.dump(candidate, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_22_update_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 150
+TEXT: 
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 39
+TEXT:     with path.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 40
+TEXT:         return json.load(file)
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 41
+TEXT: 
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 113
+TEXT:     with output_json.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 114
+TEXT:         json.dump(frozen, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_23_freeze_evaluation_protocol.py
+SECTION: FILE_CONTENT
+LINE: 115
+TEXT: 
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 64
+TEXT:     with path.open("r", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 65
+TEXT:         return json.load(file)
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 66
+TEXT: 
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 180
+TEXT:             with Image.open(path) as image:
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 181
+TEXT:                 image.convert("RGB").load()
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 182
+TEXT:         except Exception as exc:
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 258
+TEXT:                 with Image.open(path) as image:
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 259
+TEXT:                     tensors.append(transform(image.convert("RGB")))
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 260
+TEXT:                 batch_labels.append(int(row[label_col]))
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 403
+TEXT:     with metrics_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 404
+TEXT:         json.dump(metrics, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 405
+TEXT: 
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 406
+TEXT:     with metadata_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 407
+TEXT:         json.dump(metadata, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_24_final_test_evaluation.py
+SECTION: FILE_CONTENT
+LINE: 408
+TEXT: 
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 44
+TEXT:     with path.open("r", encoding="utf-8") as f:
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 45
+TEXT:         return json.load(f)
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 46
+TEXT: 
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 149
+TEXT:             "images": int(len(frame)),
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 150
+TEXT:             "non_fractured": int((frame[label] == 0).sum()),
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 151
+TEXT:             "fractured": int((frame[label] == 1).sum()),
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 152
+TEXT:         }
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 258
+TEXT:     with summary_path.open("w", encoding="utf-8") as f:
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 259
+TEXT:         json.dump(summary, f, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 260
+TEXT: 
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 276
+TEXT:         "",
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 277
+TEXT:         "| Split | Images | Non-fractured | Fractured |",
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 278
+TEXT:         "|---|---:|---:|---:|",
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 284
+TEXT:             f"| {name} | {row['images']} | "
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 285
+TEXT:             f"{row['non_fractured']} | {row['fractured']} |"
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 286
+TEXT:         )
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 320
+TEXT:         "",
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 321
+TEXT:         "| | Predicted non-fractured | Predicted fractured |",
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 322
+TEXT:         "|---|---:|---:|",
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 323
+TEXT:         f"| Actual non-fractured | {tn} | {fp} |",
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 324
+TEXT:         f"| Actual fractured | {fn} | {tp} |",
+
+FILE: scripts\stage_5_25_final_research_report.py
+SECTION: FILE_CONTENT
+LINE: 325
+TEXT:         "",
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 38
+TEXT:                 "Promising: includes fracture-related image tags and "
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 39
+TEXT:                 "object annotations. Exact image-level binary mapping must "
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 40
+TEXT:                 "be validated from the downloaded official annotation files."
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 41
+TEXT:             ),
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 52
+TEXT:                 "Population and acquisition domain shift may be substantial.",
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 53
+TEXT:                 "Label mapping and annotation quality must be checked locally.",
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 54
+TEXT:                 "Large download may be challenging on the current setup.",
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 95
+TEXT:                 "Abnormality labels are not fracture-specific.",
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 96
+TEXT:                 "Treating all abnormal studies as fractured would introduce "
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 97
+TEXT:                 "label noise and invalidate a direct fracture-specific comparison.",
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 127
+TEXT:             "Record the exact dataset version, source URL, and download checksum.",
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 128
+TEXT:             "Inspect annotation schema and define fracture/non-fracture mapping "
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 129
+TEXT:             "before inference.",
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 152
+TEXT:     with json_path.open("w", encoding="utf-8") as file:
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 153
+TEXT:         json.dump(audit, file, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 154
+TEXT: 
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 199
+TEXT:         "anatomy and age-group shift must be reported. No external performance "
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 200
+TEXT:         "claim can be made until its annotations and patient grouping have "
+
+FILE: scripts\stage_5_26_external_validation_audit.py
+SECTION: FILE_CONTENT
+LINE: 201
+TEXT:         "been inspected.",
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 6
+TEXT: import traceback
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 7
+TEXT: import xml.etree.ElementTree as ET
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 8
+TEXT: from collections import Counter
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 21
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 22
+TEXT: COCO_PATH = (
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 23
+TEXT:     DATASET_ROOT
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 24
+TEXT:     / "Annotations"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 25
+TEXT:     / "COCO JSON"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 26
+TEXT:     / "COCO_fracture_masks.json"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 27
+TEXT: )
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 29
+TEXT:     DATASET_ROOT
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 30
+TEXT:     / "Annotations"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 31
+TEXT:     / "VGG JSON"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 33
+TEXT: )
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 34
+TEXT: XML_DIR = DATASET_ROOT / "Annotations" / "PASCAL VOC"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 35
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 96
+TEXT: def resolve_dataset_file(filename: object) -> Path | None:
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 97
+TEXT:     """Resolve an annotation filename against dataset image files."""
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 98
+TEXT:     target = basename(filename)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 131
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 132
+TEXT: def audit_coco(lookup: dict[str, list[dict]]) -> list[dict]:
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 133
+TEXT:     if not COCO_PATH.is_file():
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 134
+TEXT:         print(f"COCO file not found: {COCO_PATH}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 135
+TEXT:         return []
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 136
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 137
+TEXT:     with COCO_PATH.open("r", encoding="utf-8-sig") as f:
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 138
+TEXT:         data = json.load(f)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 139
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 152
+TEXT:         ann_count = sum(
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 153
+TEXT:             1 for ann in data.get("annotations", [])
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 154
+TEXT:             if ann.get("image_id") == image.get("id")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 160
+TEXT:         results.append({
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 161
+TEXT:             "annotation_file": str(COCO_PATH),
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 162
+TEXT:             "coco_image_id": image.get("id"),
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 163
+TEXT:             "file_name": filename,
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 164
+TEXT:             "coco_width": image.get("width"),
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 165
+TEXT:             "coco_height": image.get("height"),
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 166
+TEXT:             "manifest_match_status": status,
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 178
+TEXT:             "image_decode_status": decode_status,
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 179
+TEXT:             "annotation_count": ann_count,
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 180
+TEXT:             "matching_xml_exists": xml_exists,
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 296
+TEXT:         with VGG_PATH.open("r", encoding="utf-8-sig") as f:
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 297
+TEXT:             data = json.load(f)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 298
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 326
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 327
+TEXT:     section("STAGE 5.2 — ANNOTATION MAPPING AUDIT")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 328
+TEXT:     print(f"Dataset: {DATASET_ROOT}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 334
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 335
+TEXT:     section("COCO IMAGE MAPPING AND DIMENSIONS")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 336
+TEXT:     coco_rows = audit_coco(lookup)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 337
+TEXT:     coco_df = pd.DataFrame(coco_rows)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 338
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 339
+TEXT:     if not coco_df.empty:
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 340
+TEXT:         coco_out = OUTPUT_DIR / "coco_image_mapping.csv"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 341
+TEXT:         coco_df.to_csv(coco_out, index=False)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 342
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 343
+TEXT:         print(f"COCO image entries: {len(coco_df)}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 344
+TEXT:         print("Manifest match status:")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 345
+TEXT:         print(coco_df["manifest_match_status"].value_counts(dropna=False).to_string())
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 346
+TEXT:         print("Strict image decode status:")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 347
+TEXT:         print(coco_df["image_decode_status"].value_counts(dropna=False).to_string())
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 348
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 349
+TEXT:         dimension_values = coco_df["dimension_match"].dropna()
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 350
+TEXT:         print(f"Dimension comparisons possible: {len(dimension_values)}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 353
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 354
+TEXT:         print("\nCOCO entries without a unique manifest match:")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 355
+TEXT:         cols = [
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 356
+TEXT:             "coco_image_id",
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 357
+TEXT:             "file_name",
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 358
+TEXT:             "coco_width",
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 359
+TEXT:             "coco_height",
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 360
+TEXT:             "annotation_count",
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 361
+TEXT:             "matching_xml_exists",
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 363
+TEXT:         ]
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 364
+TEXT:         unmatched = coco_df[
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 365
+TEXT:             coco_df["manifest_match_status"] != "unique"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 366
+TEXT:         ]
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 371
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 372
+TEXT:         print(f"\nSaved: {coco_out}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 373
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 374
+TEXT:     section("PASCAL VOC MAPPING AND DIMENSIONS")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 375
+TEXT:     xml_rows = audit_xml(lookup)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 378
+TEXT:     if not xml_df.empty:
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 379
+TEXT:         xml_out = OUTPUT_DIR / "pascal_voc_mapping.csv"
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 380
+TEXT:         xml_df.to_csv(xml_out, index=False)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 416
+TEXT:     with vgg_out.open("w", encoding="utf-8") as f:
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 417
+TEXT:         json.dump(vgg_report, f, indent=2, ensure_ascii=False, default=str)
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 418
+TEXT: 
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 419
+TEXT:     print(json.dumps(vgg_report, indent=2, ensure_ascii=False, default=str))
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 420
+TEXT:     print(f"\nSaved: {vgg_out}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 423
+TEXT:     print(f"Clean manifest rows: {len(manifest)}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 424
+TEXT:     print(f"COCO image entries audited: {len(coco_rows)}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 425
+TEXT:     print(f"XML files audited: {len(xml_rows)}")
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 428
+TEXT:         "\nReminder: matching filenames and dimensions are necessary checks, "
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 429
+TEXT:         "not proof that boxes or segmentation masks are clinically correct."
+
+FILE: scripts\stage_5_2_annotation_mapping_audit.py
+SECTION: FILE_CONTENT
+LINE: 430
+TEXT:     )
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 7
+TEXT: import traceback
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 8
+TEXT: import xml.etree.ElementTree as ET
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 9
+TEXT: from collections import Counter, defaultdict
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 22
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 23
+TEXT: COCO_PATH = (
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 24
+TEXT:     DATASET_ROOT / "Annotations" / "COCO JSON"
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 25
+TEXT:     / "COCO_fracture_masks.json"
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 26
+TEXT: )
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 27
+TEXT: VGG_PATH = (
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 28
+TEXT:     DATASET_ROOT / "Annotations" / "VGG JSON"
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 29
+TEXT:     / "VGG_fracture_masks.json"
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 30
+TEXT: )
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 31
+TEXT: XML_DIR = DATASET_ROOT / "Annotations" / "PASCAL VOC"
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 32
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 98
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 99
+TEXT: def audit_coco(image_index: dict[str, list[Path]]) -> pd.DataFrame:
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 100
+TEXT:     with COCO_PATH.open("r", encoding="utf-8-sig") as f:
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 101
+TEXT:         data = json.load(f)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 102
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 103
+TEXT:     rows = []
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 104
+TEXT:     annotations_by_image = Counter(
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 105
+TEXT:         ann.get("image_id") for ann in data.get("annotations", [])
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 106
+TEXT:     )
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 127
+TEXT:         rows.append({
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 128
+TEXT:             "coco_image_id": image.get("id"),
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 129
+TEXT:             "file_name": filename,
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 130
+TEXT:             "coco_width": expected_w,
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 131
+TEXT:             "coco_height": expected_h,
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 132
+TEXT:             "resolved_image_path": str(actual_path) if actual_path else None,
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 137
+TEXT:             "dimension_status": dimension_status,
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 138
+TEXT:             "annotation_count": annotations_by_image[image.get("id")],
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 139
+TEXT:         })
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 217
+TEXT:     with VGG_PATH.open("r", encoding="utf-8-sig") as f:
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 218
+TEXT:         data = json.load(f)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 219
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 363
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 364
+TEXT:     for required in (DATASET_ROOT, COCO_PATH, VGG_PATH, XML_DIR):
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 365
+TEXT:         if not required.exists():
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 374
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 375
+TEXT:     section("COCO IMAGE DIMENSIONS")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 376
+TEXT:     coco_df = audit_coco(image_index)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 377
+TEXT:     coco_df.to_csv(OUTPUT_DIR / "coco_geometry_corrected.csv", index=False)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 378
+TEXT:     print(f"COCO image records: {len(coco_df)}")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 379
+TEXT:     print_status_counts(coco_df, "dimension_status", "COCO dimension status")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 380
+TEXT:     print_status_counts(coco_df, "resolve_status", "COCO image resolution status")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 381
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 382
+TEXT:     coco_problems = coco_df[
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 383
+TEXT:         (coco_df["dimension_status"] == "mismatch")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 384
+TEXT:         | (coco_df["resolve_status"] != "unique_dataset_basename")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 385
+TEXT:     ]
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 386
+TEXT:     print("\nCOCO records requiring review:")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 387
+TEXT:     if coco_problems.empty:
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 388
+TEXT:         print("None")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 389
+TEXT:     else:
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 390
+TEXT:         print(coco_problems.to_string(index=False))
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 391
+TEXT: 
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 392
+TEXT:     section("PASCAL VOC XML DIMENSIONS")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 393
+TEXT:     xml_df = audit_xml(image_index)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 394
+TEXT:     xml_df.to_csv(OUTPUT_DIR / "pascal_voc_geometry_corrected.csv", index=False)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 395
+TEXT:     print(f"XML records: {len(xml_df)}")
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 428
+TEXT:     summary = {
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 429
+TEXT:         "coco_image_records": len(coco_df),
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 430
+TEXT:         "coco_dimension_status": {
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 431
+TEXT:             str(k): int(v)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 432
+TEXT:             for k, v in coco_df["dimension_status"].value_counts(dropna=False).items()
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 433
+TEXT:         },
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 434
+TEXT:         "coco_resolution_status": {
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 435
+TEXT:             str(k): int(v)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 436
+TEXT:             for k, v in coco_df["resolve_status"].value_counts(dropna=False).items()
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 437
+TEXT:         },
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 456
+TEXT:         "note": (
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 457
+TEXT:             "Geometric checks do not prove that a polygon or bounding box "
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 458
+TEXT:             "clinically delineates a fracture."
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 463
+TEXT:     with summary_path.open("w", encoding="utf-8") as f:
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 464
+TEXT:         json.dump(summary, f, indent=2, ensure_ascii=False)
+
+FILE: scripts\stage_5_3_corrected_geometry_audit.py
+SECTION: FILE_CONTENT
+LINE: 465
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 7
+TEXT: import traceback
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 8
+TEXT: import xml.etree.ElementTree as ET
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 9
+TEXT: from pathlib import Path
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 21
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 22
+TEXT: XML_DIR = DATASET_ROOT / "Annotations" / "PASCAL VOC"
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 23
+TEXT: COCO_JSON = (
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 24
+TEXT:     DATASET_ROOT / "Annotations" / "COCO JSON"
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 25
+TEXT:     / "COCO_fracture_masks.json"
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 26
+TEXT: )
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 59
+TEXT:         for obj in root.findall("object"):
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 60
+TEXT:             box = obj.find("bndbox")
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 61
+TEXT:             if box is None:
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 82
+TEXT: def contain_image(image: Image.Image, max_w: int, max_h: int) -> Image.Image:
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 83
+TEXT:     image = image.convert("RGB")
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 84
+TEXT:     image.thumbnail((max_w, max_h), Image.Resampling.LANCZOS)
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 119
+TEXT:             actual_w, actual_h = original.size
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 120
+TEXT:             image = original.convert("RGB")
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 121
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 213
+TEXT: def build_dimension_mismatch_entries() -> list[dict]:
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 214
+TEXT:     report_path = AUDIT_DIR / "pascal_voc_geometry_corrected.csv"
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 215
+TEXT:     if not report_path.is_file():
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 248
+TEXT:         matches = []
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 249
+TEXT:         for folder in ("Fractured", "Non_fractured"):
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 250
+TEXT:             path = DATASET_ROOT / "images" / folder / name
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 266
+TEXT:                 ],
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 267
+TEXT:                 "boxes": boxes if folder == "Fractured" else [],
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 268
+TEXT:             })
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 278
+TEXT:     print(f"Output : {OUTPUT_DIR}")
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 279
+TEXT:     print("No images, labels, annotations, or splits will be modified.")
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 280
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 281
+TEXT:     if not (AUDIT_DIR / "pascal_voc_geometry_corrected.csv").is_file():
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 282
+TEXT:         raise FileNotFoundError(
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 303
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 304
+TEXT:     # Include COCO's known dimension mismatch as its own review panel.
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 305
+TEXT:     coco_report = AUDIT_DIR / "coco_geometry_corrected.csv"
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 306
+TEXT:     coco_paths = []
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 307
+TEXT:     if coco_report.is_file():
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 308
+TEXT:         coco_df = pd.read_csv(coco_report)
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 309
+TEXT:         mismatch = coco_df[coco_df["dimension_status"] == "mismatch"]
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 310
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 311
+TEXT:         coco_entries = []
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 312
+TEXT:         for _, row in mismatch.iterrows():
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 313
+TEXT:             path = image_path_from_report(row.get("resolved_image_path"))
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 314
+TEXT:             coco_entries.append({
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 315
+TEXT:                 "image_path": path,
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 317
+TEXT:                 "details": [
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 318
+TEXT:                     f"COCO size: {row.get('coco_width')} x {row.get('coco_height')}",
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 319
+TEXT:                     f"Actual: {row.get('actual_width')} x {row.get('actual_height')}",
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 320
+TEXT:                     f"Annotations: {row.get('annotation_count')}",
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 321
+TEXT:                     "No coordinate correction applied",
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 327
+TEXT: 
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 328
+TEXT:         coco_paths = save_contact_sheets(
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 329
+TEXT:             coco_entries,
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 330
+TEXT:             "coco_dimension_mismatches",
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 331
+TEXT:             "COCO mismatch contact sheet",
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 332
+TEXT:         )
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 336
+TEXT:     print(f"Basename conflict sheets: {len(conflict_paths)}")
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 337
+TEXT:     print(f"COCO mismatch sheets: {len(coco_paths)}")
+
+FILE: scripts\stage_5_4_annotation_visual_review.py
+SECTION: FILE_CONTENT
+LINE: 338
+TEXT:     print("\nReview these images visually before deciding whether coordinates need correction.")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 48
+TEXT:     # Load the verified audit outputs from earlier stages.
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 49
+TEXT:     coco = read_csv(
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 50
+TEXT:         AUDIT_ROOT / "stage_5_3" / "coco_geometry_corrected.csv"
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 51
+TEXT:     )
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 52
+TEXT:     xml = read_csv(
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 53
+TEXT:         AUDIT_ROOT / "stage_5_3" / "pascal_voc_geometry_corrected.csv"
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 54
+TEXT:     )
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 83
+TEXT:     section("LOCALIZATION READINESS")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 84
+TEXT:     print(f"Pascal VOC XML records: {len(xml)}")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 85
+TEXT:     print("XML dimension status:")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 89
+TEXT: 
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 90
+TEXT:     section("SEGMENTATION READINESS")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 91
+TEXT:     print(f"VGG region records: {len(vgg)}")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 96
+TEXT: 
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 97
+TEXT:     section("COCO READINESS")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 98
+TEXT:     print(f"COCO image entries: {len(coco)}")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 99
+TEXT:     print("COCO dimension status:")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 100
+TEXT:     print(pd.Series(count_values(coco, "dimension_status")).to_string())
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 101
+TEXT:     print("COCO image resolution status:")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 102
+TEXT:     print(pd.Series(count_values(coco, "resolve_status")).to_string())
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 103
+TEXT: 
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 120
+TEXT:                 "Prior audit found excluded images concentrated in the "
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 121
+TEXT:                 "non-fractured class; assess potential selection bias."
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 122
+TEXT:             ),
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 141
+TEXT:             "area": "Localization",
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 142
+TEXT:             "item": "Visually validate bounding boxes",
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 143
+TEXT:             "status": "OPEN",
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 149
+TEXT:         {
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 150
+TEXT:             "area": "Segmentation",
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 151
+TEXT:             "item": "Resolve two ambiguous VGG image associations",
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 157
+TEXT:         {
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 158
+TEXT:             "area": "Segmentation",
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 159
+TEXT:             "item": "Visually validate masks",
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 170
+TEXT:             "reason": (
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 171
+TEXT:                 "Dataset licensing, label compatibility, anatomy and annotation "
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 172
+TEXT:                 "availability still require verification."
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 197
+TEXT:         },
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 198
+TEXT:         "coco_dimension_status": count_values(coco, "dimension_status"),
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 199
+TEXT:         "xml_dimension_status": count_values(xml, "dimension_status"),
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 204
+TEXT:         "note": (
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 205
+TEXT:             "This is a readiness summary, not an annotation-quality certificate. "
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 206
+TEXT:             "Do not train localization or segmentation models until the relevant "
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 207
+TEXT:             "mapping issues and visual review have been addressed."
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 212
+TEXT:     with summary_path.open("w", encoding="utf-8") as f:
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 213
+TEXT:         json.dump(summary, f, indent=2, ensure_ascii=False)
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 214
+TEXT: 
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 218
+TEXT:     section("SUMMARY")
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 219
+TEXT:     print(json.dumps(summary, indent=2, ensure_ascii=False))
+
+FILE: scripts\stage_5_5_model_readiness_report.py
+SECTION: FILE_CONTENT
+LINE: 220
+TEXT:     print(f"\nSaved: {checklist_path}")
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 165
+TEXT:             "label_mapping": {
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 166
+TEXT:                 "0": "non-fractured",
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 167
+TEXT:                 "1": "fractured",
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 168
+TEXT:             },
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 266
+TEXT:             "Patient/study identifiers have not been verified.",
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 267
+TEXT:             "Strict-decode exclusions disproportionately affected the non-fractured class.",
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 268
+TEXT:             "Localization annotations still need visual review.",
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 269
+TEXT:             "Segmentation masks still need visual review.",
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 270
+TEXT:             "External test dataset has not yet been selected and verified.",
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 294
+TEXT:                 "label_name": (
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 295
+TEXT:                     "fractured" if int(label) == 1 else "non-fractured"
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 296
+TEXT:                 ),
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 304
+TEXT:     with protocol_path.open("w", encoding="utf-8") as f:
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 305
+TEXT:         json.dump(protocol, f, indent=2, ensure_ascii=False)
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 306
+TEXT: 
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 308
+TEXT:     with environment_path.open("w", encoding="utf-8") as f:
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 309
+TEXT:         json.dump(environment, f, indent=2, ensure_ascii=False)
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 310
+TEXT: 
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 321
+TEXT:     section("CROSS-SPLIT PATH OVERLAP")
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 322
+TEXT:     print(json.dumps(path_overlap, indent=2))
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 323
+TEXT: 
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 324
+TEXT:     section("CROSS-SPLIT IMAGE-ID OVERLAP")
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 325
+TEXT:     print(json.dumps(id_overlap, indent=2))
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 326
+TEXT: 
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 327
+TEXT:     section("ENVIRONMENT SNAPSHOT")
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 328
+TEXT:     print(json.dumps(environment, indent=2))
+
+FILE: scripts\stage_5_6_freeze_classification_protocol.py
+SECTION: FILE_CONTENT
+LINE: 329
+TEXT: 
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 76
+TEXT:             with Image.open(image_path) as image:
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 77
+TEXT:                 image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 78
+TEXT:                 image.load()
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 99
+TEXT:     with Image.open(image_path) as image:
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 100
+TEXT:         image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 101
+TEXT:         image.load()
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 249
+TEXT:         f"Manifest label: {label} "
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 250
+TEXT:         f"({'fractured' if label == 1 else 'non-fractured'})"
+
+FILE: scripts\stage_5_7_cpu_model_smoke_test.py
+SECTION: FILE_CONTENT
+LINE: 251
+TEXT:     )
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 60
+TEXT:             with Image.open(candidate) as image:
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 61
+TEXT:                 image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 62
+TEXT:                 image.load()
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 120
+TEXT:             with Image.open(image_path) as image:
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 121
+TEXT:                 image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 122
+TEXT:                 image.load()
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 173
+TEXT:     with results_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 174
+TEXT:         json.dump(results, handle, indent=2, ensure_ascii=False)
+
+FILE: scripts\stage_5_8_pretrained_weights_check.py
+SECTION: FILE_CONTENT
+LINE: 175
+TEXT: 
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 1
+TEXT: 
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: 
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 84
+TEXT:             with Image.open(image_path) as image:
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 85
+TEXT:                 image = ImageOps.exif_transpose(image).convert("RGB")
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 86
+TEXT:                 image.load()
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 375
+TEXT:             "label_mapping": {
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 376
+TEXT:                 "0": "non-fractured",
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 377
+TEXT:                 "1": "fractured",
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 378
+TEXT:             },
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 389
+TEXT:     with metrics_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 390
+TEXT:         json.dump(best_valid_metrics, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 391
+TEXT: 
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 427
+TEXT:     with config_path.open("w", encoding="utf-8") as handle:
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 428
+TEXT:         json.dump(config, handle, indent=2, allow_nan=False)
+
+FILE: scripts\stage_5_9_mobilenet_frozen_baseline.py
+SECTION: FILE_CONTENT
+LINE: 429
+TEXT: 
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 2
+TEXT: 
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 3
+TEXT: from __future__ import annotations
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 4
+TEXT: 
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 154
+TEXT:             "URGENT",
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 155
+TEXT:             "Conflicting labels: inspect image identity and source annotation.",
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 156
+TEXT:         )
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 194
+TEXT: - Do not change labels or split assignments during this review.
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 195
+TEXT: - Use source annotations or original records to investigate label conflicts.
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 196
+TEXT: 
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 213
+TEXT:     keep_group_together / retain_as_distinct /
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 214
+TEXT:     escalate_for_annotation_review
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 215
+TEXT: 
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 219
+TEXT: For label conflicts, verify both the image identity and the original
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 220
+TEXT: annotation. Do not choose a correct label based only on similarity.
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 221
+TEXT: 
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 369
+TEXT: 
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 370
+TEXT:     # Convert to a Series explicitly to avoid pandas interpreting a
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 371
+TEXT:     # duplicated column label as a two-dimensional DataFrame.
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 417
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 418
+TEXT:         json.dumps(summary, indent=2, ensure_ascii=False),
+
+FILE: scripts\stage_6_100_visual_review_decision_tracker.py
+SECTION: FILE_CONTENT
+LINE: 419
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 251
+TEXT:     with Image.open(path) as src:
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 252
+TEXT:         image = ImageOps.exif_transpose(src).convert("RGB")
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 253
+TEXT:         image.thumbnail(THUMBNAIL_SIZE, Image.Resampling.LANCZOS)
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 617
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 618
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 619
+TEXT:         encoding="utf-8"
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 652
+TEXT:         "  Label conflicts require checking both the image evidence and the",
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 653
+TEXT:         "  underlying annotation/label provenance before any correction.",
+
+FILE: scripts\stage_6_101_visual_duplicate_contact_sheets.py
+SECTION: FILE_CONTENT
+LINE: 654
+TEXT:     ]
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 173
+TEXT:         ],
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 174
+TEXT:         "annotation_checked": [
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 175
+TEXT:             "annotation_checked",
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 176
+TEXT:             "annotation_evidence_checked",
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 177
+TEXT:         ],
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 249
+TEXT:         row["reviewer_rationale"] = existing["reviewer_rationale"]
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 250
+TEXT:         row["annotation_checked"] = existing["annotation_checked"]
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 251
+TEXT:         row["reviewer_id"] = existing["reviewer_id"]
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 266
+TEXT:         )
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 267
+TEXT:         row["annotation_evidence_notes"] = row.get(
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 268
+TEXT:             "annotation_evidence_notes", ""
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 269
+TEXT:         )
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 359
+TEXT: 
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 360
+TEXT: annotation_checked:
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 361
+TEXT:   Record yes/no and describe what evidence was checked in
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 362
+TEXT:   annotation_evidence_notes.
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 363
+TEXT: 
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 368
+TEXT: - Do not infer a label correction from visual similarity alone.
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 369
+TEXT: - For a suspected label conflict, inspect the source annotation and
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 370
+TEXT:   associated label provenance when available.
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 431
+TEXT:     summary_path.write_text(
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 432
+TEXT:         json.dumps(summary, indent=2),
+
+FILE: scripts\stage_6_102_evidence_based_visual_review_tracker.py
+SECTION: FILE_CONTENT
+LINE: 433
+TEXT:         encoding="utf-8",
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 79
+TEXT:     try:
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 80
+TEXT:         return json.loads(path.read_text(encoding="utf-8")), None
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 81
+TEXT:     except Exception as exc:
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 181
+TEXT: 
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 182
+TEXT:         annotation_checked = str(get_value(
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 183
+TEXT:             row, columns,
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 184
+TEXT:             ["annotation_checked", "annotation_evidence_checked"],
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 185
+TEXT:             ""
+
+FILE: scripts\stage_6_103_consolidated_risk_report.py
+SECTION: FILE_CONTENT
+LINE: 197
+TEXT:             "reviewer_rationale": rationale,

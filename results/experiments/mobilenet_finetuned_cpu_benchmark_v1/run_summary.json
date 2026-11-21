@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETED",
+  "run_name": "mobilenet_finetuned_cpu_benchmark_v1",
+  "run_type": "PARTIAL_CPU_BENCHMARK_NOT_FINAL_EXPERIMENT",
+  "model": "mobilenet_v3_small",
+  "best_epoch": null,
+  "best_validation_metrics": null,
+  "epochs_completed": 1,
+  "early_stopping_triggered": false,
+  "total_elapsed_seconds": 24.63328690000344,
+  "history_file": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_finetuned_cpu_benchmark_v1\\training_history.csv",
+  "best_checkpoint_file": null,
+  "test_data_loaded": false,
+  "test_evaluation_performed": false,
+  "threshold_tuning_performed": false,
+  "training_performed": true,
+  "training_performance_is_final_research_result": false,
+  "limitations": [
+    "This run uses the approved Experiment Split V1.",
+    "The test set was not loaded or evaluated.",
+    "Threshold 0.5 is used only for diagnostic training logs.",
+    "The final classification threshold must be selected using validation predictions only.",
+    "A partial CPU benchmark must not be reported as a complete experiment."
+  ]
+}

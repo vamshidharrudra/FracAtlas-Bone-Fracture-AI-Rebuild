@@ -1,0 +1,73 @@
+STAGE 7.10 ? FINAL BASELINE VERIFICATION AND HANDOVER
+============================================================================
+
+stage: 7.10
+status: FINAL_HANDOVER_READY_WITH_OPEN_REVIEW_HOLDS
+verification_timestamp_utc: 2026-11-05T07:01:50.955570+00:00
+baseline_status: ALL_BASELINE_FILES_MATCH
+baseline_snapshot_timestamp_utc: 2026-11-05T06:59:19.512855+00:00
+baseline_files_expected: 75
+baseline_files_matching: 75
+baseline_files_missing: 0
+baseline_files_changed: 0
+stage_7_8_quality_checks_passed: 64
+stage_7_8_quality_checks_failed: 0
+integrated_components: 58
+targeted_components_reconciled: 2
+components_not_reassessed_in_targeted_stage: 56
+exact_pixel_groups_confirmed: 2
+train_test_boundary_groups: 1
+train_validation_boundary_groups: 1
+evaluation_hold_recommendations: 2
+groups_with_source_label_conflicts: 2
+groups_with_fracture_count_conflicts: 2
+groups_with_voc_annotation_disagreement: 2
+groups_with_coco_annotation_disagreement: 2
+clinical_adjudication_performed: False
+patient_exam_identity_established: False
+test_predictions_used: False
+metrics_calculated: False
+retraining_performed: False
+labels_changed: 0
+split_assignments_changed: 0
+source_files_modified: False
+original_register_modified: False
+images_modified: False
+checkpoints_modified: False
+full_image_tree_in_baseline: False
+external_checkpoints_in_baseline: False
+stage_7_9_output_self_included: False
+evaluation_readiness: NOT_CLEARED_PENDING_FULL_DUPLICATE_REVIEW_AND_LABEL_ADJUDICATION
+
+OPEN REVIEW ACTIONS:
+exact_pixel_group integrated_component                                       images                 priority            boundary training_counterpart affected_evaluation_image unassigned_member  crosses_train_test  crosses_train_validation  source_label_conflict  fracture_count_conflict  voc_annotation_disagreement  coco_annotation_disagreement clinical_adjudication patient_exam_identity                                                                                                                                                                  recommended_next_action            evaluation_hold
+  EXACTPIX_CASE_A            ICOMP_022                IMG0002998.jpg|IMG0004280.jpg   CRITICAL_TEST_BOUNDARY       TRAIN_TO_TEST       IMG0002998.jpg            IMG0004280.jpg              NONE                True                     False                   True                     True                         True                          True               PENDING       NOT_ESTABLISHED Qualified human review of image group, annotation provenance, fracture label and fracture count. Keep existing labels and split assignments unchanged until review is formally resolved. RECOMMENDED_PENDING_REVIEW
+  EXACTPIX_CASE_B            ICOMP_008 IMG0003034.jpg|IMG0004314.jpg|IMG0004341.jpg HIGH_VALIDATION_BOUNDARY TRAIN_TO_VALIDATION       IMG0003034.jpg            IMG0004314.jpg    IMG0004341.jpg               False                      True                   True                     True                         True                          True               PENDING       NOT_ESTABLISHED Qualified human review of image group, annotation provenance, fracture label and fracture count. Keep existing labels and split assignments unchanged until review is formally resolved. RECOMMENDED_PENDING_REVIEW
+
+FINAL INTERPRETATION:
+The Stage 7.9 SHA-256 baseline was independently rechecked.
+75 of 75 baseline files currently match.
+
+Two exact decoded-RGB pixel groups are confirmed.
+One group crosses train-test; one crosses train-validation.
+Both groups contain source-label, fracture-count and annotation disagreements.
+One image in the train-validation group remains unassigned.
+
+The Stage 7.7 register contains 58 components.
+Two components received targeted evidence updates.
+The other 56 components were not reassessed by Stage 7.7.
+Stage 7.8 passed all 64 post-reconciliation quality checks.
+
+REMAINING REVIEW:
+A qualified human reviewer must resolve image-group and annotation provenance.
+Clinical labels and fracture counts remain unchanged pending formal review.
+Do not treat the affected evaluation images as independently verified.
+Patient or examination identity is not established by pixel equality.
+
+SCOPE LIMITATIONS:
+The Stage 7.9 baseline excludes the full image tree and external checkpoints.
+The Stage 7.9 output folder itself is not part of its own manifest.
+The 75-file baseline covers the ten specified audit folders and seven CSV inputs.
+
+No predictions, metrics, retraining, relabeling or split modifications were performed.
+This closeout report does not authorize any remediation.

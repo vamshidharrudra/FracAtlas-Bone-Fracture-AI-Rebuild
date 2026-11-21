@@ -1,0 +1,6 @@
+﻿group,feature_count,total_importance,top_feature
+HOG,1764,0.8600757652471986,hog_0869
+Pixel / intensity statistics,88,0.07558409142677942,gradient_std
+GLCM,30,0.05439741730508347,glcm_contrast_d2_mean
+LBP,10,0.005609876299520931,lbp_uniform_0002
+Other / inspect naming,8,0.004332849721416298,top_right_p10

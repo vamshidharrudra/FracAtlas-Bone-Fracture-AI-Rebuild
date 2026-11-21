@@ -1,0 +1,49 @@
+{
+  "status": "FROZEN_BEFORE_TEST_ACCESS",
+  "selection_id": "fracatlas_final_model_selection_v1",
+  "created_utc": "2026-11-09T14:52:01.020462+00:00",
+  "selected_model": {
+    "run_name": "mobilenet_frozen_full_v1",
+    "model_name": "mobilenet_v3_small",
+    "freeze_backbone": true,
+    "best_epoch": 10,
+    "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_frozen_full_v1\\best_checkpoint.pt",
+    "checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5"
+  },
+  "classification_threshold": 0.4665113687515259,
+  "model_selection_policy": {
+    "primary_metric": "Validation ROC-AUC",
+    "secondary_metric": "Validation Average Precision",
+    "ranking": "Highest validation ROC-AUC, followed by highest validation Average Precision.",
+    "selected_rank": 1,
+    "reason": "Frozen MobileNetV3-Small ranked first under the predeclared validation AUROC/AP selection policy."
+  },
+  "threshold_selection_policy": {
+    "criterion": "Maximum validation balanced accuracy (equivalent to maximum Youden's J).",
+    "tie_breaking": "Closest threshold to 0.5; if still tied, choose the higher threshold.",
+    "selected_validation_metrics": {
+      "run_name": "mobilenet_frozen_full_v1",
+      "threshold": 0.4665113687515259,
+      "accuracy": 0.863481228668942,
+      "balanced_accuracy": 0.8484391646063237,
+      "precision": 0.5782312925170068,
+      "sensitivity": 0.8252427184466019,
+      "specificity": 0.8716356107660456,
+      "f1": 0.6799999999999999,
+      "youden_j": 0.6968783292126475,
+      "true_negative": 421,
+      "false_positive": 62,
+      "false_negative": 18,
+      "true_positive": 85
+    }
+  },
+  "validation_provenance": {
+    "csv_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\split_v1_valid.csv",
+    "csv_sha256": "158011e9c1903a45ab9fb6decf8134201a15bec30646235be4b75fad090f39d1",
+    "calibration_summary_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\validation_analysis\\validation_calibration_v1\\validation_calibration_summary.json",
+    "calibration_summary_sha256": "7cee7a5518886b054a6270b8b15648e3ce4b15e793d42e68ed15c83f7bc3f0d1"
+  },
+  "test_data_loaded": false,
+  "test_evaluation_performed": false,
+  "model_or_threshold_changes_after_test": "PROHIBITED"
+}

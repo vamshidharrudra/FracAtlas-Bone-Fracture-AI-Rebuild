@@ -1,0 +1,4 @@
+﻿split,candidate_v2_records,clean_split_records,assignment_preserved
+train,2718,2810,True
+valid,569,598,True
+test,569,602,True

@@ -1,0 +1,127 @@
+{
+  "policy_id": "FRACATLAS_COHORT_V1",
+  "policy_status": "FROZEN_FOR_EXPERIMENTAL_SPLIT",
+  "approval_record": {
+    "approved_in_conversation": true,
+    "approval_date": "2026-11-09",
+    "approved_candidate_images": 3900,
+    "held_images": 183
+  },
+  "source_dataset": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI\\dataset\\FracAtlas",
+  "source_dataset_modified": false,
+  "historical_split_files_modified": false,
+  "legacy_audit_evidence_modified": false,
+  "candidate_inclusion_rules": [
+    "Group status must be POTENTIAL_GROUP_PENDING_SPLIT_DESIGN_NOT_CLEARANCE.",
+    "Candidate group must contain exactly one image.",
+    "Candidate group must be a singleton group.",
+    "All candidate images must have strict decode PASS.",
+    "All candidate images must have exactly one physical match.",
+    "All candidate images must have zero integrity exceptions.",
+    "Source label must be binary 0 or 1.",
+    "No label conflict flag.",
+    "No fracture-count conflict flag.",
+    "No metadata conflict flag.",
+    "No identity confirmation pending flag.",
+    "No historical clean exclusion.",
+    "No original-split unassigned flag.",
+    "No historical test-boundary hold.",
+    "Actual source SHA-256 must match the integrity register."
+  ],
+  "hold_policy": "All images in groups that do not satisfy candidate inclusion rules remain on hold. Held image metadata and audit evidence are retained without repair or modification.",
+  "candidate_group_count": 3900,
+  "candidate_image_count": 3900,
+  "candidate_label_counts": {
+    "0": 3217,
+    "1": 683
+  },
+  "hold_group_count": 117,
+  "hold_image_count": 183,
+  "hold_label_counts": {
+    "0": 147,
+    "1": 36
+  },
+  "split_protocol": {
+    "name": "STRATIFIED_GROUP_AWARE_70_15_15",
+    "seed": 42,
+    "ratios": {
+      "train": 0.7,
+      "valid": 0.15,
+      "test": 0.15
+    },
+    "stratification_variable": "Original source binary fracture label",
+    "grouping_unit": "Integrated image-similarity component. Singleton images remain individual groups.",
+    "candidate_groups_are_all_singletons": true,
+    "assignment_method": "SHA256_RANK",
+    "rank_expression": "SHA256('FRACATLAS_SPLIT_V1|SEED=42|' + normalized_image_id)",
+    "allocation_method": "LARGEST_REMAINDER",
+    "rounding_tie_priority": [
+      "train",
+      "valid",
+      "test"
+    ],
+    "class_allocations": {
+      "0": {
+        "total": 3217,
+        "train": 2252,
+        "valid": 483,
+        "test": 482
+      },
+      "1": {
+        "total": 683,
+        "train": 478,
+        "valid": 103,
+        "test": 102
+      }
+    }
+  },
+  "split_verification": {
+    "train_valid_overlap": 0,
+    "train_test_overlap": 0,
+    "valid_test_overlap": 0,
+    "candidate_union_equals_split_union": true,
+    "candidate_groups_are_all_singletons": true,
+    "split_label_counts": {
+      "train": {
+        "0": 2252,
+        "1": 478
+      },
+      "valid": {
+        "0": 483,
+        "1": 103
+      },
+      "test": {
+        "0": 482,
+        "1": 102
+      }
+    },
+    "split_image_counts": {
+      "train": 2730,
+      "valid": 586,
+      "test": 584
+    }
+  },
+  "patient_or_exam_independence_established": false,
+  "clinical_clearance_established": false,
+  "training_performed": false,
+  "training_authorized": false,
+  "split_outputs_are_proposed_experimental_partitions": true,
+  "limitations": [
+    "Image-similarity separation does not establish patient-level or examination-level independence.",
+    "Patient or examination identifiers are not available in the audited source metadata.",
+    "The 183 held images are retained and not relabeled.",
+    "The 719-row fractured-only historical partition is not reused.",
+    "Historical original and clean split assignments are not reused for this experimental split.",
+    "Candidate cohort approval is for experimental split construction, not clinical deployment or training clearance."
+  ],
+  "input_provenance": {
+    "governance_manifest": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\governance_manifest.csv",
+      "sha256": "0bd005676b200d494810da0724c11490296401956a7173d9ee7a67717c0e9412"
+    },
+    "group_feasibility_v2": {
+      "path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\data\\manifests\\experiment_group_feasibility_v2.csv",
+      "sha256": "a43e9f455c2a85de500e7e5a2633250b24966c58df1326f9619921f428b94458"
+    }
+  }
+}

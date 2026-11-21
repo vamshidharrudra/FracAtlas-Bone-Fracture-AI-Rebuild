@@ -1,0 +1,25 @@
+{
+  "stage": "6.185",
+  "historical_58_exclusions": 58,
+  "historical_58_ids_with_error_record_matches": 58,
+  "historical_58_ids_without_error_record_match": 0,
+  "unassigned_records_examined": 15,
+  "unassigned_source_label_counts": {
+    "0": 11,
+    "1": 4
+  },
+  "unassigned_pillow_results": {
+    "PASS": 14,
+    "FAIL": 1
+  },
+  "unassigned_opencv_results": {
+    "PASS": 14,
+    "FAIL": 1
+  },
+  "unassigned_coco_image_count": 4,
+  "unassigned_coco_annotation_total": 7,
+  "source_dataset_modified": false,
+  "split_files_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

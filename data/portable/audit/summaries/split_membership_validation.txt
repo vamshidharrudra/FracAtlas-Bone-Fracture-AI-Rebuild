@@ -1,0 +1,95 @@
+FRACATLAS SPLIT MEMBERSHIP VALIDATION
+=================================================================
+Status: COMPLETED
+Source files modified: NO
+Dataset CSV: <USER_HOME>\Downloads\FracAtlas_Bone_Fracture_AI\dataset\FracAtlas\dataset.csv
+Source rows: 4083
+Source columns: ['image_id', 'hand', 'leg', 'hip', 'shoulder', 'mixed', 'hardware', 'multiscan', 'fractured', 'fracture_count', 'frontal', 'lateral', 'oblique']
+Source ID column: image_id
+Source label column: fractured
+Source unique normalized IDs: 4083
+Source duplicate IDs: {}
+Source label distribution: {'0': 3364, '1': 719}
+
+[TRAIN]
+Rows: 574
+Columns: ['image_id']
+ID column: image_id
+Unique IDs: 574
+Blank ID rows: 0
+Duplicate IDs: {}
+Not found in source: []
+Duplicate source records: []
+Source label distribution:
+{
+  "available": true,
+  "source_label_column": "fractured",
+  "counts": {
+    "1": 574
+  },
+  "ambiguous_source_ids": [],
+  "unmatched_ids": []
+}
+
+[VALID]
+Rows: 82
+Columns: ['image_id']
+ID column: image_id
+Unique IDs: 82
+Blank ID rows: 0
+Duplicate IDs: {}
+Not found in source: []
+Duplicate source records: []
+Source label distribution:
+{
+  "available": true,
+  "source_label_column": "fractured",
+  "counts": {
+    "1": 82
+  },
+  "ambiguous_source_ids": [],
+  "unmatched_ids": []
+}
+
+[TEST]
+Rows: 63
+Columns: ['image_id']
+ID column: image_id
+Unique IDs: 63
+Blank ID rows: 0
+Duplicate IDs: {}
+Not found in source: []
+Duplicate source records: []
+Source label distribution:
+{
+  "available": true,
+  "source_label_column": "fractured",
+  "counts": {
+    "1": 63
+  },
+  "ambiguous_source_ids": [],
+  "unmatched_ids": []
+}
+
+[CROSS-SPLIT OVERLAPS]
+{
+  "train_and_valid": {
+    "overlap_count": 0,
+    "overlap_image_ids": []
+  },
+  "train_and_test": {
+    "overlap_count": 0,
+    "overlap_image_ids": []
+  },
+  "valid_and_test": {
+    "overlap_count": 0,
+    "overlap_image_ids": []
+  }
+}
+
+Combined split rows: 719
+Combined unique split IDs: 719
+Source IDs not in these splits: 3364
+Split IDs not found in source: 0
+
+This report validates membership only. It does not establish that these files are the same split family as historical audit evidence, and it does not authorize training or evaluation.

@@ -1,0 +1,140 @@
+{
+  "status": "COMPLETED",
+  "audit_name": "annotation_localization_followup_v1",
+  "created_utc": "2026-11-10T02:58:33.354746+00:00",
+  "scope": {
+    "training_and_validation_only": true,
+    "test_annotation_contents_accessed": false,
+    "original_dataset_modified": false
+  },
+  "dimension_mismatch_count": 19,
+  "exif_orientation_distribution": {
+    "6": 14,
+    "8": 5
+  },
+  "xml_dimension_matches_exif_oriented_count": 19,
+  "xml_dimension_matches_raw_count": 0,
+  "img0002628": {
+    "image_id": "img0002628",
+    "raw_dimensions": [
+      373,
+      454
+    ],
+    "exif_orientation": 8,
+    "exif_oriented_dimensions": [
+      454,
+      373
+    ],
+    "voc_xml_dimensions": [
+      454,
+      373
+    ],
+    "voc_box": [
+      177.0,
+      75.0,
+      214.0,
+      99.0
+    ],
+    "yolo_box": [
+      0,
+      0.431084,
+      0.233141,
+      0.081078,
+      0.064967
+    ],
+    "yolo_scaled_to_raw_dimensions": [
+      145.673285,
+      91.098505,
+      175.915379,
+      120.59352299999999
+    ],
+    "yolo_scaled_to_xml_dimensions": [
+      177.30743,
+      74.8452475,
+      214.11684200000002,
+      99.07793849999999
+    ],
+    "iou_using_raw_dimensions": 0.0,
+    "iou_using_xml_dimensions": 0.9791545650461237
+  },
+  "low_iou": {
+    "cutoff": 0.9,
+    "low_iou_row_count": 8,
+    "unique_image_count": 8,
+    "box_order_assignment_results": [
+      {
+        "image_id": "img0000307",
+        "voc_box_count": 3,
+        "yolo_box_count": 3,
+        "ordered_mean_iou": 0.9372694049989025,
+        "best_assignment_mean_iou": 0.9372694049989025,
+        "best_assignment_yolo_indices": "1;2;3",
+        "box_order_changes_improve_mean_iou": false
+      },
+      {
+        "image_id": "img0001869",
+        "voc_box_count": 2,
+        "yolo_box_count": 2,
+        "ordered_mean_iou": 0.9306616843407118,
+        "best_assignment_mean_iou": 0.9306616843407118,
+        "best_assignment_yolo_indices": "1;2",
+        "box_order_changes_improve_mean_iou": false
+      },
+      {
+        "image_id": "img0002404",
+        "voc_box_count": 2,
+        "yolo_box_count": 2,
+        "ordered_mean_iou": 0.919820203319899,
+        "best_assignment_mean_iou": 0.919820203319899,
+        "best_assignment_yolo_indices": "1;2",
+        "box_order_changes_improve_mean_iou": false
+      },
+      {
+        "image_id": "img0002413",
+        "voc_box_count": 2,
+        "yolo_box_count": 2,
+        "ordered_mean_iou": 0.9339227936607589,
+        "best_assignment_mean_iou": 0.9339227936607589,
+        "best_assignment_yolo_indices": "1;2",
+        "box_order_changes_improve_mean_iou": false
+      },
+      {
+        "image_id": "img0002560",
+        "voc_box_count": 4,
+        "yolo_box_count": 4,
+        "ordered_mean_iou": 0.9361858709032833,
+        "best_assignment_mean_iou": 0.9361858709032832,
+        "best_assignment_yolo_indices": "1;2;3;4",
+        "box_order_changes_improve_mean_iou": false
+      },
+      {
+        "image_id": "img0002567",
+        "voc_box_count": 3,
+        "yolo_box_count": 3,
+        "ordered_mean_iou": 0.930687431456394,
+        "best_assignment_mean_iou": 0.930687431456394,
+        "best_assignment_yolo_indices": "1;2;3",
+        "box_order_changes_improve_mean_iou": false
+      },
+      {
+        "image_id": "img0002571",
+        "voc_box_count": 3,
+        "yolo_box_count": 3,
+        "ordered_mean_iou": 0.930685006672868,
+        "best_assignment_mean_iou": 0.930685006672868,
+        "best_assignment_yolo_indices": "1;2;3",
+        "box_order_changes_improve_mean_iou": false
+      },
+      {
+        "image_id": "img0002589",
+        "voc_box_count": 4,
+        "yolo_box_count": 4,
+        "ordered_mean_iou": 0.9411556142515924,
+        "best_assignment_mean_iou": 0.9411556142515924,
+        "best_assignment_yolo_indices": "1;2;3;4",
+        "box_order_changes_improve_mean_iou": false
+      }
+    ]
+  },
+  "interpretation_limit": "EXIF orientation and coordinate experiments are observational checks. They do not authorize changing the source annotations or training preprocessing."
+}

@@ -1,0 +1,21 @@
+{
+  "stage": "6.194",
+  "components_checked": 5,
+  "unique_component_image_rows": 17,
+  "unique_component_image_ids": 17,
+  "components_reconstructing_correctly": 5,
+  "components_with_correct_member_flags": 5,
+  "components_with_all_source_records": 5,
+  "components_with_verified_exact_hashes": 5,
+  "components_with_fracture_label_conflicts": 1,
+  "components_with_fracture_count_conflicts": 1,
+  "components_with_metadata_conflicts": 2,
+  "components_crossing_original_splits": 5,
+  "components_crossing_clean_splits": 5,
+  "cross_component_overlap_pairs": 0,
+  "candidate_visual_matches_confirmed_as_exact": false,
+  "source_dataset_modified": false,
+  "split_files_modified": false,
+  "images_modified": false,
+  "checkpoints_modified": false
+}

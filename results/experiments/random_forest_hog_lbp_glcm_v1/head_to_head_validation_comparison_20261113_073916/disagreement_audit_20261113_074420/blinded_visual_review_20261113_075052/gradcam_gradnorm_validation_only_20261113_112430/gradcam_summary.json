@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETED",
+  "analysis": "gradnorm_positive_class_gradcam_disagreement_cases",
+  "scope": "split_v1_validation_only",
+  "checkpoint": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\fracture_evidence_study_gradnorm_windowed_v1_retry1\\windowed_gradnorm_seed_42\\best_checkpoint.pt",
+  "checkpoint_sha256": "88b9a887d7ea471d1eaf8e9182790653444a86b4c21fb849ff1d7c7fc06159ef",
+  "checkpoint_epoch": 8,
+  "protocol_id": "windowed_bounded_ema_gradnorm_v1_retry1",
+  "target_layer": "model.encoder.features[12]",
+  "target_score": "positive-class classification logit",
+  "preprocessing": "EXIF correction, RGB conversion, aspect-preserving bilinear resize, centered black padding to 384x384, ImageNet normalization.",
+  "selected_groups": {
+    "B": 8,
+    "C": 8,
+    "D": 8
+  },
+  "generated_cases": 24,
+  "maximum_probability_difference_from_saved_validation": 1.5497207641601562e-06,
+  "probability_reproduction_tolerance": 0.0001,
+  "probability_reproduction_passed": true,
+  "test_manifest_opened": false,
+  "test_images_loaded": false,
+  "model_retrained": false,
+  "checkpoint_modified": false,
+  "source_images_modified": false,
+  "manifests_modified": false,
+  "interpretation_limits": [
+    "Grad-CAM highlights model-associated spatial features; it does not establish a fracture or clinical causation.",
+    "Heatmap intensity is not a probability or calibrated confidence.",
+    "The overlays are exploratory visual explanations, not radiologist annotations or fracture boundaries."
+  ],
+  "created_utc": "2026-11-13T05:54:55.206862+00:00"
+}

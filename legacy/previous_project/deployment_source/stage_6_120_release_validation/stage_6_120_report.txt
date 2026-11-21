@@ -1,0 +1,66 @@
+STAGE 6.120 — FINAL DEPLOYMENT RELEASE VALIDATION
+====================================================================
+
+Release status: RELEASE_VALIDATED
+Checks passed: 7/7
+
+RELEASE CHECKS
+PASS: required_package_and_audit_files_present
+PASS: checkpoint_sha256_verified
+PASS: model_configuration_valid
+PASS: package_manifest_valid
+PASS: stage_6_119_audit_valid
+PASS: inference_script_present_and_nonempty
+PASS: readme_present_and_nonempty
+
+CONFIGURATION CHECKS
+PASS: correct_model
+PASS: correct_stage
+PASS: correct_checkpoint_hash
+PASS: correct_resolution
+PASS: correct_threshold
+PASS: correct_input_color
+PASS: clinical_use_disabled
+PASS: correct_mean
+PASS: correct_std
+
+PACKAGE MANIFEST CHECKS
+PASS: package_status_created
+PASS: hash_verified
+PASS: manifest_checkpoint_hash
+PASS: training_not_performed
+PASS: model_not_modified
+PASS: threshold_not_changed
+PASS: test_not_accessed
+
+STAGE 6.119 AUDIT CHECKS
+PASS: audit_stage_correct
+PASS: audit_passed
+PASS: all_audit_checks_passed
+PASS: expected_image_count
+PASS: all_prediction_rows_present
+PASS: zero_inference_failures
+PASS: all_masks_present
+PASS: all_overlays_present
+PASS: all_masks_readable
+PASS: all_overlays_readable
+
+MODEL IDENTITY
+Model: DeepLabV3-MobileNetV3-Large
+Stage: 6.109
+Checkpoint SHA256: 393e5852ea7f5e7a7c29b297cfd071deecbae8a9473b3830c282093756401756
+Resolution: 384
+Threshold: 0.1
+
+BATCH INFERENCE
+Images processed: 719
+Failures: 0
+
+RESEARCH LIMITATIONS
+This release is a research inference package. It is not clinically validated or approved for diagnostic use. Patient-level independence remains unverified, and previously identified perceptual duplicate and label-conflict concerns remain research limitations.
+
+PROCESS INTEGRITY
+Training performed: NO
+Model modified: NO
+Threshold changed: NO
+Test split accessed: NO

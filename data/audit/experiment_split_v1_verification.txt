@@ -1,0 +1,75 @@
+EXPERIMENT SPLIT V1 — INDEPENDENT VERIFICATION
+============================================================================
+Status: VERIFIED
+
+Source images: 4083
+Candidate images: 3900
+Held images: 183
+
+Candidate labels:
+{
+  "0": 3217,
+  "1": 683
+}
+
+Held labels:
+{
+  "0": 147,
+  "1": 36
+}
+
+Split image counts:
+{
+  "train": 2730,
+  "valid": 586,
+  "test": 584
+}
+
+Split label counts:
+{
+  "train": {
+    "0": 2252,
+    "1": 478
+  },
+  "valid": {
+    "0": 483,
+    "1": 103
+  },
+  "test": {
+    "0": 482,
+    "1": 102
+  }
+}
+
+Split overlap:
+{
+  "train_valid": 0,
+  "train_test": 0,
+  "valid_test": 0
+}
+
+Candidate physical SHA-256 checks: 3900/3900 PASS
+Deterministic allocation reproduction: PASS
+Source input provenance hashes: PASS
+Candidate and hold union: PASS
+Candidate and hold overlap: ZERO
+Held images inside model splits: ZERO
+Held membership split fields blank: PASS
+Train/validation overlap: ZERO
+Train/test overlap: ZERO
+Validation/test overlap: ZERO
+Split union equals candidate cohort: PASS
+
+Protection checks:
+Source dataset modified: NO
+Historical splits modified: NO
+Legacy audit evidence modified: NO
+Training performed: NO
+Training authorized: NO
+Patient/exam independence established: NO
+
+Limitations:
+- Image-similarity group separation does not establish patient-level or examination-level independence.
+- No patient or examination identifiers have been established in the audited source metadata.
+- The 183 held images remain outside all experiment splits.
+- This verification does not establish clinical clearance or authorize model training.

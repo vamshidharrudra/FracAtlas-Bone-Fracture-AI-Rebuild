@@ -1,0 +1,87 @@
+{
+  "status": "COMPLETED",
+  "audit_name": "coco_vgg_geometry_v1",
+  "created_utc": "2026-11-10T03:08:30.974666+00:00",
+  "scope": {
+    "training_images": 2730,
+    "validation_images": 586,
+    "development_images": 3316,
+    "positive_images": 581,
+    "negative_images": 2735,
+    "test_annotation_geometry_processed": false,
+    "original_dataset_modified": false
+  },
+  "categories": {
+    "fractured": 1
+  },
+  "coco": {
+    "development_image_records": 581,
+    "development_annotated_images": 581,
+    "development_annotation_records": 748,
+    "development_polygon_components": 748,
+    "annotation_count_distribution": {
+      "0": 2735,
+      "1": 445,
+      "2": 114,
+      "3": 14,
+      "4": 7,
+      "5": 1
+    }
+  },
+  "vgg": {
+    "development_image_records": 581,
+    "development_polygon_regions": 748
+  },
+  "dimension_validation": {
+    "image_dimension_mismatches": 0,
+    "comparison_frame": "EXIF-transposed display dimensions."
+  },
+  "polygon_validation": {
+    "exact_vertex_geometry_matches": 748,
+    "polygon_geometry_mismatches": 0,
+    "vertex_count_mismatches": 0,
+    "invalid_coco_polygons": 0,
+    "invalid_vgg_polygons": 0,
+    "coordinate_tolerance": 1e-05,
+    "vertex_coordinate_error": {
+      "count": 748,
+      "mean": 0.0,
+      "median": 0.0,
+      "maximum": 0.0
+    }
+  },
+  "bbox_validation": {
+    "bbox_polygon_mismatches": 0,
+    "bbox_max_coordinate_error": {
+      "count": 748,
+      "mean": 0.0,
+      "median": 0.0,
+      "maximum": 0.0
+    }
+  },
+  "area_validation": {
+    "area_polygon_mismatches": 0,
+    "relative_area_error": {
+      "count": 748,
+      "mean": 2.823911361146954e-14,
+      "median": 1.617117741754314e-14,
+      "maximum": 2.6009036889782715e-13
+    },
+    "mismatch_relative_error_cutoff": 0.01
+  },
+  "semantic_validation": {
+    "unexpected_category_count": 0
+  },
+  "issue_distribution": {
+    "COCO_IMAGE_RECORD_MISSING": 2735,
+    "VGG_IMAGE_RECORD_MISSING": 2735
+  },
+  "provenance_note": "COCO and VGG are two representations of the FracAtlas polygon annotations. Matching geometries demonstrate conversion consistency, not independent annotation agreement.",
+  "interpretation_limits": [
+    "Only the approved training and validation IDs were analyzed.",
+    "Test annotation geometry was not processed.",
+    "Polygon matching compares corresponding COCO/VGG region order and also permits cyclic vertex rotation or reversal.",
+    "COCO area is compared with polygon shoelace area; differences may reflect annotation rasterization conventions.",
+    "A geometric match between formats is not clinical validation."
+  ]
+}

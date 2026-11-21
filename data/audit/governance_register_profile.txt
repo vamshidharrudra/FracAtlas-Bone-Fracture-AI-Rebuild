@@ -1,0 +1,943 @@
+FRACATLAS GOVERNANCE REGISTER PROFILE
+Registers inspected: 9
+
+=================================================================
+REGISTER: integrated_membership
+FILE: stage_6_196_integrated_group_register/integrated_image_membership.csv
+ROWS: 124
+
+
+FIELD: integrated_component (blank=0)
+  'ICOMP_007': 5
+  'ICOMP_001': 3
+  'ICOMP_004': 3
+  'ICOMP_005': 3
+  'ICOMP_008': 3
+  'ICOMP_009': 3
+  'ICOMP_002': 2
+  'ICOMP_003': 2
+  'ICOMP_006': 2
+  'ICOMP_010': 2
+  'ICOMP_011': 2
+  'ICOMP_012': 2
+  'ICOMP_013': 2
+  'ICOMP_014': 2
+  'ICOMP_015': 2
+
+FIELD: image_id (blank=0)
+  'IMG0000001': 1
+  'IMG0001508': 1
+  'IMG0002295': 1
+  'IMG0000006': 1
+  'IMG0002294': 1
+  'IMG0000000': 1
+  'IMG0002292': 1
+  'IMG0000261': 1
+  'IMG0002299': 1
+  'IMG0002300': 1
+  'IMG0002298': 1
+  'IMG0002379': 1
+  'IMG0002467': 1
+  'IMG0000002': 1
+  'IMG0002296': 1
+
+FIELD: candidate_group_membership (blank=0)
+  'NONE': 22
+  'DUPGROUP_0016': 2
+  'DUPGROUP_0001': 2
+  'DUPGROUP_0017': 2
+  'DUPGROUP_0013': 2
+  'DUPGROUP_0018': 2
+  'DUPGROUP_0002': 2
+  'DUPGROUP_0003': 2
+  'DUPGROUP_0004': 2
+  'DUPGROUP_0005': 2
+  'DUPGROUP_0006': 2
+  'DUPGROUP_0007': 2
+  'DUPGROUP_0008': 2
+  'DUPGROUP_0009': 2
+  'DUPGROUP_0010': 2
+
+FIELD: exact_group_membership (blank=0)
+  'NONE': 97
+  'DUP_0008': 4
+  'DUP_0004': 3
+  'DUP_0001': 2
+  'DUP_0002': 2
+  'DUP_0003': 2
+  'DUP_0006': 2
+  'DUP_0007': 2
+  'DUP_0010': 2
+  'DUP_0011': 2
+  'DUP_0012': 2
+  'DUP_0013': 2
+  'DUP_0014': 2
+
+FIELD: fractured (blank=0)
+  '0': 90
+  '1': 34
+
+FIELD: original_split (blank=0)
+  'train': 49
+  'test': 30
+  'valid': 30
+  'NONE': 15
+
+FIELD: clean_split (blank=0)
+  'train': 49
+  'test': 30
+  'valid': 29
+  'NONE': 16
+
+FIELD: current_exact_hash_result (blank=0)
+  'NOT_APPLICABLE': 97
+  'True': 27
+
+SAMPLE RECORDS:
+{
+  "integrated_component": "ICOMP_001",
+  "image_id": "IMG0000001",
+  "candidate_group_membership": "DUPGROUP_0016",
+  "exact_group_membership": "DUP_0001",
+  "fractured": "0",
+  "original_split": "test",
+  "clean_split": "test",
+  "current_exact_hash_result": "True"
+}
+{
+  "integrated_component": "ICOMP_001",
+  "image_id": "IMG0001508",
+  "candidate_group_membership": "DUPGROUP_0016",
+  "exact_group_membership": "NONE",
+  "fractured": "0",
+  "original_split": "train",
+  "clean_split": "train",
+  "current_exact_hash_result": "NOT_APPLICABLE"
+}
+{
+  "integrated_component": "ICOMP_001",
+  "image_id": "IMG0002295",
+  "candidate_group_membership": "NONE",
+  "exact_group_membership": "DUP_0001",
+  "fractured": "0",
+  "original_split": "NONE",
+  "clean_split": "NONE",
+  "current_exact_hash_result": "True"
+}
+
+=================================================================
+REGISTER: integrated_components
+FILE: stage_6_196_integrated_group_register/integrated_component_register.csv
+ROWS: 58
+
+
+FIELD: integrated_component (blank=0)
+  'ICOMP_001': 1
+  'ICOMP_002': 1
+  'ICOMP_003': 1
+  'ICOMP_004': 1
+  'ICOMP_005': 1
+  'ICOMP_006': 1
+  'ICOMP_007': 1
+  'ICOMP_008': 1
+  'ICOMP_009': 1
+  'ICOMP_010': 1
+  'ICOMP_011': 1
+  'ICOMP_012': 1
+  'ICOMP_013': 1
+  'ICOMP_014': 1
+  'ICOMP_015': 1
+
+FIELD: candidate_group_count (blank=0)
+  '1': 51
+  '0': 7
+
+FIELD: exact_hash_group_count (blank=0)
+  '0': 46
+  '1': 12
+
+FIELD: image_count (blank=0)
+  '2': 52
+  '3': 5
+  '5': 1
+
+FIELD: image_ids (blank=0)
+  'IMG0000001|IMG0001508|IMG0002295': 1
+  'IMG0000006|IMG0002294': 1
+  'IMG0000000|IMG0002292': 1
+  'IMG0000261|IMG0002299|IMG0002300': 1
+  'IMG0002298|IMG0002379|IMG0002467': 1
+  'IMG0000002|IMG0002296': 1
+  'IMG0000003|IMG0000005|IMG0001378|IMG0002291|IMG0002293': 1
+  'IMG0003034|IMG0004314|IMG0004341': 1
+  'IMG0000004|IMG0001414|IMG0002297': 1
+  'IMG0004308|IMG0004347': 1
+  'IMG0004310|IMG0004346': 1
+  'IMG0001763|IMG0002615': 1
+  'IMG0002337|IMG0002340': 1
+  'IMG0002646|IMG0004072': 1
+  'IMG0002653|IMG0004068': 1
+
+FIELD: fractured_values (blank=0)
+  '0': 41
+  '1': 15
+  '0|1': 2
+
+FIELD: label_consistency (blank=0)
+  'True': 56
+  'False': 2
+
+FIELD: count_consistency (blank=0)
+  'True': 52
+  'False': 6
+
+FIELD: metadata_conflict_columns (blank=0)
+  'NONE': 51
+  'frontal|oblique': 3
+  'frontal': 1
+  'lateral|oblique': 1
+  'leg|mixed': 1
+  'frontal|lateral': 1
+
+FIELD: review_status (blank=0)
+  'CROSS_SPLIT_REVIEW_REQUIRED': 40
+  'METADATA_REVIEW_REQUIRED': 6
+  'NO_CROSS_SPLIT_FLAG_FROM_CURRENT_MEMBERSHIP': 6
+  'CRITICAL_LABEL_OR_COUNT_REVIEW': 6
+
+FIELD: visual_matches_remain_preliminary (blank=0)
+  'True': 58
+
+FIELD: split_assignment_made (blank=0)
+  'False': 58
+
+SAMPLE RECORDS:
+{
+  "integrated_component": "ICOMP_001",
+  "candidate_group_count": "1",
+  "exact_hash_group_count": "1",
+  "image_count": "3",
+  "image_ids": "IMG0000001|IMG0001508|IMG0002295",
+  "fractured_values": "0",
+  "label_consistency": "True",
+  "count_consistency": "True",
+  "metadata_conflict_columns": "NONE",
+  "review_status": "CROSS_SPLIT_REVIEW_REQUIRED",
+  "visual_matches_remain_preliminary": "True",
+  "split_assignment_made": "False"
+}
+{
+  "integrated_component": "ICOMP_002",
+  "candidate_group_count": "0",
+  "exact_hash_group_count": "1",
+  "image_count": "2",
+  "image_ids": "IMG0000006|IMG0002294",
+  "fractured_values": "0",
+  "label_consistency": "True",
+  "count_consistency": "True",
+  "metadata_conflict_columns": "frontal|oblique",
+  "review_status": "METADATA_REVIEW_REQUIRED",
+  "visual_matches_remain_preliminary": "True",
+  "split_assignment_made": "False"
+}
+{
+  "integrated_component": "ICOMP_003",
+  "candidate_group_count": "0",
+  "exact_hash_group_count": "1",
+  "image_count": "2",
+  "image_ids": "IMG0000000|IMG0002292",
+  "fractured_values": "0",
+  "label_consistency": "True",
+  "count_consistency": "True",
+  "metadata_conflict_columns": "NONE",
+  "review_status": "NO_CROSS_SPLIT_FLAG_FROM_CURRENT_MEMBERSHIP",
+  "visual_matches_remain_preliminary": "True",
+  "split_assignment_made": "False"
+}
+
+=================================================================
+REGISTER: risk_register
+FILE: stage_6_202_integrated_risk_reconciliation/master_integrated_risk_register.csv
+ROWS: 58
+
+
+FIELD: integrated_component (blank=0)
+  'ICOMP_008': 1
+  'ICOMP_022': 1
+  'ICOMP_005': 1
+  'ICOMP_001': 1
+  'ICOMP_007': 1
+  'ICOMP_026': 1
+  'ICOMP_028': 1
+  'ICOMP_031': 1
+  'ICOMP_018': 1
+  'ICOMP_027': 1
+  'ICOMP_029': 1
+  'ICOMP_030': 1
+  'ICOMP_033': 1
+  'ICOMP_035': 1
+  'ICOMP_057': 1
+
+FIELD: fracture_label_conflict (blank=0)
+  'False': 56
+  'True': 2
+
+FIELD: fracture_count_conflict (blank=0)
+  'False': 52
+  'True': 6
+
+FIELD: metadata_conflict (blank=0)
+  'False': 51
+  'True': 7
+
+FIELD: test_split_involved (blank=0)
+  'True': 30
+  'False': 28
+
+FIELD: visual_review_present (blank=0)
+  'False': 48
+  'True': 10
+
+FIELD: identity_confirmation_pending (blank=0)
+  'False': 48
+  'True': 10
+
+FIELD: risk_categories (blank=0)
+  'TEST_BOUNDARY_REVIEW': 19
+  'NO_FLAGGED_RISK': 18
+  'TEST_BOUNDARY_REVIEW|VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING': 5
+  'VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING': 4
+  'METADATA_CONFLICT|TEST_BOUNDARY_REVIEW': 3
+  'FRACTURE_COUNT_CONFLICT': 3
+  'METADATA_CONFLICT': 2
+  'FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|METADATA_CONFLICT': 1
+  'FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW': 1
+  'METADATA_CONFLICT|TEST_BOUNDARY_REVIEW|VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING': 1
+  'FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW': 1
+
+FIELD: reconciled_priority (blank=0)
+  'HIGH': 35
+  'LOW': 18
+  'MODERATE': 3
+  'CRITICAL': 2
+
+FIELD: existing_disposition (blank=0)
+  'TEST_BOUNDARY_REVIEW': 23
+  'KEEP_TOGETHER_IN_FUTURE_SPLIT': 17
+  'HOLD_METADATA_REVIEW': 6
+  'RETAIN_CURRENT_SINGLE_SPLIT': 6
+  'HOLD_FRACTURE_COUNT_RECONCILIATION': 4
+  'HOLD_LABEL_ADJUDICATION': 2
+
+FIELD: existing_future_action (blank=0)
+  'Prevent linked candidate members from being distributed across train, validation and test in a future split. Preserve th ...[truncated]': 23
+  'Keep the provisional component together in a future group-aware split proposal.': 17
+  'Preserve source metadata and investigate conflicting fields. Do not automatically relabel.': 6
+  'No cross-split correction is indicated by current membership. Retain existing assignment pending full review.': 6
+  "Review the fracture-count discrepancy before finalizing the component's future split treatment.": 4
+  'Do not resolve labels or assign this component to a corrected split until the source-label conflict is reviewed.': 2
+
+FIELD: dataset_action_authorized (blank=0)
+  'False': 58
+
+SAMPLE RECORDS:
+{
+  "integrated_component": "ICOMP_008",
+  "fracture_label_conflict": "True",
+  "fracture_count_conflict": "True",
+  "metadata_conflict": "True",
+  "test_split_involved": "False",
+  "visual_review_present": "False",
+  "identity_confirmation_pending": "False",
+  "risk_categories": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|METADATA_CONFLICT",
+  "reconciled_priority": "CRITICAL",
+  "existing_disposition": "HOLD_LABEL_ADJUDICATION",
+  "existing_future_action": "Do not resolve labels or assign this component to a corrected split until the source-label conflict is reviewed.",
+  "dataset_action_authorized": "False"
+}
+{
+  "integrated_component": "ICOMP_022",
+  "fracture_label_conflict": "True",
+  "fracture_count_conflict": "True",
+  "metadata_conflict": "False",
+  "test_split_involved": "True",
+  "visual_review_present": "False",
+  "identity_confirmation_pending": "False",
+  "risk_categories": "FRACTURE_LABEL_CONFLICT|FRACTURE_COUNT_CONFLICT|TEST_BOUNDARY_REVIEW",
+  "reconciled_priority": "CRITICAL",
+  "existing_disposition": "HOLD_LABEL_ADJUDICATION",
+  "existing_future_action": "Do not resolve labels or assign this component to a corrected split until the source-label conflict is reviewed.",
+  "dataset_action_authorized": "False"
+}
+{
+  "integrated_component": "ICOMP_005",
+  "fracture_label_conflict": "False",
+  "fracture_count_conflict": "False",
+  "metadata_conflict": "True",
+  "test_split_involved": "True",
+  "visual_review_present": "True",
+  "identity_confirmation_pending": "True",
+  "risk_categories": "METADATA_CONFLICT|TEST_BOUNDARY_REVIEW|VISUAL_IDENTITY_REVIEW|IDENTITY_CONFIRMATION_PENDING",
+  "reconciled_priority": "HIGH",
+  "existing_disposition": "HOLD_METADATA_REVIEW",
+  "existing_future_action": "Preserve source metadata and investigate conflicting fields. Do not automatically relabel.",
+  "dataset_action_authorized": "False"
+}
+
+=================================================================
+REGISTER: image_integrity
+FILE: stage_6_204_final_integrity_verification/image_integrity_inventory.csv
+ROWS: 4083
+
+
+FIELD: image_id (blank=0)
+  'IMG0000000.jpg': 1
+  'IMG0000001.jpg': 1
+  'IMG0000002.jpg': 1
+  'IMG0000003.jpg': 1
+  'IMG0000004.jpg': 1
+  'IMG0000005.jpg': 1
+  'IMG0000006.jpg': 1
+  'IMG0000007.jpg': 1
+  'IMG0000008.jpg': 1
+  'IMG0000009.jpg': 1
+  'IMG0000010.jpg': 1
+  'IMG0000011.jpg': 1
+  'IMG0000012.jpg': 1
+  'IMG0000013.jpg': 1
+  'IMG0000014.jpg': 1
+
+FIELD: physical_matches (blank=0)
+  '1': 4081
+  '2': 2
+
+FIELD: decode_status (blank=0)
+  'PASS': 4022
+  'FAIL': 59
+  'NOT_CHECKED': 2
+
+FIELD: decode_error (blank=4022)
+  '': 4022
+  'image file is truncated (5 bytes not processed)': 4
+  'image file is truncated (8 bytes not processed)': 4
+  'image file is truncated (22 bytes not processed)': 3
+  'image file is truncated (14 bytes not processed)': 3
+  'image file is truncated (0 bytes not processed)': 3
+  'image file is truncated (24 bytes not processed)': 3
+  'image file is truncated (17 bytes not processed)': 3
+  'image file is truncated (40 bytes not processed)': 3
+  'image file is truncated (10 bytes not processed)': 3
+  'Missing or multiple physical matches': 2
+  'image file is truncated (20 bytes not processed)': 2
+  'image file is truncated (3 bytes not processed)': 2
+  'image file is truncated (6 bytes not processed)': 2
+  'image file is truncated (1 bytes not processed)': 2
+
+FIELD: sha256 (blank=2)
+  '839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8': 4
+  '36e2dac594a5cdf991ba137d4e217ba7b9bcd38cd25ab8ca8f51c760f8726e79': 3
+  '336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b': 2
+  '07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2': 2
+  '760b8dd14fd52f5693432ffde907f7222307f8e34f2ce7e16184c3e8aa088606': 2
+  'bbab6c638a104aaae1d6cab2cb135a3d4b4be1245ba0e55af585e7e8c6724222': 2
+  '2b86b8befc22c0f61caa2c5bfff974269e8970bae378e2af445b3526632d7153': 2
+  'e62067d2c3697ffde37c6380423a88383e245202b4a9111b6f6cc70d9168a88c': 2
+  '5c9aefedc114e5503d938ca16770aac6a7b438db3baef9b03f5408411f631753': 2
+  '': 2
+  'bd5323bd67721ecbe7302ffa720a214bca34c35ff71e6e13286873731b205c55': 2
+  'dff4b72d2e6e75cbd614bb5b2f388ef353f0d41b01fa0aff5d34029a4c5f7f63': 2
+  '9a09eb47c5b0aa331d40a3038bcdeb0536f13abe32526cd9f162d004d4564c48': 2
+  '0638ec2d2b207a5dc8142140927479bf7f40957baa7d340d7dd59b03e912ee3f': 1
+  '6580b6b3d92c9e23c05718bb2d09da5326dd6614e8307a8fd61eba3c444000cc': 1
+
+SAMPLE RECORDS:
+{
+  "image_id": "IMG0000000.jpg",
+  "physical_matches": "1",
+  "decode_status": "PASS",
+  "decode_error": "",
+  "sha256": "336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b"
+}
+{
+  "image_id": "IMG0000001.jpg",
+  "physical_matches": "1",
+  "decode_status": "PASS",
+  "decode_error": "",
+  "sha256": "07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2"
+}
+{
+  "image_id": "IMG0000002.jpg",
+  "physical_matches": "1",
+  "decode_status": "PASS",
+  "decode_error": "",
+  "sha256": "760b8dd14fd52f5693432ffde907f7222307f8e34f2ce7e16184c3e8aa088606"
+}
+
+=================================================================
+REGISTER: integrity_exceptions
+FILE: stage_6_205_final_evaluator_audit_report/integrity_exceptions.csv
+ROWS: 62
+
+
+FIELD: exception_type (blank=0)
+  'STRICT_DECODE_FAILURE': 59
+  'NO_UNIQUE_PHYSICAL_IMAGE_MATCH': 2
+  'HISTORICAL_CHECKPOINT_HASH_NOT_FOUND': 1
+
+FIELD: stage (blank=0)
+  '6.204': 61
+  '6.8': 1
+
+FIELD: image_id (blank=1)
+  'IMG0003375.jpg': 1
+  'IMG0003376.jpg': 1
+  'IMG0004028.jpg': 1
+  'IMG0004029.jpg': 1
+  'IMG0004036.jpg': 1
+  'IMG0004070.jpg': 1
+  'IMG0004073.jpg': 1
+  'IMG0004076.jpg': 1
+  'IMG0004079.jpg': 1
+  'IMG0004084.jpg': 1
+  'IMG0004092.jpg': 1
+  'IMG0004098.jpg': 1
+  'IMG0004100.jpg': 1
+  'IMG0004109.jpg': 1
+  'IMG0004119.jpg': 1
+
+FIELD: physical_matches (blank=1)
+  '1': 59
+  '2': 2
+  '': 1
+
+FIELD: decode_status (blank=1)
+  'FAIL': 59
+  'NOT_CHECKED': 2
+  '': 1
+
+FIELD: fractured (blank=1)
+  '0': 59
+  '1': 2
+  '': 1
+
+FIELD: disposition (blank=0)
+  'RECORDED_ONLY_NOT_REPAIRED': 61
+  'Expected historical hash was not located in the current project search. This is not a confirmed hash mismatch or proof o ...[truncated]': 1
+
+SAMPLE RECORDS:
+{
+  "exception_type": "NO_UNIQUE_PHYSICAL_IMAGE_MATCH",
+  "stage": "6.204",
+  "image_id": "IMG0003375.jpg",
+  "physical_matches": "2",
+  "decode_status": "NOT_CHECKED",
+  "fractured": "1",
+  "disposition": "RECORDED_ONLY_NOT_REPAIRED"
+}
+{
+  "exception_type": "NO_UNIQUE_PHYSICAL_IMAGE_MATCH",
+  "stage": "6.204",
+  "image_id": "IMG0003376.jpg",
+  "physical_matches": "2",
+  "decode_status": "NOT_CHECKED",
+  "fractured": "1",
+  "disposition": "RECORDED_ONLY_NOT_REPAIRED"
+}
+{
+  "exception_type": "STRICT_DECODE_FAILURE",
+  "stage": "6.204",
+  "image_id": "IMG0004028.jpg",
+  "physical_matches": "1",
+  "decode_status": "FAIL",
+  "fractured": "0",
+  "disposition": "RECORDED_ONLY_NOT_REPAIRED"
+}
+
+=================================================================
+REGISTER: clean_exclusions
+FILE: stage_6_183_exclusion_provenance/58_clean_excluded_record_details.csv
+ROWS: 58
+
+
+FIELD: image_id (blank=0)
+  'IMG0004028.jpg': 1
+  'IMG0004029.jpg': 1
+  'IMG0004036.jpg': 1
+  'IMG0004070.jpg': 1
+  'IMG0004073.jpg': 1
+  'IMG0004076.jpg': 1
+  'IMG0004079.jpg': 1
+  'IMG0004084.jpg': 1
+  'IMG0004092.jpg': 1
+  'IMG0004098.jpg': 1
+  'IMG0004100.jpg': 1
+  'IMG0004109.jpg': 1
+  'IMG0004119.jpg': 1
+  'IMG0004120.jpg': 1
+  'IMG0004121.jpg': 1
+
+FIELD: exclusion_type (blank=0)
+  'PRESENT_ORIGINAL_BUT_ABSENT_CLEAN': 58
+
+FIELD: original_split (blank=0)
+  'train': 37
+  'valid': 11
+  'test': 10
+
+FIELD: clean_split (blank=0)
+  'NONE': 58
+
+FIELD: source_fractured (blank=0)
+  '0': 58
+
+FIELD: physical_image_file_count (blank=0)
+  '1': 58
+
+FIELD: physical_image_found (blank=0)
+  'True': 58
+
+SAMPLE RECORDS:
+{
+  "image_id": "IMG0004028.jpg",
+  "exclusion_type": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+  "original_split": "test",
+  "clean_split": "NONE",
+  "source_fractured": "0",
+  "physical_image_file_count": "1",
+  "physical_image_found": "True"
+}
+{
+  "image_id": "IMG0004029.jpg",
+  "exclusion_type": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+  "original_split": "train",
+  "clean_split": "NONE",
+  "source_fractured": "0",
+  "physical_image_file_count": "1",
+  "physical_image_found": "True"
+}
+{
+  "image_id": "IMG0004036.jpg",
+  "exclusion_type": "PRESENT_ORIGINAL_BUT_ABSENT_CLEAN",
+  "original_split": "train",
+  "clean_split": "NONE",
+  "source_fractured": "0",
+  "physical_image_file_count": "1",
+  "physical_image_found": "True"
+}
+
+=================================================================
+REGISTER: unassigned_records
+FILE: stage_6_186_unassigned_split_provenance/15_unassigned_source_metadata_and_current_status.csv
+ROWS: 15
+
+
+FIELD: image_id (blank=0)
+  'IMG0000005.jpg': 1
+  'IMG0002291.jpg': 1
+  'IMG0002292.jpg': 1
+  'IMG0002293.jpg': 1
+  'IMG0002294.jpg': 1
+  'IMG0002295.jpg': 1
+  'IMG0002296.jpg': 1
+  'IMG0002297.jpg': 1
+  'IMG0002299.jpg': 1
+  'IMG0002300.jpg': 1
+  'IMG0002379.jpg': 1
+  'IMG0002615.jpg': 1
+  'IMG0004341.jpg': 1
+  'IMG0004346.jpg': 1
+  'IMG0004347.jpg': 1
+
+FIELD: fractured (blank=0)
+  '0': 11
+  '1': 4
+
+FIELD: fracture_count (blank=0)
+  '0': 11
+  '2': 3
+  '1': 1
+
+FIELD: pillow_status (blank=0)
+  'PASS': 14
+  'FAIL': 1
+
+FIELD: opencv_status (blank=0)
+  'PASS': 14
+  'FAIL': 1
+
+FIELD: file_sha256 (blank=0)
+  '839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8': 3
+  '36e2dac594a5cdf991ba137d4e217ba7b9bcd38cd25ab8ca8f51c760f8726e79': 2
+  '336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b': 1
+  '2b86b8befc22c0f61caa2c5bfff974269e8970bae378e2af445b3526632d7153': 1
+  '07ab22d6a7a1b3fa1e6fccf59ee657082800d56e393dbe5285b9642e6de2c3d2': 1
+  '760b8dd14fd52f5693432ffde907f7222307f8e34f2ce7e16184c3e8aa088606': 1
+  'bbab6c638a104aaae1d6cab2cb135a3d4b4be1245ba0e55af585e7e8c6724222': 1
+  '5c9aefedc114e5503d938ca16770aac6a7b438db3baef9b03f5408411f631753': 1
+  'e62067d2c3697ffde37c6380423a88383e245202b4a9111b6f6cc70d9168a88c': 1
+  '9a09eb47c5b0aa331d40a3038bcdeb0536f13abe32526cd9f162d004d4564c48': 1
+  'dff4b72d2e6e75cbd614bb5b2f388ef353f0d41b01fa0aff5d34029a4c5f7f63': 1
+  'bd5323bd67721ecbe7302ffa720a214bca34c35ff71e6e13286873731b205c55': 1
+
+FIELD: coco_present (blank=0)
+  'False': 11
+  'True': 4
+
+FIELD: coco_annotation_count (blank=0)
+  '0': 11
+  '2': 3
+  '1': 1
+
+SAMPLE RECORDS:
+{
+  "image_id": "IMG0000005.jpg",
+  "fractured": "0",
+  "fracture_count": "0",
+  "pillow_status": "PASS",
+  "opencv_status": "PASS",
+  "file_sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+  "coco_present": "False",
+  "coco_annotation_count": "0"
+}
+{
+  "image_id": "IMG0002291.jpg",
+  "fractured": "0",
+  "fracture_count": "0",
+  "pillow_status": "PASS",
+  "opencv_status": "PASS",
+  "file_sha256": "839ec0916f35a711f72523458f1d95d261ea826131da201ce52bd704eba49ac8",
+  "coco_present": "False",
+  "coco_annotation_count": "0"
+}
+{
+  "image_id": "IMG0002292.jpg",
+  "fractured": "0",
+  "fracture_count": "0",
+  "pillow_status": "PASS",
+  "opencv_status": "PASS",
+  "file_sha256": "336bdca4bca61dd7243be9417ed0a44d752fffbeee6ead980e5c3b888e14311b",
+  "coco_present": "False",
+  "coco_annotation_count": "0"
+}
+
+=================================================================
+REGISTER: duplicate_groups
+FILE: stage_6_188_duplicate_group_split_closure/duplicate_group_split_membership.csv
+ROWS: 12
+
+
+FIELD: duplicate_group (blank=0)
+  'DUP_0001': 1
+  'DUP_0002': 1
+  'DUP_0003': 1
+  'DUP_0004': 1
+  'DUP_0006': 1
+  'DUP_0007': 1
+  'DUP_0008': 1
+  'DUP_0010': 1
+  'DUP_0011': 1
+  'DUP_0012': 1
+  'DUP_0013': 1
+  'DUP_0014': 1
+
+FIELD: group_size (blank=0)
+  '2': 10
+  '3': 1
+  '4': 1
+
+FIELD: selected_representative (blank=0)
+  'IMG0000001': 1
+  'IMG0000006': 1
+  'IMG0000000': 1
+  'IMG0000261': 1
+  'IMG0002298': 1
+  'IMG0000002': 1
+  'IMG0000003': 1
+  'IMG0004314': 1
+  'IMG0000004': 1
+  'IMG0004308': 1
+  'IMG0004310': 1
+  'IMG0001763': 1
+
+FIELD: source_label (blank=0)
+  '0': 9
+  '1': 3
+
+FIELD: group_members (blank=0)
+  'IMG0000001|IMG0002295': 1
+  'IMG0000006|IMG0002294': 1
+  'IMG0000000|IMG0002292': 1
+  'IMG0000261|IMG0002299|IMG0002300': 1
+  'IMG0002298|IMG0002379': 1
+  'IMG0000002|IMG0002296': 1
+  'IMG0000003|IMG0000005|IMG0002291|IMG0002293': 1
+  'IMG0004314|IMG0004341': 1
+  'IMG0000004|IMG0002297': 1
+  'IMG0004308|IMG0004347': 1
+  'IMG0004310|IMG0004346': 1
+  'IMG0001763|IMG0002615': 1
+
+FIELD: original_split_members (blank=0)
+  'IMG0000001': 1
+  'IMG0000006': 1
+  'IMG0000000': 1
+  'IMG0000261': 1
+  'IMG0002298': 1
+  'IMG0000002': 1
+  'IMG0000003': 1
+  'IMG0004314': 1
+  'IMG0000004': 1
+  'IMG0004308': 1
+  'IMG0004310': 1
+  'IMG0001763': 1
+
+FIELD: clean_split_members (blank=1)
+  'IMG0000001': 1
+  'IMG0000006': 1
+  'IMG0000000': 1
+  'IMG0000261': 1
+  'IMG0002298': 1
+  'IMG0000002': 1
+  'IMG0000003': 1
+  'IMG0004314': 1
+  'IMG0000004': 1
+  '': 1
+  'IMG0004310': 1
+  'IMG0001763': 1
+
+FIELD: all_members_same_original_split (blank=0)
+  'True': 12
+
+FIELD: all_members_same_clean_split (blank=0)
+  'True': 12
+
+SAMPLE RECORDS:
+{
+  "duplicate_group": "DUP_0001",
+  "group_size": "2",
+  "selected_representative": "IMG0000001",
+  "source_label": "0",
+  "group_members": "IMG0000001|IMG0002295",
+  "original_split_members": "IMG0000001",
+  "clean_split_members": "IMG0000001",
+  "all_members_same_original_split": "True",
+  "all_members_same_clean_split": "True"
+}
+{
+  "duplicate_group": "DUP_0002",
+  "group_size": "2",
+  "selected_representative": "IMG0000006",
+  "source_label": "0",
+  "group_members": "IMG0000006|IMG0002294",
+  "original_split_members": "IMG0000006",
+  "clean_split_members": "IMG0000006",
+  "all_members_same_original_split": "True",
+  "all_members_same_clean_split": "True"
+}
+{
+  "duplicate_group": "DUP_0003",
+  "group_size": "2",
+  "selected_representative": "IMG0000000",
+  "source_label": "0",
+  "group_members": "IMG0000000|IMG0002292",
+  "original_split_members": "IMG0000000",
+  "clean_split_members": "IMG0000000",
+  "all_members_same_original_split": "True",
+  "all_members_same_clean_split": "True"
+}
+
+=================================================================
+REGISTER: final_findings
+FILE: stage_6_205_final_evaluator_audit_report/final_findings_register.csv
+ROWS: 13
+
+
+FIELD: finding_id (blank=0)
+  'F-01': 1
+  'F-02': 1
+  'F-03': 1
+  'F-04': 1
+  'F-05': 1
+  'F-06': 1
+  'F-07': 1
+  'F-08': 1
+  'F-09': 1
+  'F-10': 1
+  'F-11': 1
+  'F-12': 1
+  'F-13': 1
+
+FIELD: topic (blank=0)
+  'Split contamination': 1
+  'Exact image duplication': 1
+  'Visual correspondence candidates': 1
+  'Checkpoint exposure': 1
+  'Label conflicts': 1
+  'Fracture-count conflicts': 1
+  'Metadata discrepancies': 1
+  'Unassigned source records': 1
+  'Strict image decoding': 1
+  'Physical image matching': 1
+  'Checkpoint hash inventory': 1
+  'Patient-level leakage': 1
+  'Metric inflation': 1
+
+FIELD: severity (blank=0)
+  'HIGH': 6
+  'REVIEW': 4
+  'CRITICAL': 1
+  'UNRESOLVED': 1
+  'UNQUANTIFIED': 1
+
+FIELD: evidence (blank=0)
+  '29 duplicate/candidate groups cross the test boundary: 22 train-test and 7 validation-test.': 1
+  '18 test-involved groups have exact decoded-pixel matches.': 1
+  '8 high-confidence, 2 probable and 1 uncertain test-involved visual candidates.': 1
+  '14 exact train-side counterpart images occur in the primary checkpoint lineage; 371 sampler presentations reconstructed  ...[truncated]': 1
+  '2 integrated components have source fracture-label conflicts.': 1
+  '6 components flagged; 4 standalone and 2 overlap with label-conflict components.': 1
+  '7 integrated components have metadata holds.': 1
+  '15 source images are absent from the original split union; four are fractured and have COCO annotations.': 1
+  '59 source images fail strict decoding; 58 are original-to-clean exclusions and one is outside the original split union.': 1
+  '2 source records do not have exactly one physical image match in the Stage 6.204 inventory.': 1
+  '6 of 7 historical checkpoint hashes were found and matched; 1 was not located.': 1
+  'No patient/study/exam identifiers were found in inspected source, split or COCO metadata.': 1
+  'No test predictions were used to estimate metric inflation.': 1
+
+FIELD: interpretation_or_limit (blank=0)
+  'Image-level evaluation independence is compromised for affected cases.': 1
+  'Exact pixel equivalence establishes image duplication, not patient or exam identity.': 1
+  'Preliminary AI visual screening only; not independent identity or clinical confirmation.': 1
+  'Replay counts are conditional on compatible PyTorch behavior, not original historical sampler logs.': 1
+  'Hold label adjudication; no automatic relabeling.': 1
+  'Resolve count discrepancies before corrected group-based evaluation.': 1
+  'Preserve source metadata pending review.': 1
+  'Their exclusion from model splits is not proof of annotation failure.': 1
+  'Do not repair or replace without a separate authorized procedure.': 1
+  'Inspect the specific exception register; do not assume missing or duplicate files are interchangeable.': 1
+  'Not found is not equivalent to a hash mismatch or proof of deletion.': 1
+  'Patient-level leakage cannot be assessed from the available identifiers.': 1
+  'Do not quantify or speculate about the size of metric bias.': 1
+
+SAMPLE RECORDS:
+{
+  "finding_id": "F-01",
+  "topic": "Split contamination",
+  "severity": "HIGH",
+  "evidence": "29 duplicate/candidate groups cross the test boundary: 22 train-test and 7 validation-test.",
+  "interpretation_or_limit": "Image-level evaluation independence is compromised for affected cases."
+}
+{
+  "finding_id": "F-02",
+  "topic": "Exact image duplication",
+  "severity": "HIGH",
+  "evidence": "18 test-involved groups have exact decoded-pixel matches.",
+  "interpretation_or_limit": "Exact pixel equivalence establishes image duplication, not patient or exam identity."
+}
+{
+  "finding_id": "F-03",
+  "topic": "Visual correspondence candidates",
+  "severity": "HIGH",
+  "evidence": "8 high-confidence, 2 probable and 1 uncertain test-involved visual candidates.",
+  "interpretation_or_limit": "Preliminary AI visual screening only; not independent identity or clinical confirmation."
+}

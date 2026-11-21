@@ -1,0 +1,347 @@
+{
+    "stage": "33A",
+    "status": "COMPLETED",
+    "architecture": "MobileNetV3-Small",
+    "input_sizes_probed": [
+        320,
+        384,
+        448
+    ],
+    "total_parameters": 2542856,
+    "encoder_parameters": 927008,
+    "cpu_threads": 8,
+    "checkpoint_compatibility": {
+        "file_found": true,
+        "sha256_verified": true,
+        "state_dict_found": false,
+        "state_dict_container": null,
+        "feature_tensor_matches": 0,
+        "total_feature_tensors": 240,
+        "feature_match_fraction": 0.0,
+        "warm_start_compatible": false,
+        "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_frozen_full_v1\\best_checkpoint.pt",
+        "error": "Safe checkpoint inspection failed: Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps only if you trust the source of the checkpoint\u001b[0m. \n\t(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\n\t(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.\n\tWeightsUnpickler error: Unsupported global: GLOBAL torch.torch_version.TorchVersion was not an allowed global by default. Please use `torch.serialization.add_safe_globals([torch.torch_version.TorchVersion])` or the `torch.serialization.safe_globals([torch.torch_version.TorchVersion])` context manager to allowlist this global if you trust this class/function.\n\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html."
+    },
+    "feature_shapes": {
+        "320": [
+            {
+                "layer_index": 0,
+                "channels": 16,
+                "height": 160,
+                "width": 160,
+                "nominal_stride": 2
+            },
+            {
+                "layer_index": 1,
+                "channels": 16,
+                "height": 80,
+                "width": 80,
+                "nominal_stride": 4
+            },
+            {
+                "layer_index": 2,
+                "channels": 24,
+                "height": 40,
+                "width": 40,
+                "nominal_stride": 8
+            },
+            {
+                "layer_index": 3,
+                "channels": 24,
+                "height": 40,
+                "width": 40,
+                "nominal_stride": 8
+            },
+            {
+                "layer_index": 4,
+                "channels": 40,
+                "height": 20,
+                "width": 20,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 5,
+                "channels": 40,
+                "height": 20,
+                "width": 20,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 6,
+                "channels": 40,
+                "height": 20,
+                "width": 20,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 7,
+                "channels": 48,
+                "height": 20,
+                "width": 20,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 8,
+                "channels": 48,
+                "height": 20,
+                "width": 20,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 9,
+                "channels": 96,
+                "height": 10,
+                "width": 10,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 10,
+                "channels": 96,
+                "height": 10,
+                "width": 10,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 11,
+                "channels": 96,
+                "height": 10,
+                "width": 10,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 12,
+                "channels": 576,
+                "height": 10,
+                "width": 10,
+                "nominal_stride": 32
+            }
+        ],
+        "384": [
+            {
+                "layer_index": 0,
+                "channels": 16,
+                "height": 192,
+                "width": 192,
+                "nominal_stride": 2
+            },
+            {
+                "layer_index": 1,
+                "channels": 16,
+                "height": 96,
+                "width": 96,
+                "nominal_stride": 4
+            },
+            {
+                "layer_index": 2,
+                "channels": 24,
+                "height": 48,
+                "width": 48,
+                "nominal_stride": 8
+            },
+            {
+                "layer_index": 3,
+                "channels": 24,
+                "height": 48,
+                "width": 48,
+                "nominal_stride": 8
+            },
+            {
+                "layer_index": 4,
+                "channels": 40,
+                "height": 24,
+                "width": 24,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 5,
+                "channels": 40,
+                "height": 24,
+                "width": 24,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 6,
+                "channels": 40,
+                "height": 24,
+                "width": 24,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 7,
+                "channels": 48,
+                "height": 24,
+                "width": 24,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 8,
+                "channels": 48,
+                "height": 24,
+                "width": 24,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 9,
+                "channels": 96,
+                "height": 12,
+                "width": 12,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 10,
+                "channels": 96,
+                "height": 12,
+                "width": 12,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 11,
+                "channels": 96,
+                "height": 12,
+                "width": 12,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 12,
+                "channels": 576,
+                "height": 12,
+                "width": 12,
+                "nominal_stride": 32
+            }
+        ],
+        "448": [
+            {
+                "layer_index": 0,
+                "channels": 16,
+                "height": 224,
+                "width": 224,
+                "nominal_stride": 2
+            },
+            {
+                "layer_index": 1,
+                "channels": 16,
+                "height": 112,
+                "width": 112,
+                "nominal_stride": 4
+            },
+            {
+                "layer_index": 2,
+                "channels": 24,
+                "height": 56,
+                "width": 56,
+                "nominal_stride": 8
+            },
+            {
+                "layer_index": 3,
+                "channels": 24,
+                "height": 56,
+                "width": 56,
+                "nominal_stride": 8
+            },
+            {
+                "layer_index": 4,
+                "channels": 40,
+                "height": 28,
+                "width": 28,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 5,
+                "channels": 40,
+                "height": 28,
+                "width": 28,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 6,
+                "channels": 40,
+                "height": 28,
+                "width": 28,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 7,
+                "channels": 48,
+                "height": 28,
+                "width": 28,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 8,
+                "channels": 48,
+                "height": 28,
+                "width": 28,
+                "nominal_stride": 16
+            },
+            {
+                "layer_index": 9,
+                "channels": 96,
+                "height": 14,
+                "width": 14,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 10,
+                "channels": 96,
+                "height": 14,
+                "width": 14,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 11,
+                "channels": 96,
+                "height": 14,
+                "width": 14,
+                "nominal_stride": 32
+            },
+            {
+                "layer_index": 12,
+                "channels": 576,
+                "height": 14,
+                "width": 14,
+                "nominal_stride": 32
+            }
+        ]
+    },
+    "proposed_decoder_taps_at_384": {
+        "4": {
+            "layer_index": 1,
+            "channels": 16,
+            "height": 96,
+            "width": 96,
+            "nominal_stride": 4
+        },
+        "8": {
+            "layer_index": 3,
+            "channels": 24,
+            "height": 48,
+            "width": 48,
+            "nominal_stride": 8
+        },
+        "16": {
+            "layer_index": 8,
+            "channels": 48,
+            "height": 24,
+            "width": 24,
+            "nominal_stride": 16
+        },
+        "32": {
+            "layer_index": 12,
+            "channels": 576,
+            "height": 12,
+            "width": 12,
+            "nominal_stride": 32
+        }
+    },
+    "forward_benchmark_ms_per_image": {
+        "320": 11.3,
+        "384": 14.4,
+        "448": 14.3
+    },
+    "proposed_input_resolution": 384,
+    "proposed_segmentation_output": "96x96",
+    "pretrained_weights_downloaded": false,
+    "checkpoint_modified": false,
+    "training_performed": false,
+    "test_data_used": false
+}

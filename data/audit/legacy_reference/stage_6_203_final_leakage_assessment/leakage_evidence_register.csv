@@ -1,0 +1,10 @@
+﻿evidence_item,count,interpretation,evidence_limit
+Test-involved duplicate groups,29,22 train-test and 7 validation-test groups,Verified duplicate audit
+Exact decoded-pixel test-involved groups,18,14 train-test and 4 validation-test,Pixel equivalence; not patient identity
+High-confidence visual candidates,8,Visual correspondence candidates,Preliminary AI visual screening
+Probable visual candidates,2,Visual correspondence candidates,Not exact-pixel confirmation
+Uncertain visual candidates,1,Visual correspondence candidate,Identity remains unresolved
+Exact train-side counterpart images,14,Present in primary checkpoint lineage,Training membership verified
+Reconstructed sampler presentations,371,"Across stages 6.12, 6.33, 6.75, 6.109 and 6.129",Current PyTorch replay; conditional
+Stage 6.8 counterpart membership,2,Exact train-side counterparts in training manifest,Exact sampled exposure unknown
+Patient/study/exam identifiers,0,No such identifiers found in inspected source/split/COCO metadata,Patient-level leakage cannot be assessed

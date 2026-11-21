@@ -1,0 +1,64 @@
+{
+    "stage": "33B",
+    "status": "PASS",
+    "architecture": "MobileNetV3-Small Multi-Task",
+    "input_resolution": 384,
+    "localization_output_resolution": 96,
+    "feature_taps": {
+        "stride4": {
+            "channels": 16,
+            "size": 96
+        },
+        "stride8": {
+            "channels": 24,
+            "size": 48
+        },
+        "stride16": {
+            "channels": 48,
+            "size": 24
+        },
+        "stride32": {
+            "channels": 576,
+            "size": 12
+        }
+    },
+    "checkpoint": {
+        "checkpoint_path": "C:\\Users\\vamsh\\Downloads\\FracAtlas_Bone_Fracture_AI_Rebuild\\results\\experiments\\mobilenet_frozen_full_v1\\best_checkpoint.pt",
+        "checkpoint_sha256": "ecb711054d471b27c31bf0119c0cdecd6324f48280c007f8e3140906839f86c5",
+        "encoder_initialization": "Frozen MobileNetV3-Small baseline",
+        "initialization_verified": true,
+        "encoder_trainable": true,
+        "classification_head": "Binary head with baseline-compatible layer structure"
+    },
+    "control_parameters": {
+        "total": 1518881,
+        "trainable": 1518881
+    },
+    "multitask_parameters": {
+        "total": 2075362,
+        "trainable": 2075362
+    },
+    "classification_output_shape": [
+        1
+    ],
+    "localization_output_shape": [
+        1,
+        1,
+        96,
+        96
+    ],
+    "classification_loss": 0.019274041056632996,
+    "localization_loss": 0.7657278776168823,
+    "total_smoke_test_loss": 0.7850019335746765,
+    "encoder_gradient_norm": 0.6378147049074362,
+    "classifier_gradient_norm": 0.5306695920228254,
+    "decoder_gradient_norm": 5.521310230940426,
+    "control_forward_seconds_batch1": 0.15726879995781928,
+    "multitask_forward_seconds_batch1": 0.0589070999994874,
+    "synthetic_target_used_only_for_smoke_test": true,
+    "experimental_training_performed": false,
+    "real_dataset_loaded": false,
+    "test_data_used": false,
+    "frozen_checkpoint_modified": false,
+    "frozen_baseline_modified": false
+}

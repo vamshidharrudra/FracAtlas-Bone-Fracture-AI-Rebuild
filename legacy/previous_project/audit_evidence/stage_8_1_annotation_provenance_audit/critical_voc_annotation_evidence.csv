@@ -1,0 +1,6 @@
+﻿case_id,image_id,xml_filename,xml_path,object_count,object_names,valid_bbox_count,invalid_bbox_count,missing_bbox_count,annotation_folder
+CASE_A,img0002998,IMG0002998.jpg,dataset\FracAtlas\Annotations\PASCAL VOC\IMG0002998.xml,1,fractured,1,0,0,PASCAL VOC
+CASE_B,img0003034,IMG0003034.jpg,dataset\FracAtlas\Annotations\PASCAL VOC\IMG0003034.xml,1,fractured,1,0,0,PASCAL VOC
+CASE_A,img0004280,IMG0004280.jpg,dataset\FracAtlas\Annotations\PASCAL VOC\IMG0004280.xml,0,,0,0,0,PASCAL VOC
+CASE_B,img0004314,IMG0004314.jpg,dataset\FracAtlas\Annotations\PASCAL VOC\IMG0004314.xml,0,,0,0,0,PASCAL VOC
+CASE_B,img0004341,IMG0004341.jpg,dataset\FracAtlas\Annotations\PASCAL VOC\IMG0004341.xml,0,,0,0,0,PASCAL VOC

@@ -1,0 +1,22 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Dataset archives and raw data
+*.zip
+dataset/FracAtlas/
+
+# Model checkpoints and generated experiment outputs
+*.pt
+*.pth
+*.ckpt
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
